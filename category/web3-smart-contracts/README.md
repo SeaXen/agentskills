@@ -1,7 +1,7 @@
 # 🪙 Web3, Solidity & DeFi Architecture
 
 > **Category**: `web3-smart-contracts`  
-> **Total Curated Skills**: 117 skills  
+> **Total Curated Skills**: 118 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -38,6 +38,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`coinglass`](../../library/starchild-ai-agent-official-skills/skills/coinglass) | ⚪ Reserve | `starchild-ai-agent-official-skills` | Crypto derivatives data: funding rates, open interest, liquidations, long/short ratios. |
 | [`company-values`](../../library/slavingia-skills/skills/company-values) | ⚪ Reserve | `slavingia-skills` | Help define company values and culture for a minimalist business. Use when someone is setting u... |
 | [`conductor-setup`](../../library/antigravity-awesome-skills/skills/conductor-setup) | ⚪ Reserve | `antigravity-awesome-skills` | Initialize project with Conductor artifacts (product definition, |
+| [`credential-holder`](../../library/android-skills/skills/credential-holder) | ⚪ Reserve | `android-skills` | Implement digital credential holder (wallet) registration, presentation, |
 | [`crypto`](../../library/snailsploit-claude-red/skills/crypto) | ⚪ Reserve | `snailsploit-claude-red` |  |
 | [`crypto-market-rank`](../../library/binance-binance-skills-hub/skills/crypto-market-rank) | ⚪ Reserve | `binance-binance-skills-hub` | Crypto market leaderboards — ranked aggregate feeds across the whole market: social-hype/sentim... |
 | [`crypto-protocol-diagram`](../../library/trailofbits-skills/skills/crypto-protocol-diagram) | ⚪ Reserve | `trailofbits-skills` | Extracts protocol message flow from source code, RFCs, academic papers, pseudocode, informal pr... |

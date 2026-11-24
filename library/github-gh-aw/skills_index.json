@@ -1,0 +1,532 @@
+[
+  {
+    "id": "agent-collaboration",
+    "name": "agent-collaboration",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Standard collaboration patterns for all squad agents \u2014 worktree awareness, decisions, cross-agent communication\"",
+    "path": "library/github-gh-aw/skills/agent-collaboration",
+    "activation_cmd": "python .agents/library/activate_skill.py activate agent-collaboration",
+    "link_cmd": "python .agents/library/activate_skill.py link agent-collaboration"
+  },
+  {
+    "id": "agent-conduct",
+    "name": "agent-conduct",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Shared hard rules enforced across all squad agents\"",
+    "path": "library/github-gh-aw/skills/agent-conduct",
+    "activation_cmd": "python .agents/library/activate_skill.py activate agent-conduct",
+    "link_cmd": "python .agents/library/activate_skill.py link agent-conduct"
+  },
+  {
+    "id": "architectural-proposals",
+    "name": "architectural-proposals",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"How to write comprehensive architectural proposals that drive alignment before code is written\"",
+    "path": "library/github-gh-aw/skills/architectural-proposals",
+    "activation_cmd": "python .agents/library/activate_skill.py activate architectural-proposals",
+    "link_cmd": "python .agents/library/activate_skill.py link architectural-proposals"
+  },
+  {
+    "id": "ci-validation-gates",
+    "name": "ci-validation-gates",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Defensive CI/CD patterns: semver validation, token checks, retry logic, draft detection \u2014 earned from v0.8.22\"",
+    "path": "library/github-gh-aw/skills/ci-validation-gates",
+    "activation_cmd": "python .agents/library/activate_skill.py activate ci-validation-gates",
+    "link_cmd": "python .agents/library/activate_skill.py link ci-validation-gates"
+  },
+  {
+    "id": "cli-wiring",
+    "name": "cli-wiring",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "",
+    "path": "library/github-gh-aw/skills/cli-wiring",
+    "activation_cmd": "python .agents/library/activate_skill.py activate cli-wiring",
+    "link_cmd": "python .agents/library/activate_skill.py link cli-wiring"
+  },
+  {
+    "id": "client-compatibility",
+    "name": "client-compatibility",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Platform detection and adaptive spawning for CLI vs VS Code vs other surfaces\"",
+    "path": "library/github-gh-aw/skills/client-compatibility",
+    "activation_cmd": "python .agents/library/activate_skill.py activate client-compatibility",
+    "link_cmd": "python .agents/library/activate_skill.py link client-compatibility"
+  },
+  {
+    "id": "coordinator-init-mode",
+    "name": "coordinator-init-mode",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"The complete two-phase Init Mode protocol the Squad coordinator runs when no team exists yet in the current repo. Phase 1 = propose the team (no files created, wait for user confirm). Phase 2 = create .squad/ scaffolding, casting state, .gitattributes for merge drivers, and the always-on built-ins (Scribe, Ralph, Rai, Fact Checker). Loaded on demand when the coordinator detects no .squad/team.md exists.\"",
+    "path": "library/github-gh-aw/skills/coordinator-init-mode",
+    "activation_cmd": "python .agents/library/activate_skill.py activate coordinator-init-mode",
+    "link_cmd": "python .agents/library/activate_skill.py link coordinator-init-mode"
+  },
+  {
+    "id": "coordinator-response-mode",
+    "name": "coordinator-response-mode",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Selecting WHO handles work is the Routing table; selecting HOW they handle it (Direct, Lightweight, Standard, Full) is Response Mode. This skill contains the complete decision table, exemplar prompts for each mode, the Lightweight spawn template, and the upgrade rules. Squad coordinator loads this on demand once routing has identified the agent \u2014 to pick the right ceremony level for the task.\"",
+    "path": "library/github-gh-aw/skills/coordinator-response-mode",
+    "activation_cmd": "python .agents/library/activate_skill.py activate coordinator-response-mode",
+    "link_cmd": "python .agents/library/activate_skill.py link coordinator-response-mode"
+  },
+  {
+    "id": "coordinator-source-of-truth",
+    "name": "coordinator-source-of-truth",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"The complete file-by-file source-of-truth hierarchy for Squad: which files are authoritative, which are derived/append-only, who may write each one, who may read each one, and the precedence rules when they conflict. Squad coordinator loads this on demand when it needs to resolve a write conflict, decide where a piece of state belongs, or answer a 'who owns this file' question.\"",
+    "path": "library/github-gh-aw/skills/coordinator-source-of-truth",
+    "activation_cmd": "python .agents/library/activate_skill.py activate coordinator-source-of-truth",
+    "link_cmd": "python .agents/library/activate_skill.py link coordinator-source-of-truth"
+  },
+  {
+    "id": "cross-machine-coordination",
+    "name": "cross-machine-coordination",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Enables squad agents on different machines to share work via git-based task queuing\"",
+    "path": "library/github-gh-aw/skills/cross-machine-coordination",
+    "activation_cmd": "python .agents/library/activate_skill.py activate cross-machine-coordination",
+    "link_cmd": "python .agents/library/activate_skill.py link cross-machine-coordination"
+  },
+  {
+    "id": "cross-squad",
+    "name": "cross-squad",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Coordinating work across multiple Squad instances \u2014 discovery, delegation, and disambiguation when the user says 'squad' (the product) vs casual English 'group of agents'.\"",
+    "path": "library/github-gh-aw/skills/cross-squad",
+    "activation_cmd": "python .agents/library/activate_skill.py activate cross-squad",
+    "link_cmd": "python .agents/library/activate_skill.py link cross-squad"
+  },
+  {
+    "id": "cross-squad-communication",
+    "name": "cross-squad-communication",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Protocol for sending queries, delegating tasks, and sharing context between independent Squad instances across different repositories\"",
+    "path": "library/github-gh-aw/skills/cross-squad-communication",
+    "activation_cmd": "python .agents/library/activate_skill.py activate cross-squad-communication",
+    "link_cmd": "python .agents/library/activate_skill.py link cross-squad-communication"
+  },
+  {
+    "id": "distributed-mesh",
+    "name": "distributed-mesh",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"How to coordinate with squads on different machines using git as transport\"",
+    "path": "library/github-gh-aw/skills/distributed-mesh",
+    "activation_cmd": "python .agents/library/activate_skill.py activate distributed-mesh",
+    "link_cmd": "python .agents/library/activate_skill.py link distributed-mesh"
+  },
+  {
+    "id": "docs-standards",
+    "name": "docs-standards",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Microsoft Style Guide + Squad-specific documentation patterns\"",
+    "path": "library/github-gh-aw/skills/docs-standards",
+    "activation_cmd": "python .agents/library/activate_skill.py activate docs-standards",
+    "link_cmd": "python .agents/library/activate_skill.py link docs-standards"
+  },
+  {
+    "id": "e2e-template-testing",
+    "name": "e2e-template-testing",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"End-to-end validation of coordinator and agent template changes\"",
+    "path": "library/github-gh-aw/skills/e2e-template-testing",
+    "activation_cmd": "python .agents/library/activate_skill.py activate e2e-template-testing",
+    "link_cmd": "python .agents/library/activate_skill.py link e2e-template-testing"
+  },
+  {
+    "id": "economy-mode",
+    "name": "economy-mode",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Shifts Layer 3 model selection to cost-optimized alternatives when economy mode is active.\"",
+    "path": "library/github-gh-aw/skills/economy-mode",
+    "activation_cmd": "python .agents/library/activate_skill.py activate economy-mode",
+    "link_cmd": "python .agents/library/activate_skill.py link economy-mode"
+  },
+  {
+    "id": "error-recovery",
+    "name": "error-recovery",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Standard recovery patterns for all squad agents. When something fails, adapt \u2014 don't just report the failure.\"",
+    "path": "library/github-gh-aw/skills/error-recovery",
+    "activation_cmd": "python .agents/library/activate_skill.py activate error-recovery",
+    "link_cmd": "python .agents/library/activate_skill.py link error-recovery"
+  },
+  {
+    "id": "external-comms",
+    "name": "external-comms",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"PAO workflow for scanning, drafting, and presenting community responses with human review gate\"",
+    "path": "library/github-gh-aw/skills/external-comms",
+    "activation_cmd": "python .agents/library/activate_skill.py activate external-comms",
+    "link_cmd": "python .agents/library/activate_skill.py link external-comms"
+  },
+  {
+    "id": "fact-checking",
+    "name": "fact-checking",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Review and validate claims using counter-hypothesis testing. Use when verifying technical content, checking references, validating API endpoints, or performing quality assurance on deliverables.",
+    "path": "library/github-gh-aw/skills/fact-checking",
+    "activation_cmd": "python .agents/library/activate_skill.py activate fact-checking",
+    "link_cmd": "python .agents/library/activate_skill.py link fact-checking"
+  },
+  {
+    "id": "gh-auth-isolation",
+    "name": "gh-auth-isolation",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Safely manage multiple GitHub identities (EMU + personal) in agent workflows\"",
+    "path": "library/github-gh-aw/skills/gh-auth-isolation",
+    "activation_cmd": "python .agents/library/activate_skill.py activate gh-auth-isolation",
+    "link_cmd": "python .agents/library/activate_skill.py link gh-auth-isolation"
+  },
+  {
+    "id": "gh-aw",
+    "name": "gh-aw",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "GitHub Agentic Workflows (`gh-aw`) is a GitHub CLI extension for writing Agentic Workflows in markdown and compiling them to GitHub Actions.",
+    "path": "library/github-gh-aw/skills/gh-aw",
+    "activation_cmd": "python .agents/library/activate_skill.py activate gh-aw",
+    "link_cmd": "python .agents/library/activate_skill.py link gh-aw"
+  },
+  {
+    "id": "git-workflow",
+    "name": "git-workflow",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Squad branching model: dev-first workflow with insiders preview channel\"",
+    "path": "library/github-gh-aw/skills/git-workflow",
+    "activation_cmd": "python .agents/library/activate_skill.py activate git-workflow",
+    "link_cmd": "python .agents/library/activate_skill.py link git-workflow"
+  },
+  {
+    "id": "github-multi-account",
+    "name": "github-multi-account",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Detect and set up account-locked gh aliases for multi-account GitHub. The AI reads this skill, detects accounts, asks the user which is personal/work, and runs the setup automatically.",
+    "path": "library/github-gh-aw/skills/github-multi-account",
+    "activation_cmd": "python .agents/library/activate_skill.py activate github-multi-account",
+    "link_cmd": "python .agents/library/activate_skill.py link github-multi-account"
+  },
+  {
+    "id": "history-hygiene",
+    "name": "history-hygiene",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Record final outcomes to history.md, not intermediate requests or reversed decisions",
+    "path": "library/github-gh-aw/skills/history-hygiene",
+    "activation_cmd": "python .agents/library/activate_skill.py activate history-hygiene",
+    "link_cmd": "python .agents/library/activate_skill.py link history-hygiene"
+  },
+  {
+    "id": "humanizer",
+    "name": "humanizer",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Tone enforcement patterns for external-facing community responses\"",
+    "path": "library/github-gh-aw/skills/humanizer",
+    "activation_cmd": "python .agents/library/activate_skill.py activate humanizer",
+    "link_cmd": "python .agents/library/activate_skill.py link humanizer"
+  },
+  {
+    "id": "init-mode",
+    "name": "init-mode",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Team initialization flow (Phase 1 proposal + Phase 2 creation)\"",
+    "path": "library/github-gh-aw/skills/init-mode",
+    "activation_cmd": "python .agents/library/activate_skill.py activate init-mode",
+    "link_cmd": "python .agents/library/activate_skill.py link init-mode"
+  },
+  {
+    "id": "iterative-retrieval",
+    "name": "iterative-retrieval",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Max-3-cycle protocol for agent sub-tasks with WHY context and coordinator validation. Use when spawning sub-agents to complete scoped work.\"",
+    "path": "library/github-gh-aw/skills/iterative-retrieval",
+    "activation_cmd": "python .agents/library/activate_skill.py activate iterative-retrieval",
+    "link_cmd": "python .agents/library/activate_skill.py link iterative-retrieval"
+  },
+  {
+    "id": "model-selection",
+    "name": "model-selection",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Determines which LLM model to use for each agent spawn\"",
+    "path": "library/github-gh-aw/skills/model-selection",
+    "activation_cmd": "python .agents/library/activate_skill.py activate model-selection",
+    "link_cmd": "python .agents/library/activate_skill.py link model-selection"
+  },
+  {
+    "id": "nap",
+    "name": "nap",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Context hygiene \u2014 compress, prune, archive .squad/ state\"",
+    "path": "library/github-gh-aw/skills/nap",
+    "activation_cmd": "python .agents/library/activate_skill.py activate nap",
+    "link_cmd": "python .agents/library/activate_skill.py link nap"
+  },
+  {
+    "id": "notification-routing",
+    "name": "notification-routing",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Route agent notifications to specific channels by type \u2014 prevent alert fatigue from single-channel flooding\"",
+    "path": "library/github-gh-aw/skills/notification-routing",
+    "activation_cmd": "python .agents/library/activate_skill.py activate notification-routing",
+    "link_cmd": "python .agents/library/activate_skill.py link notification-routing"
+  },
+  {
+    "id": "personal-squad",
+    "name": "personal-squad",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"User-level AI agents that travel with you across projects\"",
+    "path": "library/github-gh-aw/skills/personal-squad",
+    "activation_cmd": "python .agents/library/activate_skill.py activate personal-squad",
+    "link_cmd": "python .agents/library/activate_skill.py link personal-squad"
+  },
+  {
+    "id": "playwright-cli",
+    "name": "playwright-cli",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+    "path": "library/github-gh-aw/skills/playwright-cli",
+    "activation_cmd": "python .agents/library/activate_skill.py activate playwright-cli",
+    "link_cmd": "python .agents/library/activate_skill.py link playwright-cli"
+  },
+  {
+    "id": "pr-review-response",
+    "name": "pr-review-response",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Teaches agents to reply to PR review comment threads after fixing issues, making resolutions traceable\"",
+    "path": "library/github-gh-aw/skills/pr-review-response",
+    "activation_cmd": "python .agents/library/activate_skill.py activate pr-review-response",
+    "link_cmd": "python .agents/library/activate_skill.py link pr-review-response"
+  },
+  {
+    "id": "pr-screenshots",
+    "name": "pr-screenshots",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Capture Playwright screenshots and embed them in GitHub PR descriptions\"",
+    "path": "library/github-gh-aw/skills/pr-screenshots",
+    "activation_cmd": "python .agents/library/activate_skill.py activate pr-screenshots",
+    "link_cmd": "python .agents/library/activate_skill.py link pr-screenshots"
+  },
+  {
+    "id": "project-conventions",
+    "name": "project-conventions",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Core conventions and patterns for this codebase\"",
+    "path": "library/github-gh-aw/skills/project-conventions",
+    "activation_cmd": "python .agents/library/activate_skill.py activate project-conventions",
+    "link_cmd": "python .agents/library/activate_skill.py link project-conventions"
+  },
+  {
+    "id": "ralph-two-pass-scan",
+    "name": "ralph-two-pass-scan",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Cuts GitHub API calls by separating lightweight list scanning from full hydration\"",
+    "path": "library/github-gh-aw/skills/ralph-two-pass-scan",
+    "activation_cmd": "python .agents/library/activate_skill.py activate ralph-two-pass-scan",
+    "link_cmd": "python .agents/library/activate_skill.py link ralph-two-pass-scan"
+  },
+  {
+    "id": "reflect",
+    "name": "reflect",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Learning capture system that extracts HIGH/MED/LOW confidence patterns from conversations to prevent repeating mistakes. Use after user corrections (\"no\", \"wrong\"), praise (\"perfect\", \"exactly\"), or when discovering edge cases. Complements .squad/agents/{agent}/history.md and .squad/decisions.md.",
+    "path": "library/github-gh-aw/skills/reflect",
+    "activation_cmd": "python .agents/library/activate_skill.py activate reflect",
+    "link_cmd": "python .agents/library/activate_skill.py link reflect"
+  },
+  {
+    "id": "release-process",
+    "name": "release-process",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Pre-release validation, npm publish procedures, and post-publish verification\"",
+    "path": "library/github-gh-aw/skills/release-process",
+    "activation_cmd": "python .agents/library/activate_skill.py activate release-process",
+    "link_cmd": "python .agents/library/activate_skill.py link release-process"
+  },
+  {
+    "id": "reskill",
+    "name": "reskill",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Team-wide charter and history optimization through skill extraction\"",
+    "path": "library/github-gh-aw/skills/reskill",
+    "activation_cmd": "python .agents/library/activate_skill.py activate reskill",
+    "link_cmd": "python .agents/library/activate_skill.py link reskill"
+  },
+  {
+    "id": "retro-enforcement",
+    "name": "retro-enforcement",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "",
+    "path": "library/github-gh-aw/skills/retro-enforcement",
+    "activation_cmd": "python .agents/library/activate_skill.py activate retro-enforcement",
+    "link_cmd": "python .agents/library/activate_skill.py link retro-enforcement"
+  },
+  {
+    "id": "reviewer-protocol",
+    "name": "reviewer-protocol",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Reviewer rejection workflow and strict lockout semantics\"",
+    "path": "library/github-gh-aw/skills/reviewer-protocol",
+    "activation_cmd": "python .agents/library/activate_skill.py activate reviewer-protocol",
+    "link_cmd": "python .agents/library/activate_skill.py link reviewer-protocol"
+  },
+  {
+    "id": "secret-handling",
+    "name": "secret-handling",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Never read .env files or write secrets to .squad/ committed files",
+    "path": "library/github-gh-aw/skills/secret-handling",
+    "activation_cmd": "python .agents/library/activate_skill.py activate secret-handling",
+    "link_cmd": "python .agents/library/activate_skill.py link secret-handling"
+  },
+  {
+    "id": "session-recovery",
+    "name": "session-recovery",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Find and resume interrupted Copilot CLI sessions using session_store queries\"",
+    "path": "library/github-gh-aw/skills/session-recovery",
+    "activation_cmd": "python .agents/library/activate_skill.py activate session-recovery",
+    "link_cmd": "python .agents/library/activate_skill.py link session-recovery"
+  },
+  {
+    "id": "squad",
+    "name": "squad",
+    "repository": "github-gh-aw",
+    "category": "1. Install & Upgrade",
+    "description": ">-",
+    "path": "library/github-gh-aw/skills/squad",
+    "activation_cmd": "python .agents/library/activate_skill.py activate squad",
+    "link_cmd": "python .agents/library/activate_skill.py link squad"
+  },
+  {
+    "id": "squad-commands",
+    "name": "squad-commands",
+    "repository": "github-gh-aw",
+    "category": "1. Install & Upgrade",
+    "description": ">",
+    "path": "library/github-gh-aw/skills/squad-commands",
+    "activation_cmd": "python .agents/library/activate_skill.py activate squad-commands",
+    "link_cmd": "python .agents/library/activate_skill.py link squad-commands"
+  },
+  {
+    "id": "squad-conventions",
+    "name": "squad-conventions",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Core conventions and patterns used in the Squad codebase\"",
+    "path": "library/github-gh-aw/skills/squad-conventions",
+    "activation_cmd": "python .agents/library/activate_skill.py activate squad-conventions",
+    "link_cmd": "python .agents/library/activate_skill.py link squad-conventions"
+  },
+  {
+    "id": "squad-help",
+    "name": "squad-help",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"How to actually use Squad \u2014 Squad is a custom Copilot agent (invoked via the task tool with agent_type='Squad'), not a skill. This file explains the right invocation paths for setting up a team, listing squad commands, and initializing Squad in a new project.\"",
+    "path": "library/github-gh-aw/skills/squad-help",
+    "activation_cmd": "python .agents/library/activate_skill.py activate squad-help",
+    "link_cmd": "python .agents/library/activate_skill.py link squad-help"
+  },
+  {
+    "id": "squad-version-check",
+    "name": "squad-version-check",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Internals of how @bradygaster/squad-cli stamps its version, how `squad upgrade` works (what it preserves vs overwrites), and how to probe the npm registry for the latest version from a coordinator prompt.\"",
+    "path": "library/github-gh-aw/skills/squad-version-check",
+    "activation_cmd": "python .agents/library/activate_skill.py activate squad-version-check",
+    "link_cmd": "python .agents/library/activate_skill.py link squad-version-check"
+  },
+  {
+    "id": "templates",
+    "name": "templates",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"{what this skill teaches agents}\"",
+    "path": "library/github-gh-aw/skills/templates",
+    "activation_cmd": "python .agents/library/activate_skill.py activate templates",
+    "link_cmd": "python .agents/library/activate_skill.py link templates"
+  },
+  {
+    "id": "test-discipline",
+    "name": "test-discipline",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Update tests when changing APIs \u2014 no exceptions\"",
+    "path": "library/github-gh-aw/skills/test-discipline",
+    "activation_cmd": "python .agents/library/activate_skill.py activate test-discipline",
+    "link_cmd": "python .agents/library/activate_skill.py link test-discipline"
+  },
+  {
+    "id": "tiered-memory",
+    "name": "tiered-memory",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "Three-tier agent memory model (hot/cold/wiki) for context reduction per spawn",
+    "path": "library/github-gh-aw/skills/tiered-memory",
+    "activation_cmd": "python .agents/library/activate_skill.py activate tiered-memory",
+    "link_cmd": "python .agents/library/activate_skill.py link tiered-memory"
+  },
+  {
+    "id": "versioning-policy",
+    "name": "versioning-policy",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Semver versioning rules for Squad SDK and CLI \u2014 prevents prerelease version incidents\"",
+    "path": "library/github-gh-aw/skills/versioning-policy",
+    "activation_cmd": "python .agents/library/activate_skill.py activate versioning-policy",
+    "link_cmd": "python .agents/library/activate_skill.py link versioning-policy"
+  },
+  {
+    "id": "windows-compatibility",
+    "name": "windows-compatibility",
+    "repository": "github-gh-aw",
+    "category": "general",
+    "description": "\"Cross-platform path handling and command patterns\"",
+    "path": "library/github-gh-aw/skills/windows-compatibility",
+    "activation_cmd": "python .agents/library/activate_skill.py activate windows-compatibility",
+    "link_cmd": "python .agents/library/activate_skill.py link windows-compatibility"
+  }
+]

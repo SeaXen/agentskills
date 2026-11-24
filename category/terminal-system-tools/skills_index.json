@@ -712,6 +712,14 @@
     "path": "category/terminal-system-tools/cli-to-js-api-wrapper"
   },
   {
+    "id": "cli-wiring",
+    "name": "cli-wiring",
+    "category": "terminal-system-tools",
+    "repository": "github-gh-aw",
+    "description": "**Bug class:** Commands implemented in `packages/squad-cli/src/cli/commands/` but never routed in `cli-entry.ts`.",
+    "path": "category/terminal-system-tools/cli-wiring"
+  },
+  {
     "id": "clickhouse",
     "name": "clickhouse",
     "category": "terminal-system-tools",
@@ -2808,6 +2816,22 @@
     "path": "category/terminal-system-tools/network-troubleshooting"
   },
   {
+    "id": "next-cache-components-optimizer",
+    "name": "next-cache-components-optimizer",
+    "category": "terminal-system-tools",
+    "repository": "vercel-next-js",
+    "description": "Optimize the meaningful UI available immediately from a Next.js route on an initial load (hard navigation) or named client-side navigation (soft navigation). Encode the goal as a failing @next/playwright instant() e2e and work it to green, one verified route and entry point at a time; the shipped test then guards against regression. Use when asked to grow a static shell, fix a slow first paint or non-instant navigation, diagnose which Suspense boundary blocks useful UI, or add instant() regression coverage. Requires Next.js 16.3+ with Cache Components already adopted.",
+    "path": "category/terminal-system-tools/next-cache-components-optimizer"
+  },
+  {
+    "id": "next-partial-prefetching-adoption",
+    "name": "next-partial-prefetching-adoption",
+    "category": "terminal-system-tools",
+    "repository": "vercel-next-js",
+    "description": "Turn on Partial Prefetching in a Next.js app and work through the insights it surfaces. Use when the user wants to enable or adopt Partial Prefetching, flip the `partialPrefetching` flag, opt routes in with `export const prefetch = 'partial'`, audit `Link prefetch={true}` behavior, preserve existing prefetched UI with `instant()` tests, or resolve the instant-link-prefetch-partial and instant-shell-url-data insights.",
+    "path": "category/terminal-system-tools/next-partial-prefetching-adoption"
+  },
+  {
     "id": "nv-reason-cxr",
     "name": "nv-reason-cxr",
     "category": "terminal-system-tools",
@@ -3800,6 +3824,14 @@
     "path": "category/terminal-system-tools/skills-eas-simulator"
   },
   {
+    "id": "skills-egm-lite",
+    "name": "skills-egm-lite",
+    "category": "terminal-system-tools",
+    "repository": "google-elephant-goldfish-model",
+    "description": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolves a subagent review response. Don't use for large multi-component features requiring a formal design doc (use egm-brainstorm).",
+    "path": "category/terminal-system-tools/skills-egm-lite"
+  },
+  {
     "id": "skills-example-command",
     "name": "skills-example-command",
     "category": "terminal-system-tools",
@@ -3960,6 +3992,14 @@
     "path": "category/terminal-system-tools/skills-msw-packages"
   },
   {
+    "id": "skills-nv-reason-cxr",
+    "name": "skills-nv-reason-cxr",
+    "category": "terminal-system-tools",
+    "repository": "nvidia-skills",
+    "description": "Used for command-shape or live NV-Reason-CXR chest X-ray reasoning smoke tests. Not for diagnosis or clinical reporting.",
+    "path": "category/terminal-system-tools/skills-nv-reason-cxr"
+  },
+  {
     "id": "skills-obsidian-cli",
     "name": "skills-obsidian-cli",
     "category": "terminal-system-tools",
@@ -4024,12 +4064,28 @@
     "path": "category/terminal-system-tools/skills-platform-dsar-policy-manage"
   },
   {
+    "id": "skills-platform-headless-360-integrate",
+    "name": "skills-platform-headless-360-integrate",
+    "category": "terminal-system-tools",
+    "repository": "forcedotcom-sf-skills",
+    "description": "Read org state and change Setup through the Headless 360 (H360) MCP tools discover, describe, dispatch_readonly, and dispatch. Use when H360 tools are present and the answer is org state no skill or sf command reads: Setup settings, feature or license access, org-specific caps, health checks, release updates. Also H360 setup and errors (401, 403, 404, ROUTE_NOT_FOUND, INVALID_ARGUMENT). DO NOT TRIGGER for records, SOQL, schema, limits in sf org list limits, deploys, or which-plugin questions.",
+    "path": "category/terminal-system-tools/skills-platform-headless-360-integrate"
+  },
+  {
     "id": "skills-python-appservice-deploy",
     "name": "skills-python-appservice-deploy",
     "category": "terminal-system-tools",
     "repository": "microsoft-azure-skills",
     "description": "Deploy Python (Flask/Django/FastAPI) code to Azure App Service Linux. WHEN: \\\"Flask App Service\\\", \\\"Django App Service\\\", \\\"FastAPI App Service\\\", \\\"deploy Python to App Service\\\". DO NOT USE FOR: Container Apps, Functions, non-Python, Terraform/Bicep/IaC, full infra \u2014 use azure-prepare.",
     "path": "category/terminal-system-tools/skills-python-appservice-deploy"
+  },
+  {
+    "id": "skills-queue-handoff",
+    "name": "skills-queue-handoff",
+    "category": "terminal-system-tools",
+    "repository": "mvschwarz-openrig",
+    "description": "Use when ending a turn, finishing a slice, blocked on another agent's work, or escalating to a human \u2014 durable work handoff via queue items so the system keeps moving across compactions, missed messages, and interruptions. Covers the hot-potato terminal-turn-rule (active work ends by passing the ball, not by going idle), default-nudge semantics, and when `--no-nudge` is appropriate for intentional cold park or human gate.",
+    "path": "category/terminal-system-tools/skills-queue-handoff"
   },
   {
     "id": "skills-rigs",
@@ -4054,6 +4110,14 @@
     "repository": "runpod-runpod-plugins-official",
     "description": "Runpod CLI for managing GPU/CPU workloads from the terminal \u2014 pods, serverless endpoints, templates, network volumes, Hub deploys, models, SSH, and file transfer (send/receive, network-volume upload/download). Use for terminal/CI/scripting, SSH setup, `doctor`, or when the Runpod MCP tools are not connected; prefer runpod-mcp for structured tool calls in an MCP-enabled session.",
     "path": "category/terminal-system-tools/skills-runpodctl"
+  },
+  {
+    "id": "skills-rust-anything",
+    "name": "skills-rust-anything",
+    "category": "terminal-system-tools",
+    "repository": "erkamyaman-rust-anything",
+    "description": "Port TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C# and PowerShell to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan, bridge one unit at a time, record the original's behavior, port, diff, bench, shadow and gate; batch hot loops so they run in Rust on all cores. Use when asked to rewrite, port or migrate code or an app to Rust, to plan such a migration, or to make slow code faster with Rust.",
+    "path": "category/terminal-system-tools/skills-rust-anything"
   },
   {
     "id": "skills-seo-new-keywords-research",
@@ -4112,6 +4176,14 @@
     "path": "category/terminal-system-tools/skills-smb-router"
   },
   {
+    "id": "skills-tao-token-efficient-execution",
+    "name": "skills-tao-token-efficient-execution",
+    "category": "terminal-system-tools",
+    "repository": "nvidia-skills",
+    "description": "Token-efficient execution kit for repeated TAO agentic workflows. Compiles a skill into stage cards once (with a strong model), then executes them forever in fresh, small headless sessions coordinated by a bash driver \u2014 measured 74-91% token reduction and 4-5x lower peak context vs one long conversation. Use when a TAO workflow will be run repeatedly, when token cost matters, when the target model has a small context window, or on trigger phrases like \"token efficient\", \"reduce token cost\", \"card pack\", \"stage cards\", \"run this workflow on a small model\", \"compile this skill into cards\".",
+    "path": "category/terminal-system-tools/skills-tao-token-efficient-execution"
+  },
+  {
     "id": "skills-terminal-ops",
     "name": "skills-terminal-ops",
     "category": "terminal-system-tools",
@@ -4142,6 +4214,14 @@
     "repository": "openclaw-openclaw",
     "description": "Terminal Spotify playback/search via spogo (preferred) or spotify_player.",
     "path": "category/terminal-system-tools/spotify-player"
+  },
+  {
+    "id": "squad",
+    "name": "squad",
+    "category": "terminal-system-tools",
+    "repository": "github-gh-aw",
+    "description": "Squad's command catalog and interactive menu. Invoke via /squad (slash command) or natural language (\"squad commands\", \"what can squad do\", \"show me squad options\"). Presents categorized operations (Install & Upgrade, Team Management, Issues & PRs, Plugins & Skills, Model & Cost, Sessions & State) as an interactive picker. Routes to the right squad CLI command or the Squad coordinator agent.",
+    "path": "category/terminal-system-tools/squad"
   },
   {
     "id": "stack-overflow-and-rop",
@@ -4400,6 +4480,14 @@
     "path": "category/terminal-system-tools/verifying-before-done"
   },
   {
+    "id": "video-conform",
+    "name": "video-conform",
+    "category": "terminal-system-tools",
+    "repository": "alirezarezvani-claude-skills",
+    "description": "Use when finishing a video for delivery - mix voice-over and music, normalize loudness, add or burn in captions, and export a checked MP4 that plays everywhere. conform.py builds the ffmpeg command, then fails the export if duration or loudness misses its target.",
+    "path": "category/terminal-system-tools/video-conform"
+  },
+  {
     "id": "video-sdk-linux",
     "name": "video-sdk-linux",
     "category": "terminal-system-tools",
@@ -4446,6 +4534,14 @@
     "repository": "agricidaniel-claude-obsidian",
     "description": "Detect and use the official Obsidian command-line interface for read-only vault access; use for wiki-cli, Obsidian CLI, Obsidian read, Obsidian search, vault transport, which transport, transport detection, backlinks, tags, or Obsidian command line. Mutations always go through the claude-obsidian transaction core.",
     "path": "category/terminal-system-tools/wiki-cli"
+  },
+  {
+    "id": "windows-compatibility",
+    "name": "windows-compatibility",
+    "category": "terminal-system-tools",
+    "repository": "github-gh-aw",
+    "description": "Cross-platform path handling and command patterns",
+    "path": "category/terminal-system-tools/windows-compatibility"
   },
   {
     "id": "windows-shell-reliability",

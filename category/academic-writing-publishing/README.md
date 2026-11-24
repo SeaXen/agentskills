@@ -1,7 +1,7 @@
 # 📚 Academic Writing, Research & Literature
 
 > **Category**: `academic-writing-publishing`  
-> **Total Curated Skills**: 309 skills  
+> **Total Curated Skills**: 314 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -175,6 +175,11 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`open-semantic-search-guide`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/open-semantic-search-guide) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Self-hosted semantic search and text mining platform |
 | [`openalex`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/openalex) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Use when the user asks about academic literature, research papers, scholarly works, authors, ci... |
 | [`openalex-database`](../../library/davila7-claude-code-templates/skills/openalex-database) | ⚪ Reserve | `davila7-claude-code-templates` | Query and analyze scholarly literature using the OpenAlex database. This skill should be used w... |
+| [`openmotion-archive-collage`](../../library/nexu-io-openmotion/skills/openmotion-archive-collage) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a retro biography explainer from paper-puppet cutouts, archive photos, op-art... |
+| [`openmotion-editorial-webinar`](../../library/nexu-io-openmotion/skills/openmotion-editorial-webinar) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, co... |
+| [`openmotion-manifesto-pop`](../../library/nexu-io-openmotion/skills/openmotion-manifesto-pop) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a manifesto-style promo: blurred pop-art dots on warm paper, then heavy stack... |
+| [`openmotion-paper-diorama`](../../library/nexu-io-openmotion/skills/openmotion-paper-diorama) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Turn a history or process story into layered cut-paper diorama scenes with a slow ... |
+| [`openmotion-sticker-peel`](../../library/nexu-io-openmotion/skills/openmotion-sticker-peel) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Peel each scene off like a sticker to reveal the next: a corner curls, the paper b... |
 | [`orange-clean-paper-saas`](../../library/mengto-skills/skills/orange-clean-paper-saas) | ⚪ Reserve | `mengto-skills` | Create a clean paper-toned SaaS design system with warm neutrals, orange accent signals, rounde... |
 | [`orcid-integration-guide`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/orcid-integration-guide) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Set up and leverage ORCID for researcher identification and profiles |
 | [`overleaf-sync`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/overleaf-sync) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Two-way sync between a local paper directory and an Overleaf project, so ARIS audit/edit workfl... |

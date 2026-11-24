@@ -1,7 +1,7 @@
 # 🎨 Visual Design, Branding & Graphics
 
 > **Category**: `graphics-branding-design`  
-> **Total Curated Skills**: 156 skills  
+> **Total Curated Skills**: 168 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -86,8 +86,10 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`frame-logo-outro`](../../library/feimacode-open-design-agent-kit/skills/frame-logo-outro) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Logo Outro Frame (Open Design) — use only when explicitly invoked, not for general design reque... |
 | [`frame-macos-notification`](../../library/feimacode-open-design-agent-kit/skills/frame-macos-notification) | ⚪ Reserve | `feimacode-open-design-agent-kit` | macOS Notification Banner (Open Design) — use only when explicitly invoked, not for general des... |
 | [`game-engine`](../../library/github-awesome-copilot/skills/game-engine) | ⚪ Reserve | `github-awesome-copilot` | Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and Java... |
+| [`game-universe-studio`](../../library/alirezarezvani-claude-skills/skills/game-universe-studio) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its c... |
 | [`generate-ledger-logo-register`](../../library/mengto-skills/skills/generate-ledger-logo-register) | ⚪ Reserve | `mengto-skills` | Generate a family of original fictional wordmarks on a Seedream contact sheet, extract transpar... |
 | [`hairline-adopt`](../../library/lucasmarkes-hairline/skills/hairline-adopt) | ⚪ Reserve | `lucasmarkes-hairline` | Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figur... |
+| [`huawei-cloud-obs-signed-url-generator`](../../library/huaweicloud-huaweicloud-skills/skills/huawei-cloud-obs-signed-url-generator) | ⚪ Reserve | `huaweicloud-huaweicloud-skills` | Generate OBS (Object Storage Service) signed temporary download URLs with configurable expirati... |
 | [`image-outpainting`](../../library/gencraft-labs-skills/skills/image-outpainting) | ⚪ Reserve | `gencraft-labs-skills` | Image outpainting on RunComfy via the `runcomfy` CLI — extend a still beyond its original canva... |
 | [`image-processing`](../../library/jezweb-claude-skills/skills/image-processing) | ⚪ Reserve | `jezweb-claude-skills` | Process images for web development — resize, crop, trim whitespace, convert formats (PNG/WebP/J... |
 | [`json-canvas`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/json-canvas) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use whe... |
@@ -114,6 +116,16 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`om-figma-design-with-ds`](../../library/open-mercato-skills/skills/om-figma-design-with-ds) | ⚪ Reserve | `open-mercato-skills` | Design in a design tool (Figma or similar) on the repository's design system — write a brief fo... |
 | [`omnichannel-ecommerce`](../../library/nexscope-ai-ecommerce-skills/skills/omnichannel-ecommerce) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | Plan and execute omnichannel e-commerce strategy. Unify selling across Amazon, Shopify, Walmart... |
 | [`open-design-integrations`](../../library/feimacode-open-design-agent-kit/skills/open-design-integrations) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Show which services Open Design can use directly (Canva, Figma, Notion, Google Drive, Slack, so... |
+| [`openmotion-chalk-blueprint`](../../library/nexu-io-openmotion/skills/openmotion-chalk-blueprint) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Sketch the product in thin chalk-white lines on a dark blue grid, then light the k... |
+| [`openmotion-cinematic-logo`](../../library/nexu-io-openmotion/skills/openmotion-cinematic-logo) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Reveal a logo like a film studio ident: dark set, warm light rays, drifting dust, ... |
+| [`openmotion-corner-frames`](../../library/nexu-io-openmotion/skills/openmotion-corner-frames) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a clean tech promo where four corner brackets glide from target to target: he... |
+| [`openmotion-echo-stack-type`](../../library/nexu-io-openmotion/skills/openmotion-echo-stack-type) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Stack one word many times in solid and outline rows that echo, offset and collapse... |
+| [`openmotion-folder-pop`](../../library/nexu-io-openmotion/skills/openmotion-folder-pop) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a product promo where feature icons burst out of a folder and settle in a rin... |
+| [`openmotion-liquid-glass-logo`](../../library/nexu-io-openmotion/skills/openmotion-liquid-glass-logo) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a 4 second logo reveal where a glossy glass app icon ripples into focus, then... |
+| [`openmotion-liquid-logo`](../../library/nexu-io-openmotion/skills/openmotion-liquid-logo) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a logo reveal where glossy liquid drops flow in, merge and settle into the lo... |
+| [`openmotion-magnet-particles`](../../library/nexu-io-openmotion/skills/openmotion-magnet-particles) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a minimal brand reveal where a loose cloud of dots is pulled into a line of t... |
+| [`openmotion-push-in-type`](../../library/nexu-io-openmotion/skills/openmotion-push-in-type) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a product promo where the camera keeps pushing forward through layers of big ... |
+| [`openmotion-quantum-particles`](../../library/nexu-io-openmotion/skills/openmotion-quantum-particles) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a tech promo where thousands of fine particles drift, gather into shapes, swi... |
 | [`osterwalder-canvas-architect`](../../library/sickn33-agentic-awesome-skills/skills/osterwalder-canvas-architect) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Iterative consultant agent for building and validating logically consistent 9-block Business Mo... |
 | [`partner-ecosystem`](../../library/mbfinotti-partnerships-skills/skills/partner-ecosystem) | ⚪ Reserve | `mbfinotti-partnerships-skills` | Map a company's partner and channel ecosystem as a strategy exercise  - an inventory of every p... |
 | [`partner-ecosystem-expansion`](../../library/mbfinotti-partnerships-skills/skills/partner-ecosystem-expansion) | ⚪ Reserve | `mbfinotti-partnerships-skills` | Decide which partner categories to add next to a partner ecosystem and in what sequence  -  a s... |

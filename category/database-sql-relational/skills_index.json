@@ -1232,6 +1232,14 @@
     "path": "category/database-sql-relational/database-schema-documentation"
   },
   {
+    "id": "database-skills-amazon-neptune",
+    "name": "database-skills-amazon-neptune",
+    "category": "database-sql-relational",
+    "repository": "aws-agent-toolkit-for-aws",
+    "description": "Provides authoritative guidance on Amazon Neptune Database and Neptune Analytics for graph, knowledge-graph, and relationship-heavy workloads \u2014 fraud detection / fraud rings, agentic memory / chatbot context across sessions, recommendations, identity resolution, Gremlin / openCypher / SPARQL queries, supernode / slow traversal, Neo4j to Neptune migration / APOC compatibility, Neptune Database vs Analytics engine selection, PageRank / community detection, GraphRAG, and connectivity from Lambda / EC2 / applications. Creates and modifies Neptune Database clusters/instances and Neptune Analytics graphs on explicit user confirmation; blocks destructive operations (delete, reset-graph, failover, major upgrade) and redirects to change-control.",
+    "path": "category/database-sql-relational/database-skills-amazon-neptune"
+  },
+  {
     "id": "database-sync",
     "name": "database-sync",
     "category": "database-sql-relational",
@@ -1606,6 +1614,14 @@
     "repository": "firebase-agent-skills",
     "description": "Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designing schemas with tables and relations, writing authorized queries and mutations, configuring real-time data updates, or generating type-safe SDKs. Use when you need a relational database with Firebase, or when the user mentions SQL Connect or Data Connect.",
     "path": "category/database-sql-relational/firebase-data-connect-basics"
+  },
+  {
+    "id": "firebase-expert",
+    "name": "firebase-expert",
+    "category": "database-sql-relational",
+    "repository": "jeffallan-claude-skills",
+    "description": "Builds, secures and reviews Firebase apps with the modular JS SDK (firebase 13), firebase-admin 14 and Cloud Functions 2nd gen: Firestore data modeling, queries, indexes, transactions and offline cache, Firestore and Storage Security Rules with emulator tests, Firebase Authentication and Identity Platform (custom claims, session cookies, blocking functions), callable and event-triggered functions with secrets, App Check, Firebase Hosting and App Hosting deploys, and Firestore cost control. Use when code imports from firebase/*, firebase-admin or firebase-functions, when editing firestore.rules, storage.rules, firestore.indexes.json, firebase.json or apphosting.yaml, when choosing between Firestore, Realtime Database and SQL Connect, or when diagnosing permission-denied errors, missing-index errors, runaway read costs or functions that loop on their own writes. Not for Supabase, AWS Amplify or plain Google Cloud projects with no Firebase.",
+    "path": "category/database-sql-relational/firebase-expert"
   },
   {
     "id": "flux-kontext",
@@ -3616,6 +3632,14 @@
     "path": "category/database-sql-relational/skills-documentation-lookup"
   },
   {
+    "id": "skills-dx-scratch-def-configure",
+    "name": "skills-dx-scratch-def-configure",
+    "category": "database-sql-relational",
+    "repository": "forcedotcom-sf-skills",
+    "description": "Drafts or refines a schema-valid Salesforce DX scratch-def from natural language. Preview first (confirm card or refine diff); apply via this skill's helper only after consent that the draft/delta is unchanged \u2014 author scratch-def JSON only through the helper. Writes config/<purpose>-scratch-def.json (default project) under an existing SF DX project that already has config/ (requires existing config/). Refine sends a structured delta only (helper copy-through patches the base; catalog on new features only; whole-file diff; apply requires --out equal to --base; optional baseSha256 guards against the file changing between preview and write). Put product names (like Revenue Cloud) in features as-is. Also use for trial, shape/snapshot-only, underspecified, missing config/, multi-def ask-which, invalid JSON, or batch asks: invoke this skill, STOP, and write report.md on disk. Org creation and Dev Hub enablement belong to dx-org-manage / dx-org-devhub-configure. Not for those skills or SKU work.",
+    "path": "category/database-sql-relational/skills-dx-scratch-def-configure"
+  },
+  {
     "id": "skills-ecommerce-seo",
     "name": "skills-ecommerce-seo",
     "category": "database-sql-relational",
@@ -3686,6 +3710,14 @@
     "repository": "nowork-studio-notfair-plugin",
     "description": "Image SEO audit \u2014 make a site's images discoverable in Google Images and stop them from dragging down Core Web Vitals. Audits alt text quality and coverage, descriptive file names, modern formats (WebP/AVIF), dimensions and compression, responsive srcset, lazy-loading, explicit width/height (CLS), image sitemaps, and ImageObject structured data. Use this skill whenever the user asks about image SEO, alt text, Google Images ranking, image optimization for search, image file size hurting page speed, WebP/AVIF, or image structured data. Trigger on: \"image SEO\", \"alt text\", \"rank in Google Images\", \"optimize my images for search\", \"image alt tags\", \"WebP\", \"image compression SEO\", \"image sitemap\", \"ImageObject schema\", or any image-discoverability / image-performance question. For overall page speed use /seo-analysis; for generating new images use the brand image skills.",
     "path": "category/database-sql-relational/skills-image-seo"
+  },
+  {
+    "id": "skills-kumo-data-science",
+    "name": "skills-kumo-data-science",
+    "category": "database-sql-relational",
+    "repository": "nvidia-skills",
+    "description": "Use for KumoAI graphs and predictive models on relational data in a warehouse, an object store or local files: inspect, visualize or export a graph's schema and relationships; train a model, score data with a trained one, explain its predictions, diagnose its training, publish, reload or retain it, train or score on custom labels or rows, or tune it. Covers churn, propensity, fraud, recommendation, forecasting and link prediction. For a new model it checks that the request names the data, outcome and time window, confirms the inferred tables and task, then generates one notebook or script; it runs it only when asked, in the notebook or as a host job. Also use it, before any general jobs or workspace skill, for a job, schedule, run or cluster that runs a Kumo notebook or scores a model published from one: creating, scheduling, pausing, submitting or debugging it.",
+    "path": "category/database-sql-relational/skills-kumo-data-science"
   },
   {
     "id": "skills-local-seo-manager",
@@ -3830,6 +3862,14 @@
     "repository": "nowork-studio-notfair-plugin",
     "description": "Query and operate connected Google Search Console properties through NotFair MCP. Use for live GSC query or page performance, clicks, impressions, CTR, position, traffic changes, indexing status, URL inspection, sitemap reads or approved sitemap submission/removal, and Search Console MCP setup. Route full-site SEO audits to seo-analysis.",
     "path": "category/database-sql-relational/skills-search-console"
+  },
+  {
+    "id": "skills-secure-code-guardian",
+    "name": "skills-secure-code-guardian",
+    "category": "database-sql-relational",
+    "repository": "jeffallan-claude-skills",
+    "description": "Use when implementing authentication/authorization, securing user input, or preventing OWASP Top 10 vulnerabilities \u2014 including custom security implementations such as hashing passwords with bcrypt/argon2, sanitizing SQL queries with parameterized statements, configuring CORS/CSP headers, validating input with Zod, and setting up JWT tokens. Invoke for authentication, authorization, input validation, encryption, OWASP Top 10 prevention, secure session management, and security hardening. For pre-built OAuth/SSO integrations or standalone security audits, consider a more specialized skill.",
+    "path": "category/database-sql-relational/skills-secure-code-guardian"
   },
   {
     "id": "skills-seo-ai-visibility",

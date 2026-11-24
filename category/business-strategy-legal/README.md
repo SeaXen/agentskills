@@ -1,7 +1,7 @@
 # 📋 Business Strategy, Legal & HR
 
 > **Category**: `business-strategy-legal`  
-> **Total Curated Skills**: 414 skills  
+> **Total Curated Skills**: 417 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -264,6 +264,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`open-access-guide`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/open-access-guide) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Navigate open access policies, repositories, and legal full-text retrieval me... |
 | [`open-design-edit`](../../library/feimacode-open-design-agent-kit/skills/open-design-edit) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Steer one part of an existing design in one direction — bolder, quieter, denser, roomier, simpl... |
 | [`opencontracts-guide`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/opencontracts-guide) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Legal document annotation, versioning, and analysis platform |
+| [`openmotion-spec-sheet`](../../library/nexu-io-openmotion/skills/openmotion-spec-sheet) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Add a spec-table overlay to a presenter review: black dot-matrix table, condensed ... |
 | [`openspec-onboard`](../../library/feimacode-open-design-agent-kit/skills/openspec-onboard) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Guided onboarding for OpenSpec - walk through a complete workflow cycle with narration and real... |
 | [`operator-approval-loop`](../../library/affaan-m-ecc/skills/operator-approval-loop) | ⚪ Reserve | `affaan-m-ecc` | Operator approval contract with internal filing notices for agent-drafted outbound messages, ha... |
 | [`option-vol-analysis`](../../library/anthropics-financial-services/skills/option-vol-analysis) | ⚪ Reserve | `anthropics-financial-services` | Analyze option volatility by combining vol surface data, option pricing with Greeks, and histor... |
@@ -340,6 +341,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skill-lifeguard`](../../library/majiayu000-spellbook/skills/skill-lifeguard) | ⚪ Reserve | `majiayu000-spellbook` | Use when a skill is brittle, drifting, repeatedly failing, or needs a Reliable Skill Contract. ... |
 | [`skills-arquiteto-de-empresa`](../../library/alirezarezvani-claude-skills/skills/skills-arquiteto-de-empresa) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when a founder wants to document or design a whole company as version-controlled markdown (... |
 | [`skills-asc-ppp-pricing`](../../library/rorkai-app-store-connect-cli-skills/skills/skills-asc-ppp-pricing) | ⚪ Reserve | `rorkai-app-store-connect-cli-skills` | Set territory-specific pricing for subscriptions and in-app purchases using current asc setup, ... |
+| [`skills-asc-signing-setup`](../../library/rorkai-app-store-connect-cli-skills/skills/skills-asc-signing-setup) | ⚪ Reserve | `rorkai-app-store-connect-cli-skills` | Set up bundle IDs, capabilities, signing certificates, provisioning profiles, and encrypted sig... |
 | [`skills-bmad-agent-pm`](../../library/bmad-code-org-bmad-method/skills/skills-bmad-agent-pm) | ⚪ Reserve | `bmad-code-org-bmad-method` | John, the Product Manager: coaches planning documents out of the user, then updates or validate... |
 | [`skills-bmad-prd`](../../library/bmad-code-org-bmad-method/skills/skills-bmad-prd) | ⚪ Reserve | `bmad-code-org-bmad-method` | The earlier PRD workflow, kept for comparison with John the Product Manager (bmad-agent-pm), wh... |
 | [`skills-boardroom`](../../library/alirezarezvani-claude-skills/skills/skills-boardroom) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for /c-level-agents:boardroom, or a decision spanning several executive domains (a pricing ... |
@@ -414,6 +416,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`tailored-resume-generator`](../../library/composio-community-awesome-codex-skills/skills/tailored-resume-generator) | ⚪ Reserve | `composio-community-awesome-codex-skills` | Analyzes job descriptions and generates tailored resumes that highlight relevant experience, sk... |
 | [`teaser`](../../library/anthropics-financial-services/skills/teaser) | ⚪ Reserve | `anthropics-financial-services` | Draft anonymous one-page company teasers for sell-side M&A processes. Creates a compelling summ... |
 | [`technical-job-search`](../../library/github-awesome-copilot/skills/technical-job-search) | ⚪ Reserve | `github-awesome-copilot` | Use this skill when a software engineer asks for help with job search tasks: parsing or analyzi... |
+| [`templates-ppt-keynote`](../../library/nexu-io-openmotion/skills/templates-ppt-keynote) | ⚪ Reserve | `nexu-io-openmotion` | An operating-model redesign for a scaling logistics firm — the diagnosis, the target model, and... |
 | [`tiktok-shop-pricing`](../../library/nexscope-ai-ecommerce-skills/skills/tiktok-shop-pricing) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | Pricing strategy for TikTok — competitive pricing, commission impact, bundling, discount psycho... |
 | [`to-issues`](../../library/sickn33-agentic-awesome-skills/skills/to-issues) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker usi... |
 | [`to-prd`](../../library/sickn33-agentic-awesome-skills/skills/to-prd) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Turn the current conversation into a PRD and publish it to the project issue tracker — no inter... |

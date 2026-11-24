@@ -1,7 +1,7 @@
 # ✨ UI Motion, Animations & Polish
 
 > **Category**: `frontend-motion-animation`  
-> **Total Curated Skills**: 404 skills  
+> **Total Curated Skills**: 424 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -19,6 +19,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 
 | Skill Name | Status | Origin Repository | Description |
 | :--- | :---: | :--- | :--- |
+| [`05-by-animation-type`](../../library/dylantarre-animation-principles/skills/05-by-animation-type) | ⚪ Reserve | `dylantarre-animation-principles` |  |
 | [`3d-four-seasons`](../../library/mengto-skills/skills/3d-four-seasons) | ⚪ Reserve | `mengto-skills` | Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlig... |
 | [`3d-paper-material`](../../library/mengto-skills/skills/3d-paper-material) | ⚪ Reserve | `mengto-skills` | Build a paper sheet in Three.js that reads as paper up close — washi, cotton rag or kraft with ... |
 | [`3d-sky-background`](../../library/mengto-skills/skills/3d-sky-background) | ⚪ Reserve | `mengto-skills` | Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama,... |
@@ -41,6 +42,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`antislop-ui`](../../library/miqdadbadjuber-anti-slop/skills/antislop-ui) | ⚪ Reserve | `miqdadbadjuber-anti-slop` | UI and visual skill for antislop. Use when building or editing any interface: color, layout, co... |
 | [`appllama-app-design-skill`](../../library/appllama-appllama-skills/skills/appllama-app-design-skill) | ⚪ Reserve | `appllama-appllama-skills` | Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when desi... |
 | [`archviz`](../../library/arjun988-blender-skills/skills/archviz) | ⚪ Reserve | `arjun988-blender-skills` | Architectural visualization in Blender for interiors/exteriors with real-world scale, camera co... |
+| [`artifact-types-data`](../../library/jimliu-baoyu-design/skills/artifact-types-data) | ⚪ Reserve | `jimliu-baoyu-design` | Make and change a Data artifact: a dashboard, metrics page, KPI tracker, scorecard, data visual... |
 | [`ask-emil`](../../library/emilkowalski-skills/skills/ask-emil) | ⚪ Reserve | `emilkowalski-skills` | Ask which skill or flow fits your situation. A router over the skills in this repo. |
 | [`ask-sonner`](../../library/emilkowalski-skills/skills/ask-sonner) | ⚪ Reserve | `emilkowalski-skills` | Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toas... |
 | [`asset-pipeline`](../../library/rehan-remade-universal-modder/skills/asset-pipeline) | ⚪ Reserve | `rehan-remade-universal-modder` | Turn generated or hand-made art into exactly what a game engine loads. Covers sprite cutout, tr... |
@@ -54,6 +56,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`blender-animation`](../../library/el4cteo-blender-skills/skills/blender-animation) | ⚪ Reserve | `el4cteo-blender-skills` | Animation in Blender 5.3 - slotted/layered actions and the channelbag API, Python keyframing, F... |
 | [`blender-motion-state-inspection`](../../library/affaan-m-ecc/skills/blender-motion-state-inspection) | ⚪ Reserve | `affaan-m-ecc` | Use this skill when inspecting Blender characters, rigs, poses, animation retargeting, ground c... |
 | [`blender-rendering`](../../library/el4cteo-blender-skills/skills/blender-rendering) | ⚪ Reserve | `el4cteo-blender-skills` | Render with Blender 5.3 Cycles/EEVEE/Workbench - quality presets, GPU setup, adaptive sampling,... |
+| [`blender-scenario-blender-animation`](../../library/scenario-labs-skills/skills/blender-scenario-blender-animation) | ⚪ Reserve | `scenario-labs-skills` | Use when animating characters or objects in Blender through Python, a bouncing ball, walk or ru... |
 | [`blender-simulation`](../../library/el4cteo-blender-skills/skills/blender-simulation) | ⚪ Reserve | `el4cteo-blender-skills` | Physics in Blender 5.3 - rigid bodies (density mass, shapes, bake to keys), classic cloth prese... |
 | [`blender-video-editing`](../../library/el4cteo-blender-skills/skills/blender-video-editing) | ⚪ Reserve | `el4cteo-blender-skills` | Video in Blender 5.3 - Video Sequencer edits from Python (clips, image sequences, crossfades, t... |
 | [`brag-slim`](../../library/latent-spaces-brag/skills/brag-slim) | ⚪ Reserve | `latent-spaces-brag` | Turn a project directory or a website URL into a short, shareable launch video with music, moti... |
@@ -207,8 +210,6 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`migration`](../../library/juliusbrussee-caveman/skills/migration) | ⚪ Reserve | `juliusbrussee-caveman` | Implement reversible compatibility-safe transitions. Use for schema, data, API, protocol, confi... |
 | [`minimalist-ui`](../../library/sickn33-agentic-awesome-skills/skills/minimalist-ui) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, rest... |
 | [`mobile-native`](../../library/emilkowalski-skills/skills/mobile-native) | ⚪ Reserve | `emilkowalski-skills` | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a websi... |
-| [`modern-web-guidance`](../../library/vercel-labs-agent-browser/skills/modern-web-guidance) | ⚪ Reserve | `vercel-labs-agent-browser` | Apply Chrome's Modern Web Guidance to frontend code, then verify the built page in a real brows... |
-| [`motion`](../../library/membranedev-application-skills/skills/motion) | ⚪ Reserve | `membranedev-application-skills` | Motion integration. Manage Workspaces. Use when the user wants to interact with Motion data. |
 | [`motion-advanced`](../../library/affaan-m-ecc/skills/motion-advanced) | ⚪ Reserve | `affaan-m-ecc` | Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path... |
 | [`motion-broll`](../../library/barty-bart-motion-graphics/skills/motion-broll) | ⚪ Reserve | `barty-bart-motion-graphics` | Turn a talking-head video and its transcript into motion-graphic B-roll timed to the speaker's ... |
 | [`motion-director`](../../library/jimliu-baoyu-design/skills/motion-director) | ⚪ Reserve | `jimliu-baoyu-design` | Use this to make a finished motion video that has something to say: an explainer, a product or ... |
@@ -229,8 +230,19 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`op7418-guizang-social-card-skill`](../../library/op7418-guizang-social-card-skill/skills/op7418-guizang-social-card-skill) | ⚪ Reserve | `op7418-guizang-social-card-skill` | Generate Guizang-style social card image sets, Live Photo motion cards, material-first Live Pho... |
 | [`open-design-new`](../../library/feimacode-open-design-agent-kit/skills/open-design-new) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Start a new design by picking what to make (prototype, app screens, mobile app, slides, documen... |
 | [`openmotion-brandkit`](../../library/nexu-io-openmotion/skills/openmotion-brandkit) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Prepare a reusable Brandkit and motion-design brief from user-supplied brand facts... |
+| [`openmotion-clay-explainer`](../../library/nexu-io-openmotion/skills/openmotion-clay-explainer) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Tell a simple science or story idea with plasticine characters, soft studio light ... |
+| [`openmotion-color-pop-poster`](../../library/nexu-io-openmotion/skills/openmotion-color-pop-poster) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Animate a colour-pop promo poster: two high-contrast saturated colours, a huge hea... |
 | [`openmotion-director`](../../library/nexu-io-openmotion/skills/openmotion-director) | ⚪ Reserve | `nexu-io-openmotion` | Plan and create original motion videos and motion graphics with OpenMotion. Use for “做一个 motion... |
+| [`openmotion-felt-stop-motion`](../../library/nexu-io-openmotion/skills/openmotion-felt-stop-motion) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make warm handmade felt scenes with stitched edges, cosy props and stop-motion wob... |
+| [`openmotion-flat-lay-product`](../../library/nexu-io-openmotion/skills/openmotion-flat-lay-product) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Turn product shots into an overhead flat-lay animation where each item drops onto ... |
+| [`openmotion-growth-teardown`](../../library/nexu-io-openmotion/skills/openmotion-growth-teardown) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Reverse-engineer how a company grew and turn it into a sourced growth-map video. U... |
+| [`openmotion-motion-graphic-placement`](../../library/nexu-io-openmotion/skills/openmotion-motion-graphic-placement) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Plan where motion graphics go in a talking video: tie each graphic to a line that ... |
+| [`openmotion-paper-stop-motion`](../../library/nexu-io-openmotion/skills/openmotion-paper-stop-motion) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Explain how something works with flat cut-paper pieces, sticky notes and red marke... |
+| [`openmotion-pop-style`](../../library/nexu-io-openmotion/skills/openmotion-pop-style) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Cut a loud pop-art promo: flat primary colour blocks, Ben-Day dots, thick black ou... |
 | [`openmotion-presenter-story`](../../library/nexu-io-openmotion/skills/openmotion-presenter-story) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Adapt presenter-led videos using reusable motion design recipes for listicles, wor... |
+| [`openmotion-storyboard-to-motion`](../../library/nexu-io-openmotion/skills/openmotion-storyboard-to-motion) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Turn an approved static storyboard into a multi-shot motion piece where every shot... |
+| [`openmotion-velocity-lines`](../../library/nexu-io-openmotion/skills/openmotion-velocity-lines) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a fast promo where blue speed streaks, motion-blurred words and pulsing rings... |
+| [`openmotion-website-launch`](../../library/nexu-io-openmotion/skills/openmotion-website-launch) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a 15–30 second launch film from a product website, using its real logo, colou... |
 | [`optimize-threejs-games`](../../library/mengto-skills/skills/optimize-threejs-games) | ⚪ Reserve | `mengto-skills` | Profile, diagnose, and improve Three.js or WebGL game performance without regressing gameplay. ... |
 | [`orca-jira`](../../library/stablyai-orca/skills/orca-jira) | ⚪ Reserve | `stablyai-orca` | Jira issue work through Orca's CLI. Use when working from a linked Jira issue, finishing work w... |
 | [`outlier-post-finder`](../../library/scrapecreators-social-media-research-skills/skills/outlier-post-finder) | ⚪ Reserve | `scrapecreators-social-media-research-skills` | Use when the user wants to find posts, videos, reels, shorts, tweets, or social content that ov... |
@@ -358,17 +370,25 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-open-design-new`](../../library/feimacode-open-design-agent-kit/skills/skills-open-design-new) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Start a new design by picking what to make (prototype, app screens, mobile app, slides, documen... |
 | [`skills-openmotion-director`](../../library/nexu-io-openmotion/skills/skills-openmotion-director) | ⚪ Reserve | `nexu-io-openmotion` | Plan and create original motion videos and motion graphics with OpenMotion. Use for “做一个 motion... |
 | [`skills-openmotion-template-to-video`](../../library/nexu-io-openmotion/skills/skills-openmotion-template-to-video) | ⚪ Reserve | `nexu-io-openmotion` | Browse, compare and recommend OpenMotion catalog templates with a visible library preview, or m... |
+| [`skills-openmotion-video-to-template`](../../library/nexu-io-openmotion/skills/skills-openmotion-video-to-template) | ⚪ Reserve | `nexu-io-openmotion` | Rebuild a reference video (pure motion graphics or mixed media with products, people, or audio)... |
 | [`skills-pick-ui-library`](../../library/emilkowalski-skills/skills/skills-pick-ui-library) | ⚪ Reserve | `emilkowalski-skills` | Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command... |
 | [`skills-popups`](../../library/coreyhaines31-marketingskills/skills/skills-popups) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, o... |
 | [`skills-prototype`](../../library/emilkowalski-skills/skills/skills-prototype) | ⚪ Reserve | `emilkowalski-skills` | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visua... |
+| [`skills-react-native-expert`](../../library/jeffallan-claude-skills/skills/skills-react-native-expert) | ⚪ Reserve | `jeffallan-claude-skills` | Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Im... |
 | [`skills-remotion-maps`](../../library/remotion-dev-skills/skills/skills-remotion-maps) | ⚪ Reserve | `remotion-dev-skills` | Remotion Map animation knowledge |
 | [`skills-remotion-markup`](../../library/remotion-dev-skills/skills/skills-remotion-markup) | ⚪ Reserve | `remotion-dev-skills` | Content, animation and effects best practices |
 | [`skills-remove-animations`](../../library/emilkowalski-skills/skills/skills-remove-animations) | ⚪ Reserve | `emilkowalski-skills` | Find the animations an interface doesn't need and remove them — motion on keyboard actions, hig... |
 | [`skills-render`](../../library/earthtojake-text-to-cad/skills/skills-render) | ⚪ Reserve | `earthtojake-text-to-cad` | Renders photoreal images and videos of a text-to-cad model, a STEP or an xbf with Blender, for ... |
 | [`skills-review-animations`](../../library/emilkowalski-skills/skills/skills-review-animations) | ⚪ Reserve | `emilkowalski-skills` | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design ... |
 | [`skills-scenario-3d`](../../library/scenario-labs-skills/skills/skills-scenario-3d) | ⚪ Reserve | `scenario-labs-skills` | Use when generating or handling 3D assets through the Scenario MCP server, including text-to-3D... |
+| [`skills-scenario-kinetic-film`](../../library/scenario-labs-skills/skills/skills-scenario-kinetic-film) | ⚪ Reserve | `scenario-labs-skills` | Use when making a launch film, game teaser, trailer, product promo or brand film from a brief i... |
 | [`skills-scenario-kinetic-music-video`](../../library/scenario-labs-skills/skills/skills-scenario-kinetic-music-video) | ⚪ Reserve | `scenario-labs-skills` | Use when turning a song into a kinetic-typography or motion-design music video, lyric video, vi... |
+| [`skills-scenario-kling`](../../library/scenario-labs-skills/skills/skills-scenario-kling) | ⚪ Reserve | `scenario-labs-skills` | Use when generating or editing video with Kling models on Scenario via MCP: text-to-video, imag... |
+| [`skills-scenario-meshy`](../../library/scenario-labs-skills/skills/skills-scenario-meshy) | ⚪ Reserve | `scenario-labs-skills` | Use when creating or refining 3D assets with Meshy models on Scenario via MCP: image-to-3D from... |
 | [`skills-scenario-sprite-animation`](../../library/scenario-labs-skills/skills/skills-scenario-sprite-animation) | ⚪ Reserve | `scenario-labs-skills` | Use when animating 2D game art with Scenario: walk, idle or attack cycles in 4 or 8 directions,... |
+| [`skills-scenario-video`](../../library/scenario-labs-skills/skills/skills-scenario-video) | ⚪ Reserve | `scenario-labs-skills` | Use when generating or editing video on Scenario via MCP: text-to-video, a music video from a s... |
+| [`skills-scenario-video-to-motion`](../../library/scenario-labs-skills/skills/skills-scenario-video-to-motion) | ⚪ Reserve | `scenario-labs-skills` | Use when turning a reference video into 3D character animation through the Scenario MCP: marker... |
+| [`skills-taste-design`](../../library/google-labs-code-stitch-skills/skills/skills-taste-design) | ⚪ Reserve | `google-labs-code-stitch-skills` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that e... |
 | [`skills-video-hyperframes`](../../library/feimacode-open-design-agent-kit/skills/skills-video-hyperframes) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Hyperframes / Remotion-compatible continuous frame animation with autoplay support. |
 | [`skills-video2dsprite`](../../library/0x0funky-agent-sprite-forge/skills/skills-video2dsprite) | ⚪ Reserve | `0x0funky-agent-sprite-forge` | Turn one approved master still into a character's whole animated sprite set - one image-to-vide... |
 | [`skills-write-swift`](../../library/emilkowalski-skills/skills/skills-write-swift) | ⚪ Reserve | `emilkowalski-skills` | How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approa... |

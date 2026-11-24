@@ -1,7 +1,7 @@
 # 🚀 DevOps, Containers & Deployment
 
 > **Category**: `devops-docker-cicd`  
-> **Total Curated Skills**: 661 skills  
+> **Total Curated Skills**: 667 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -399,6 +399,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`kustomize`](../../library/sickn33-agentic-awesome-skills/skills/kustomize) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Customize Kubernetes manifests without templating using Kustomize. |
 | [`land-and-deploy`](../../library/garrytan-gstack/skills/land-and-deploy) | ⚪ Reserve | `garrytan-gstack` | Land and deploy workflow. (gstack) |
 | [`landing-experience-checker`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/landing-experience-checker) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "pre-launch check the landing page", "run a Quality-Score preflight",... |
+| [`langchain-managed-deep-agents`](../../library/langchain-ai-langchain-skills/skills/langchain-managed-deep-agents) | ⚪ Reserve | `langchain-ai-langchain-skills` | Use when building, testing, or deploying a Managed Deep Agent in LangSmith with the mda CLI, or... |
 | [`langgraph-cli`](../../library/langchain-ai-langchain-skills/skills/langgraph-cli) | ⚪ Reserve | `langchain-ai-langchain-skills` | INVOKE THIS SKILL when using the langgraph CLI to scaffold, develop, build, or deploy LangGraph... |
 | [`latchbio-integration`](../../library/davila7-claude-code-templates/skills/latchbio-integration) | ⚪ Reserve | `davila7-claude-code-templates` | Latch platform for bioinformatics workflows. Build pipelines with Latch SDK, @workflow/@task de... |
 | [`launch-nemo-rl`](../../library/nvidia-skills/skills/launch-nemo-rl) | ⚪ Reserve | `nvidia-skills` | Playbook for launching, monitoring, stopping, and debugging NeMo-RL recipes on a Kubernetes clu... |
@@ -598,6 +599,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-kubernetes-operator`](../../library/alirezarezvani-claude-skills/skills/skills-kubernetes-operator) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, ... |
 | [`skills-kubernetes-patterns`](../../library/affaan-m-ecc/skills/skills-kubernetes-patterns) | ⚪ Reserve | `affaan-m-ecc` | Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret ... |
 | [`skills-legacy-sentry-setup-ai-monitoring`](../../library/getsentry-sentry-for-ai/skills/skills-legacy-sentry-setup-ai-monitoring) | ⚪ Reserve | `getsentry-sentry-for-ai` | Setup Sentry AI Agent Monitoring in any project. Use when asked to monitor LLM calls, track AI ... |
+| [`skills-managed-agent`](../../library/ruvnet-ruflo/skills/skills-managed-agent) | ⚪ Reserve | `ruvnet-ruflo` | Run an Anthropic Claude Managed Agent — a cloud agent harness (container + filesystem + tools),... |
 | [`skills-managed-deep-agents`](../../library/langchain-ai-langchain-skills/skills/skills-managed-deep-agents) | ⚪ Reserve | `langchain-ai-langchain-skills` | INVOKE THIS SKILL when building, testing, or deploying Managed Deep Agents in LangSmith. Walks ... |
 | [`skills-melonjs-deployment`](../../library/melonjs-melonjs/skills/skills-melonjs-deployment) | ⚪ Reserve | `melonjs-melonjs` | Use this skill when packaging, shipping or scaffolding a melonJS game — starting a project with... |
 | [`skills-melonjs-getting-started`](../../library/melonjs-melonjs/skills/skills-melonjs-getting-started) | ⚪ Reserve | `melonjs-melonjs` | Use this skill when starting or bootstrapping a melonJS game, creating the Application, choosin... |
@@ -623,7 +625,11 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-runpod-serverless-deploy`](../../library/runpod-runpod-plugins-official/skills/skills-runpod-serverless-deploy) | ⚪ Reserve | `runpod-runpod-plugins-official` | Bring any source (a HuggingFace repo, a ComfyUI workflow, a Hub release, a custom container |
 | [`skills-runpod-templates`](../../library/runpod-runpod-plugins-official/skills/skills-runpod-templates) | ⚪ Reserve | `runpod-runpod-plugins-official` | Find, use, and troubleshoot official Runpod Pod templates, including ComfyUI workflow model met... |
 | [`skills-senior-devops`](../../library/alirezarezvani-claude-skills/skills/skills-senior-devops) | ⚪ Reserve | `alirezarezvani-claude-skills` | Set up CI/CD pipelines, infrastructure as code, containers and deployments on AWS, GCP or Azure... |
+| [`skills-service-helpagent-coordinate`](../../library/forcedotcom-sf-skills/skills/skills-service-helpagent-coordinate) | ⚪ Reserve | `forcedotcom-sf-skills` | Use to set up, configure, ground, or go live with a Salesforce Help Agent (an Agentforce Servic... |
 | [`skills-ship-gate`](../../library/alirezarezvani-claude-skills/skills/skills-ship-gate) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use before deploying or going live ('am I ready to ship', 'can I deploy', 'preflight check'). S... |
+| [`skills-tao-launch-workflow`](../../library/nvidia-skills/skills/skills-tao-launch-workflow) | ⚪ Reserve | `nvidia-skills` | The mandatory pre-launch gate and four-verb execution contract for every TAO workflow or action... |
+| [`skills-tao-run-on-brev`](../../library/nvidia-skills/skills/skills-tao-run-on-brev) | ⚪ Reserve | `nvidia-skills` | Run a TAO training/evaluation/inference container on an NVIDIA Brev GPU instance. Instance prov... |
+| [`skills-terraform-engineer`](../../library/jeffallan-claude-skills/skills/skills-terraform-engineer) | ⚪ Reserve | `jeffallan-claude-skills` | Use when implementing infrastructure as code with Terraform across AWS, Azure, or GCP. Invoke f... |
 | [`snyk-agent-scan-compliance`](../../library/samber-cc-skills/skills/snyk-agent-scan-compliance) | ⚪ Reserve | `samber-cc-skills` | Compliance expert for snyk-agent-scan — the agent skill file scanner — NOT for other Snyk CLI t... |
 | [`social-metadata-hardening`](../../library/sickn33-agentic-awesome-skills/skills/social-metadata-hardening) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, What... |
 | [`solana-agent-kit`](../../library/internet-court-internet-court-skill/skills/solana-agent-kit) | ⚪ Reserve | `internet-court-internet-court-skill` | Comprehensive guide for building AI agents that interact with Solana blockchain using SendAI's ... |

@@ -1,7 +1,7 @@
 # 🧮 Algorithms, Logic & Math
 
 > **Category**: `algorithms-logic`  
-> **Total Curated Skills**: 277 skills  
+> **Total Curated Skills**: 279 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -66,6 +66,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`capacity-planner`](../../library/alirezarezvani-claude-skills/skills/capacity-planner) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when an ops leader (Director of CX, Head of Support, VP Ops, Head of BizOps, Head of IT ops... |
 | [`ce-proof`](../../library/everyinc-compound-engineering-plugin/skills/ce-proof) | ⚪ Reserve | `everyinc-compound-engineering-plugin` | Publish, read, comment on, or edit markdown in Proof. Use for Proof links, sharing specs/plans/... |
 | [`chief-customer-officer-advisor`](../../library/alirezarezvani-claude-skills/skills/chief-customer-officer-advisor) | ⚪ Reserve | `alirezarezvani-claude-skills` | Chief Customer Officer advisory for startups: retention decomposition (gross retention vs NRR h... |
+| [`ci-validation-gates`](../../library/github-gh-aw/skills/ci-validation-gates) | ⚪ Reserve | `github-gh-aw` | Defensive CI/CD patterns: semver validation, token checks, retry logic, draft detection — earne... |
 | [`cloud-bigquery-observability`](../../library/google-skills/skills/cloud-bigquery-observability) | ⚪ Reserve | `google-skills` | Provides data-retrieval best practices, tool selection guidance, and performant SQL query synta... |
 | [`cloud-secops-detection-engineering`](../../library/google-skills/skills/cloud-secops-detection-engineering) | ⚪ Reserve | `google-skills` | Author, validate, test, and deploy YARA-L 2.0 detection rules and evaluate end-to-end detection... |
 | [`code-polish`](../../library/sickn33-agentic-awesome-skills/skills/code-polish) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to... |
@@ -250,6 +251,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-resilience`](../../library/codewithmukesh-dotnet-claude-kit/skills/skills-resilience) | ⚪ Reserve | `codewithmukesh-dotnet-claude-kit` | Resilience patterns for .NET 10 applications using Polly v8. Covers retry, circuit breaker, tim... |
 | [`skills-siege`](../../library/anthropics-claude-plugins-official/skills/skills-siege) | ⚪ Reserve | `anthropics-claude-plugins-official` | Work on one hard mathematics problem in rounds: each round a judge writes a few self-contained ... |
 | [`skills-solo`](../../library/anthropics-claude-plugins-official/skills/skills-solo) | ⚪ Reserve | `anthropics-claude-plugins-official` | Work on one hard mathematics problem in this session yourself, with no sub-agents: reason in st... |
+| [`skills-tao-run-automl`](../../library/nvidia-skills/skills/skills-tao-run-automl) | ⚪ Reserve | `nvidia-skills` | Run container-backed AutoML / hyperparameter optimization (HPO) for NVIDIA TAO networks using A... |
 | [`skills-tax-prep`](../../library/anthropics-knowledge-work/skills/skills-tax-prep) | ⚪ Reserve | `anthropics-knowledge-work` | Prepares tax materials as a two-link chain — month-end-prep confirms the books are closed and r... |
 | [`skills-ui`](../../library/tw93-waza/skills/skills-ui) | ⚪ Reserve | `tw93-waza` | Produces distinctive production UI and screenshot-grounded visual polish. Use when building or ... |
 | [`skills-validate-data`](../../library/anthropics-knowledge-work/skills/skills-validate-data) | ⚪ Reserve | `anthropics-knowledge-work` | QA an analysis before sharing -- methodology, accuracy, and bias checks. Use when reviewing an ... |

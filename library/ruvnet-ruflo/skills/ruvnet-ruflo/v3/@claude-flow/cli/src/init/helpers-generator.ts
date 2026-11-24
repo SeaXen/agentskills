@@ -4,6 +4,7 @@
  */
 
 import type { InitOptions } from './types.js';
+import { ourSpec, type ReleaseChannel } from './pinning.js';
 import { generateStatuslineScript, generateStatuslineHook } from './statusline-generator.js';
 
 // ADR-127 Phase 4 — attribution is opt-in (#1670 / #2089).
@@ -67,7 +68,7 @@ const TOOL_FAILURE_EXPR =
 /**
  * Generate pre-commit hook script
  */
-export function generatePreCommitHook(): string {
+export function generatePreCommitHook(channel: ReleaseChannel = 'pinned'): string {
   return `#!/bin/bash
 # Ruflo Pre-Commit Hook
 # Validates code quality before commit
@@ -83,7 +84,7 @@ STAGED_FILES=$(git diff --cached --name-only --diff-filter=ACM)
 for FILE in $STAGED_FILES; do
   if [[ "$FILE" =~ \\.(ts|js|tsx|jsx)$ ]]; then
     echo "  Validating: $FILE"
-    npx @claude-flow/cli hooks pre-edit --file "$FILE" --validate-syntax 2>/dev/null || true
+    npx ${ourSpec('@claude-flow/cli', channel)} hooks pre-edit --file "$FILE" --validate-syntax 2>/dev/null || true
   fi
 done
 
@@ -100,7 +101,7 @@ echo "✅ Pre-commit checks complete"
 /**
  * Generate post-commit hook script
  */
-export function generatePostCommitHook(): string {
+export function generatePostCommitHook(channel: ReleaseChannel = 'pinned'): string {
   return `#!/bin/bash
 # Ruflo Post-Commit Hook
 # Records commit metrics and trains patterns
@@ -111,7 +112,7 @@ COMMIT_MSG=$(git log -1 --pretty=%B)
 echo "📊 Recording commit metrics..."
 
 # Notify ruflo of commit
-npx ruflo@latest hooks notify \\
+npx ${ourSpec('ruflo', channel)} hooks notify \\
   --message "Commit: $COMMIT_MSG" \\
   --level info \\
   --metadata '{"hash": "'$COMMIT_HASH'"}' 2>/dev/null || true
@@ -486,7 +487,8 @@ module.exports = commands;
 
 // Literal-word root guard mirrored in the mod and both shipped classic helpers.
 const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, depth = 0) {
-  // mask has one letter per character of word: 'u' unquoted, 'q' quoted or escaped (only unquoted braces expand).
+  // mask has one letter per character of word: 'u' unquoted, 'd' double-quoted, 'q' otherwise quoted or escaped
+  // (only unquoted braces expand; a parameter's default expands unquoted or double-quoted).
   let word = '', mask = '', quote = '', started = false, redirect = false
   let ansiNul = false // a NUL inside $'...' ends that string, as in bash
   let inRm = false, optionsEnded = false, recursive = false, force = false, root = false
@@ -519,9 +521,11 @@ const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, dept
   }
   // Past the rescan bound (or the brace budget), a string is judged by its tokens: an rm and a possible root operand
   // anywhere in it deny. Quote characters are dropped first, so r"m" is still rm; a path token with braces may expand to /.
+  const looseTokens = (text) => text.replace(/["'\\]/g, '').split(/[\s;&|()\x60$]+/)
+  const isRm = (t) => t === 'rm' || t.endsWith('/rm')
   const looseRootDelete = (text) => {
-    const tokens = text.replace(/["'\\]/g, '').split(/[\s;&|()\x60$]+/)
-    return tokens.some(t => t === 'rm' || t.endsWith('/rm')) && tokens.some(t => isRoot(t) || (t.includes('/') && /[{}]/.test(t)))
+    const tokens = looseTokens(text)
+    return tokens.some(isRm) && tokens.some(t => isRoot(t) || (t.includes('/') && /[{}]/.test(t)))
   }
   // Bash brace expansion of one word ({a,b} lists, nested or glued to text), and nothing else: no {1..3} sequences, and
   // nothing inside parameter braces after a dollar sign. Only unquoted braces and commas count. Iterative and bounded:
@@ -582,10 +586,42 @@ const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, dept
     } else root = root || isRoot(w)
     return inRm && recursive && force && root
   }
+  // The word as the shell reads it with its parameters unset: a default (dollar-brace X:-word, X-word, X:=word or
+  // X=word) becomes its word, taken literally, and an alternate (X:+word, X+word) becomes nothing. Undefined when the
+  // word has neither. Linear: nested parameters are frames on a stack, not recursion.
+  const unsetDefaults = (text, marks) => {
+    if (!text.includes('$' + '{')) return undefined
+    const frames = [{ out: '', outMarks: '', op: '', nest: 0 }]
+    const param = /!?(?:[a-z_][a-z0-9_]*(?:\[[^\]]*\])?|[0-9]+|[@*#?$!-]):?([-=+])/y
+    let found = false
+    for (let k = 0; k < text.length; k++) {
+      const top = frames[frames.length - 1], c = text[k], live = marks[k] !== 'q'
+      if (live && c === '$' && text[k + 1] === '{' && marks[k + 1] !== 'q') {
+        param.lastIndex = k + 2
+        const m = param.exec(text)
+        if (m) { frames.push({ out: '', outMarks: '', op: m[1], nest: 0 }); k = param.lastIndex - 1; found = true; continue }
+      }
+      if (live && c === '}' && frames.length > 1 && top.nest === 0) {
+        frames.pop()
+        const parent = frames[frames.length - 1]
+        if (top.op !== '+') { parent.out += top.out; parent.outMarks += 'q'.repeat(top.out.length) }
+        continue
+      }
+      if (live && c === '{') top.nest++
+      else if (live && c === '}' && top.nest > 0) top.nest--
+      top.out += c; top.outMarks += marks[k]
+    }
+    return found && frames.length === 1 ? [frames[0].out, frames[0].outMarks] : undefined
+  }
   const finishWord = () => {
     if (!started) return false
     const text = word, marks = mask
     word = ''; mask = ''; started = false
+    // A default is a word the shell may use instead: rm -rf with a default of / deletes the root when it is unset.
+    const unset = unsetDefaults(text, marks)
+    return judgeWord(text, marks) || (unset !== undefined && judgeWord(unset[0], unset[1]))
+  }
+  const judgeWord = (text, marks) => {
     // Literal shell strings (e.g. sh -c 'rm -rf /', or sh -c '{rm,-rf,/}') also carried the old guard.
     // Bound rescanning to four levels; beyond that judge the string by its tokens.
     if (/[\s;&|()\x60{]/.test(text)) {
@@ -618,6 +654,38 @@ const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, dept
     }
     return [j, depth < 4 ? hasRootDelete(body, depth + 1) : looseRootDelete(body)]
   }
+  // The index of the parenthesis closing the one at open, past quoted and ANSI-C quoted text, escapes, comments and
+  // backtick substitutions, or -1. After one never closes none is looked for again in this scan (the shell rejects the
+  // command), so the scan stays linear and the rest is read as before, with ( and ) as separators, but a command
+  // with an rm in it is refused. A case pattern's ) is still read as the close.
+  let unclosedParen = false
+  const closeParen = (open) => {
+    if (unclosedParen) return -1
+    let level = 0
+    for (let j = open; j < command.length; j++) {
+      const c = command[j]
+      if (c === '\\') j++
+      else if (c === '$' && command[j + 1] === "'") {
+        for (j += 2; j < command.length && command[j] !== "'"; j++) if (command[j] === '\\') j++
+      } else if (c === '#' && /[\s;&|()<>]/.test(command[j - 1])) {
+        while (j + 1 < command.length && command[j + 1] !== '\n') j++
+      } else if (c === "'" || c === '"' || c === '\x60') {
+        for (j++; j < command.length && command[j] !== c; j++) if (c !== "'" && command[j] === '\\') j++
+      } else if (c === '(') level++
+      else if (c === ')' && --level === 0) return j
+    }
+    unclosedParen = true
+    return -1
+  }
+  // A $(...) substitution from its dollar sign: the body is scanned as written and its output taken as empty, as a
+  // backtick one's is. $((...)) is arithmetic, a number: its body is still scanned (it may hold a substitution) and
+  // a digit stands in the word for it. Returns the closing parenthesis, whether the body deletes the root, and the
+  // text the word keeps.
+  const parenSubstitution = (at) => {
+    const end = closeParen(at + 1)
+    const body = command.slice(at + 2, end)
+    return [end, depth < 4 ? hasRootDelete(body, depth + 1) : looseRootDelete(body), command[at + 2] === '(' ? '0' : '']
+  }
   const finishCommand = () => {
     const denied = inRm && recursive && force && root
     inRm = optionsEnded = recursive = force = root = false
@@ -647,12 +715,19 @@ const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, dept
         if (command[end + 1] === '#') { word += '\u0001'; mask += 'q' }
         i = end
       }
+      else if (quote === '"' && char === '$' && command[i + 1] === '(' && closeParen(i + 1) > i) {
+        const [end, denied, kept] = parenSubstitution(i)
+        if (denied) return true
+        word += kept; mask += 'q'.repeat(kept.length)
+        if (command[end + 1] === '#') { word += '\u0001'; mask += 'q' }
+        i = end
+      }
       else if (quote === '"' && char === '\\' && i + 1 < command.length &&
         (command[i + 1] === '"' || command[i + 1] === '\\' || command[i + 1] === '$' ||
           command.charCodeAt(i + 1) === 96 || command[i + 1] === '\n')) {
         const next = command[++i]
         if (next !== '\n') { word += next; mask += 'q' }
-      } else { word += char; mask += 'q' }
+      } else { word += char; mask += quote === '"' ? 'd' : 'q' }
       continue
     }
     if (char === '\\' && i + 1 < command.length) {
@@ -664,6 +739,12 @@ const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, dept
       // and the word has started (a # right after it is not a comment).
       const [end, denied] = substitution(i + 1, false)
       if (denied) return true
+      i = end; started = true
+    } else if (char === '$' && command[i + 1] === '(' && closeParen(i + 1) > i) {
+      // $(...) is a command substitution too, and the rm being parsed keeps its state across it.
+      const [end, denied, kept] = parenSubstitution(i)
+      if (denied) return true
+      word += kept; mask += 'q'.repeat(kept.length)
       i = end; started = true
     } else if (char === '$' && (command[i + 1] === "'" || command[i + 1] === '"')) {
       // ANSI-C ($'...': escapes decoded) and locale ($"...") quoting: the $ is not part of the word.
@@ -683,7 +764,7 @@ const ROOT_DELETE_CHECK_SOURCE = String.raw`function hasRootDelete(command, dept
       word += char; mask += 'u'; started = true
     }
   }
-  return finishWord() || finishCommand()
+  return finishWord() || finishCommand() || (unclosedParen && looseTokens(command).some(isRm))
 }
 
 // A fork bomb's definition as bash reads it, whatever the spacing or the name: f(){ f|f& }, function f { f|f& },
@@ -819,6 +900,22 @@ export function generateHookHandler(): string {
     '  let hookInput = {};',
     '  if (stdinData.trim()) {',
     '    try { hookInput = JSON.parse(stdinData); } catch (e) { /* ignore */ }',
+    '  }',
+    // Codex reads a hook's stdout as hook JSON when it starts with `{` or `[`
+    // (its payloads carry turn_id, #3163): collect the reports and emit them
+    // once at exit, as additionalContext where the event takes it, else on stderr.
+    "  if (command !== 'pre-bash' && hookInput && typeof hookInput.turn_id === 'string') {",
+    "    var codexEvent = String(hookInput.hook_event_name || (command === 'route' ? 'UserPromptSubmit' : command === 'session-restore' ? 'SessionStart' : ''));",
+    '    var codexLines = [];',
+    "    console.log = function () { codexLines.push(require('util').format.apply(null, arguments)); };",
+    "    process.once('exit', function () {",
+    "      var text = codexLines.join('\\n').trim();",
+    '      if (!text) return;',
+    "      try {",
+    "        if (codexEvent === 'UserPromptSubmit' || codexEvent === 'SessionStart') fs.writeSync(1, JSON.stringify({ hookSpecificOutput: { hookEventName: codexEvent, additionalContext: text } }) + '\\n');",
+    "        else fs.writeSync(2, text + '\\n');",
+    '      } catch (e) { /* closed pipe */ }',
+    '    });',
     '  }',
     '  // Prefer stdin fields, then env, then argv. `hookInput.toolInput` is an',
     '  // object (e.g. {command:"ls"}); falling back to it directly bound prompt',
@@ -1296,7 +1393,8 @@ export function generateIntelligenceStub(): string {
  * This ESM script handles import/sync/status commands gracefully when
  * @claude-flow/memory is not installed. Gets overwritten when source copy succeeds.
  */
-export function generateAutoMemoryHook(): string {
+export function generateAutoMemoryHook(channel: ReleaseChannel = 'pinned'): string {
+  const ruflo = `npx ${ourSpec('ruflo', channel)}`;
   return `#!/usr/bin/env node
 /**
  * Auto Memory Bridge Hook (ADR-048/049) — Minimal Fallback
@@ -1332,7 +1430,7 @@ const dim = (msg) => console.log(\`  \${DIM}\${msg}\${RESET}\`);
 // unresolvable — self-learning imports are a no-op and the user must be told.
 function warnMemoryUnavailable() {
   const l1 = \`[AutoMemory] @claude-flow/memory not resolvable from \${MODULE_ROOT} — self-learning imports are DISABLED.\`;
-  const l2 = '             Fix: npm i -D @claude-flow/memory   (or re-run: npx ruflo@latest init, then npx ruflo@latest doctor --fix)';
+  const l2 = '             Fix: npm i -D @claude-flow/memory   (or re-run: ${ruflo} init, then ${ruflo} doctor --fix)';
   console.log(\`\${YELLOW}\${l1}\${RESET}\`);
   console.log(\`\${YELLOW}\${l2}\${RESET}\`);
   process.stderr.write(\`\${l1}\\n\${l2}\\n\`);
@@ -1422,6 +1520,38 @@ process.on('unhandledRejection', () => {});
 // subcommand in argv[1] (#4058); accept that shape as well as script import.
 const COMMANDS = ['import', 'sync', 'status'];
 const command = process.argv[2] || (COMMANDS.includes(process.argv[1]) ? process.argv[1] : 'status');
+// #3163: Codex parses a Stop hook's stdout as hook JSON and fails on status
+// prose, which Claude Code shows as ordinary hook feedback. A Codex hook
+// payload carries a turn_id that Claude Code's does not, so under Codex the
+// status lines go to stderr and stdout stays empty (exit 0 with no output is
+// success there). Claude Code and terminal runs are unchanged.
+function readHookPayload() {
+  if (process.stdin.isTTY) return Promise.resolve(null);
+  return new Promise((done) => {
+    let buf = '';
+    let settled = false;
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      process.stdin.removeAllListeners('data');
+      process.stdin.removeAllListeners('end');
+      try { process.stdin.destroy(); } catch (_) {}
+      try { done(JSON.parse(buf)); } catch (_) { done(null); }
+    };
+    const timer = setTimeout(finish, 500);
+    process.stdin.setEncoding('utf8');
+    process.stdin.on('data', (chunk) => { buf += chunk; if (buf.length > 1048576) finish(); });
+    process.stdin.on('end', finish);
+    process.stdin.on('error', finish);
+  });
+}
+if (command === 'import' || command === 'sync') {
+  const hookPayload = await readHookPayload();
+  if (hookPayload && typeof hookPayload === 'object' && typeof hookPayload.turn_id === 'string') {
+    console.log = (...args) => console.error(...args);
+  }
+}
 
 let exitCode = 0;
 try {
@@ -1735,8 +1865,8 @@ export function generateHelpers(options: InitOptions): Record<string, string> {
 
   if (options.components.helpers) {
     // Unix/macOS shell scripts
-    helpers['pre-commit'] = generatePreCommitHook();
-    helpers['post-commit'] = generatePostCommitHook();
+    helpers['pre-commit'] = generatePreCommitHook(options.channel);
+    helpers['post-commit'] = generatePostCommitHook(options.channel);
 
     // Cross-platform Node.js scripts
     helpers['session.cjs'] = generateCrossPlatformSessionManager();
@@ -1773,7 +1903,7 @@ export function generateHelpers(options: InitOptions): Record<string, string> {
  *   - Mac/Linux: plugin hooks.json still uses .sh (faster, battle-tested)
  *   - Both: .claude/helpers/ruflo-hook.cjs available as a canonical cross-platform shim
  */
-export function generateRufloHookCjs(): string {
+export function generateRufloHookCjs(channel: ReleaseChannel = 'pinned'): string {
   return `#!/usr/bin/env node
 /**
  * ruflo-hook.cjs — cross-platform Node.js port of ruflo-hook.sh (#2132)
@@ -1993,7 +2123,7 @@ function main() {
   if (resolveCommandPath('claude-flow')) { invokeHook('claude-flow', [], hookArgs, stdinData); done(); }
   // --prefix: npx resolves ruflo from this helper's install root, never from
   // the cwd (the opened project); the CLI still runs in the project.
-  invokeHook('npx', ['--prefer-offline', '--yes', '--prefix', path.resolve(__dirname, '..', '..'), 'ruflo@latest'], hookArgs, stdinData);
+  invokeHook('npx', ['--prefer-offline', '--yes', '--prefix', path.resolve(__dirname, '..', '..'), '${ourSpec('ruflo', channel)}'], hookArgs, stdinData);
   done();
 }
 

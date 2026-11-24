@@ -200,6 +200,56 @@
     "link_cmd": "python .agents/library/activate_skill.py link bionemo-cuequivariance-torch"
   },
   {
+    "id": "bionemo-cupotential-benchmark",
+    "name": "bionemo-cupotential-benchmark",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Benchmark cuPotential against stock OpenMM on a user's molecular system while checking accuracy and matching simulation settings. Use for speedup measurements, startup overhead, performance regressions, or diagnosing unexpectedly slow cuPotential simulations.",
+    "path": "library/nvidia-skills/skills/bionemo-cupotential-benchmark",
+    "activation_cmd": "python .agents/library/activate_skill.py activate bionemo-cupotential-benchmark",
+    "link_cmd": "python .agents/library/activate_skill.py link bionemo-cupotential-benchmark"
+  },
+  {
+    "id": "bionemo-cupotential-custom-potentials",
+    "name": "bionemo-cupotential-custom-potentials",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Build and validate cuPotential custom pair potentials through its OpenMM expression API, including WCA, LJ fusion, soft-core interactions and live globals. Review path-specific support for alchemical estimators and analytic energy-parameter derivatives.",
+    "path": "library/nvidia-skills/skills/bionemo-cupotential-custom-potentials",
+    "activation_cmd": "python .agents/library/activate_skill.py activate bionemo-cupotential-custom-potentials",
+    "link_cmd": "python .agents/library/activate_skill.py link bionemo-cupotential-custom-potentials"
+  },
+  {
+    "id": "bionemo-cupotential-install",
+    "name": "bionemo-cupotential-install",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Install cuPotential's OpenMM plugin in a selected Python environment, verify CUDA execution, and diagnose driver, package, or shared-library loading problems. Use for installation, upgrade planning, missing nv_openmm_plugin, or a plugin that imports but cannot run.",
+    "path": "library/nvidia-skills/skills/bionemo-cupotential-install",
+    "activation_cmd": "python .agents/library/activate_skill.py activate bionemo-cupotential-install",
+    "link_cmd": "python .agents/library/activate_skill.py link bionemo-cupotential-install"
+  },
+  {
+    "id": "bionemo-cupotential-openmm",
+    "name": "bionemo-cupotential-openmm",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Adapt an OpenMM simulation to cuPotential, run NVT or NPT, and save or resume checkpoints while preserving the supplied force field and simulation settings. Use for nv_openmm_plugin force replacement, simulation setup, parameter changes, and restart problems.",
+    "path": "library/nvidia-skills/skills/bionemo-cupotential-openmm",
+    "activation_cmd": "python .agents/library/activate_skill.py activate bionemo-cupotential-openmm",
+    "link_cmd": "python .agents/library/activate_skill.py link bionemo-cupotential-openmm"
+  },
+  {
+    "id": "bionemo-cupotential-validate",
+    "name": "bionemo-cupotential-validate",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Investigate cuPotential energy or force differences, validate a converted simulation, and assess numerical or physical simulation failures. Use for comparison with OpenMM, custom-force finite differences, cutoff artifacts, energy drift, or questionable simulation results.",
+    "path": "library/nvidia-skills/skills/bionemo-cupotential-validate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate bionemo-cupotential-validate",
+    "link_cmd": "python .agents/library/activate_skill.py link bionemo-cupotential-validate"
+  },
+  {
     "id": "bionemo-diffdock-nim",
     "name": "bionemo-diffdock-nim",
     "repository": "nvidia-skills",
@@ -668,6 +718,26 @@
     "path": "library/nvidia-skills/skills/cudf-query-engine-builder",
     "activation_cmd": "python .agents/library/activate_skill.py activate cudf-query-engine-builder",
     "link_cmd": "python .agents/library/activate_skill.py link cudf-query-engine-builder"
+  },
+  {
+    "id": "cudnn-compile-and-serialize",
+    "name": "cudnn-compile-and-serialize",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Explain or implement cuDNN Frontend C++ parallel plan compilation, graph serialization, cached plan loading, and deviceless ahead-of-time compilation. Adapt the C++ samples into application code with explicit plan selection, tensor bindings, and error handling.",
+    "path": "library/nvidia-skills/skills/cudnn-compile-and-serialize",
+    "activation_cmd": "python .agents/library/activate_skill.py activate cudnn-compile-and-serialize",
+    "link_cmd": "python .agents/library/activate_skill.py link cudnn-compile-and-serialize"
+  },
+  {
+    "id": "cudnn-install",
+    "name": "cudnn-install",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Install, verify, or upgrade the cuDNN backend and Python or C++ frontend. Check existing PyTorch, JAX, and NVIDIA NGC installations, select package extras, and diagnose cuDNN library conflicts.",
+    "path": "library/nvidia-skills/skills/cudnn-install",
+    "activation_cmd": "python .agents/library/activate_skill.py activate cudnn-install",
+    "link_cmd": "python .agents/library/activate_skill.py link cudnn-install"
   },
   {
     "id": "cuml",
@@ -2590,6 +2660,26 @@
     "link_cmd": "python .agents/library/activate_skill.py link medtech-model-evidence-export"
   },
   {
+    "id": "modelopt-day0-release",
+    "name": "modelopt-day0-release",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Deterministic end-to-end driver for day-0 quantized-checkpoint releases \u2014 chains PTQ \u2192 evaluation \u2192 comparison with enforced gates between stages (the evaluation stage deploys the checkpoint itself), and returns a publish decision (ACCEPT / REGRESSION / INDETERMINATE / ANOMALOUS / INFEASIBLE). Use when the user asks to \"release a model at day-0\", \"quantize and validate model X is within N% of baseline and tell me if it's publishable\", or \"run the full day-0 workflow\". Do NOT use for single-stage requests \u2014 quantizing only (use modelopt-ptq), serving only (use modelopt-deployment), evaluating only (use modelopt-evaluation), or comparing two existing runs (use modelopt-compare-results).",
+    "path": "library/nvidia-skills/skills/modelopt-day0-release",
+    "activation_cmd": "python .agents/library/activate_skill.py activate modelopt-day0-release",
+    "link_cmd": "python .agents/library/activate_skill.py link modelopt-day0-release"
+  },
+  {
+    "id": "modelopt-quant-recipe-search",
+    "name": "modelopt-quant-recipe-search",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": ">-",
+    "path": "library/nvidia-skills/skills/modelopt-quant-recipe-search",
+    "activation_cmd": "python .agents/library/activate_skill.py activate modelopt-quant-recipe-search",
+    "link_cmd": "python .agents/library/activate_skill.py link modelopt-quant-recipe-search"
+  },
+  {
     "id": "nemo-automodel-distributed-training",
     "name": "nemo-automodel-distributed-training",
     "repository": "nvidia-skills",
@@ -3830,6 +3920,36 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-deepstream-run-mv3dt"
   },
   {
+    "id": "skills-dicom-metadata-extract",
+    "name": "skills-dicom-metadata-extract",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for extracting selected metadata from one DICOM file and flagging standard-tag PHI presence. Not for anonymization or clinical use.",
+    "path": "library/nvidia-skills/skills/skills-dicom-metadata-extract",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-dicom-metadata-extract",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-dicom-metadata-extract"
+  },
+  {
+    "id": "skills-dicom-series-preflight",
+    "name": "skills-dicom-series-preflight",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for header-only preflight of one DICOM series folder before conversion or inference. Not for de-identification or clinical clearance.",
+    "path": "library/nvidia-skills/skills/skills-dicom-series-preflight",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-dicom-series-preflight",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-dicom-series-preflight"
+  },
+  {
+    "id": "skills-dicom-series-to-volume",
+    "name": "skills-dicom-series-to-volume",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for converting one CT DICOM series folder to a HU NIfTI volume with affine evidence. Not for multi-frame DICOM or clinical use.",
+    "path": "library/nvidia-skills/skills/skills-dicom-series-to-volume",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-dicom-series-to-volume",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-dicom-series-to-volume"
+  },
+  {
     "id": "skills-doca-aes-gcm",
     "name": "skills-doca-aes-gcm",
     "repository": "nvidia-skills",
@@ -4370,6 +4490,36 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-isaac-humanoid-cloud-control"
   },
   {
+    "id": "skills-kumo-data-science",
+    "name": "skills-kumo-data-science",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "\"Use for KumoAI graphs and predictive models on relational data in a warehouse, an object store or local files: inspect, visualize or export a graph's schema and relationships; train a model, score data with a trained one, explain its predictions, diagnose its training, publish, reload or retain it, train or score on custom labels or rows, or tune it. Covers churn, propensity, fraud, recommendation, forecasting and link prediction. For a new model it checks that the request names the data, outcome and time window, confirms the inferred tables and task, then generates one notebook or script; it runs it only when asked, in the notebook or as a host job. Also use it, before any general jobs or workspace skill, for a job, schedule, run or cluster that runs a Kumo notebook or scores a model published from one: creating, scheduling, pausing, submitting or debugging it.\"",
+    "path": "library/nvidia-skills/skills/skills-kumo-data-science",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-kumo-data-science",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-kumo-data-science"
+  },
+  {
+    "id": "skills-kumo-model-explanations",
+    "name": "skills-kumo-model-explanations",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Inspect and interpret gradient attribution (including requests called radiant attribution), column analysis and sampled explanation subgraphs from Kumo training and batch prediction runs in Python. Locate the correct run's explanation artifacts, explain feature scores and cohorts, and identify missing or unsupported explanations without automatically rerunning work.",
+    "path": "library/nvidia-skills/skills/skills-kumo-model-explanations",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-kumo-model-explanations",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-kumo-model-explanations"
+  },
+  {
+    "id": "skills-medtech-model-evidence-export",
+    "name": "skills-medtech-model-evidence-export",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Exports sanitized metadata, parameters, reproducibility details, quality metrics, and optional review artifacts from Medical AI inference runs or evidence packs to MLflow. Use after inference, including NV-Generate runs; not for live training tracking, model registration, or clinical use.",
+    "path": "library/nvidia-skills/skills/skills-medtech-model-evidence-export",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-medtech-model-evidence-export",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-medtech-model-evidence-export"
+  },
+  {
     "id": "skills-nemo-fabric-integrate",
     "name": "skills-nemo-fabric-integrate",
     "repository": "nvidia-skills",
@@ -4398,6 +4548,106 @@
     "path": "library/nvidia-skills/skills/skills-nemo-mbridge-recipe-recommender",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-nemo-mbridge-recipe-recommender",
     "link_cmd": "python .agents/library/activate_skill.py link skills-nemo-mbridge-recipe-recommender"
+  },
+  {
+    "id": "skills-nv-generate-ct-rflow",
+    "name": "skills-nv-generate-ct-rflow",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for generating synthetic CT volumes and masks with NV-Generate-CTMR rflow-ct. Not for production training data without review.",
+    "path": "library/nvidia-skills/skills/skills-nv-generate-ct-rflow",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-generate-ct-rflow",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-generate-ct-rflow"
+  },
+  {
+    "id": "skills-nv-generate-mr",
+    "name": "skills-nv-generate-mr",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for generating synthetic body MRI volumes with NV-Generate-CTMR rflow-mr. Not for paired masks or production training data.",
+    "path": "library/nvidia-skills/skills/skills-nv-generate-mr",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-generate-mr",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-generate-mr"
+  },
+  {
+    "id": "skills-nv-generate-mr-brain",
+    "name": "skills-nv-generate-mr-brain",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for generating synthetic T1, T2, FLAIR, SWI, or MRA brain MRI volumes with NV-Generate-CTMR MR-Brain v1. Not for production training data.",
+    "path": "library/nvidia-skills/skills/skills-nv-generate-mr-brain",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-generate-mr-brain",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-generate-mr-brain"
+  },
+  {
+    "id": "skills-nv-generate-mr-brain-finetune",
+    "name": "skills-nv-generate-mr-brain-finetune",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for finetuning NV-Generate-CTMR MR-Brain v1 for T1, T2, FLAIR, SWI, or MRA data from a NIfTI datalist. Not for clinical or production data approval.",
+    "path": "library/nvidia-skills/skills/skills-nv-generate-mr-brain-finetune",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-generate-mr-brain-finetune",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-generate-mr-brain-finetune"
+  },
+  {
+    "id": "skills-nv-generate-vae-finetune",
+    "name": "skills-nv-generate-vae-finetune",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for finetuning the NV-Generate-CTMR MAISI VAE from CT/MRI NIfTI datalists. Not for clinical or production data approval.",
+    "path": "library/nvidia-skills/skills/skills-nv-generate-vae-finetune",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-generate-vae-finetune",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-generate-vae-finetune"
+  },
+  {
+    "id": "skills-nv-reason-ct",
+    "name": "skills-nv-reason-ct",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Run NV-Reason-CT inference on user-provided 3D NIfTI chest or abdominal CT volumes for engineering and research workflows. Not for diagnosis, treatment, or clinical reporting.",
+    "path": "library/nvidia-skills/skills/skills-nv-reason-ct",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-reason-ct",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-reason-ct"
+  },
+  {
+    "id": "skills-nv-reason-cxr",
+    "name": "skills-nv-reason-cxr",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for command-shape or live NV-Reason-CXR chest X-ray reasoning smoke tests. Not for diagnosis or clinical reporting.",
+    "path": "library/nvidia-skills/skills/skills-nv-reason-cxr",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-reason-cxr",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-reason-cxr"
+  },
+  {
+    "id": "skills-nv-segment-ct",
+    "name": "skills-nv-segment-ct",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for running NV-Segment-CT VISTA3D on CT NIfTI volumes and recording label-map evidence.",
+    "path": "library/nvidia-skills/skills/skills-nv-segment-ct",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-segment-ct",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-segment-ct"
+  },
+  {
+    "id": "skills-nv-segment-ct-finetune",
+    "name": "skills-nv-segment-ct-finetune",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Runs standard or fixed-channel softmax finetuning of NV-Segment-CT VISTA3D on CT NIfTI image/label datasets, with optional MONAI-native MLflow tracking and checkpoint evidence. Uses softmax for predefined, mutually exclusive classes; keeps the standard workflow when point prompts or runtime-variable classes are needed. Not for clinical validation.",
+    "path": "library/nvidia-skills/skills/skills-nv-segment-ct-finetune",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-segment-ct-finetune",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-segment-ct-finetune"
+  },
+  {
+    "id": "skills-nv-segment-ctmr",
+    "name": "skills-nv-segment-ctmr",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Used for running NV-Segment-CTMR on CT or MRI NIfTI volumes and recording label-map evidence. Not for clinical interpretation.",
+    "path": "library/nvidia-skills/skills/skills-nv-segment-ctmr",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nv-segment-ctmr",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nv-segment-ctmr"
   },
   {
     "id": "skills-nvidia-ontology-management",
@@ -4478,6 +4728,176 @@
     "path": "library/nvidia-skills/skills/skills-physical-ai-neural-reconstruction",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-physical-ai-neural-reconstruction",
     "link_cmd": "python .agents/library/activate_skill.py link skills-physical-ai-neural-reconstruction"
+  },
+  {
+    "id": "skills-tao-finetune-cosmos-embed",
+    "name": "skills-tao-finetune-cosmos-embed",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": ">-",
+    "path": "library/nvidia-skills/skills/skills-tao-finetune-cosmos-embed",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-finetune-cosmos-embed",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-finetune-cosmos-embed"
+  },
+  {
+    "id": "skills-tao-finetune-video-clip",
+    "name": "skills-tao-finetune-video-clip",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": ">-",
+    "path": "library/nvidia-skills/skills/skills-tao-finetune-video-clip",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-finetune-video-clip",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-finetune-video-clip"
+  },
+  {
+    "id": "skills-tao-generate-image-grounding",
+    "name": "skills-tao-generate-image-grounding",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "\"Two-step image grounding pipeline: extracts referring expressions from (image, caption) pairs and grounds them",
+    "path": "library/nvidia-skills/skills/skills-tao-generate-image-grounding",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-generate-image-grounding",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-generate-image-grounding"
+  },
+  {
+    "id": "skills-tao-generate-referring-expressions",
+    "name": "skills-tao-generate-referring-expressions",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "\"Four-step image referring-expression pipeline: turns images plus KITTI bounding-box labels into region",
+    "path": "library/nvidia-skills/skills/skills-tao-generate-referring-expressions",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-generate-referring-expressions",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-generate-referring-expressions"
+  },
+  {
+    "id": "skills-tao-generate-video-reasoning-annotations",
+    "name": "skills-tao-generate-video-reasoning-annotations",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": ">-",
+    "path": "library/nvidia-skills/skills/skills-tao-generate-video-reasoning-annotations",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-generate-video-reasoning-annotations",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-generate-video-reasoning-annotations"
+  },
+  {
+    "id": "skills-tao-launch-workflow",
+    "name": "skills-tao-launch-workflow",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": ">-",
+    "path": "library/nvidia-skills/skills/skills-tao-launch-workflow",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-launch-workflow",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-launch-workflow"
+  },
+  {
+    "id": "skills-tao-route-visual-changenet-samples",
+    "name": "skills-tao-route-visual-changenet-samples",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Routes the weakest VCN samples (output of `tao-analyze-gaps-visual-changenet`) into per-augmentation-module",
+    "path": "library/nvidia-skills/skills/skills-tao-route-visual-changenet-samples",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-route-visual-changenet-samples",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-route-visual-changenet-samples"
+  },
+  {
+    "id": "skills-tao-run-automl",
+    "name": "skills-tao-run-automl",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Run container-backed AutoML / hyperparameter optimization (HPO) for NVIDIA TAO networks using AutoMLRunner. Handles algorithm",
+    "path": "library/nvidia-skills/skills/skills-tao-run-automl",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-run-automl",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-run-automl"
+  },
+  {
+    "id": "skills-tao-run-dinov3-ssl-deft",
+    "name": "skills-tao-run-dinov3-ssl-deft",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Run iterative DINOv3 SSL DEFT data selection and retraining from an unlabeled pool, using GRIT or multi-task weakness and fixed-encoder retrieval. Use for active-learning-style DINOv3 mining, not plain pretraining/fine-tuning (tao-train-dinov3) or AOI/PAS DEFT.",
+    "path": "library/nvidia-skills/skills/skills-tao-run-dinov3-ssl-deft",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-run-dinov3-ssl-deft",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-run-dinov3-ssl-deft"
+  },
+  {
+    "id": "skills-tao-run-on-brev",
+    "name": "skills-tao-run-on-brev",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Run a TAO training/evaluation/inference container on an NVIDIA Brev GPU instance. Instance provisioning (create/search/stop/delete/login) is delegated to the official brev-cli agent skill or the Brev MCP server; this skill covers only the TAO-specific part \u2014 running the container over `brev exec` via the four-verb docker contract. Trigger phrases include \"run on Brev\", \"Brev GPU instance\", \"TAO on Brev\", \"submit job to Brev\".",
+    "path": "library/nvidia-skills/skills/skills-tao-run-on-brev",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-run-on-brev",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-run-on-brev"
+  },
+  {
+    "id": "skills-tao-run-on-slurm",
+    "name": "skills-tao-run-on-slurm",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Remote SLURM GPU cluster execution over SSH with sbatch/srun, Pyxis/Enroot containers, and Lustre-backed",
+    "path": "library/nvidia-skills/skills/skills-tao-run-on-slurm",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-run-on-slurm",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-run-on-slurm"
+  },
+  {
+    "id": "skills-tao-setup",
+    "name": "skills-tao-setup",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "One-time session setup and orchestration map for the TAO skill bank. Run this first when the TAO skills were installed individually (e.g. from a public skills catalog) so the session gets the cross-skill discovery flow, credential checks, and host preflight that the bundled plugin hook would otherwise inject automatically. Trigger phrases include \"set up TAO skills\", \"TAO session setup\", \"prepare TAO environment\", \"TAO getting started\".",
+    "path": "library/nvidia-skills/skills/skills-tao-setup",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-setup",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-setup"
+  },
+  {
+    "id": "skills-tao-token-efficient-execution",
+    "name": "skills-tao-token-efficient-execution",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Token-efficient execution kit for repeated TAO agentic workflows. Compiles a skill into stage cards once (with a strong model), then executes them forever in fresh, small headless sessions coordinated by a bash driver \u2014 measured 74-91% token reduction and 4-5x lower peak context vs one long conversation. Use when a TAO workflow will be run repeatedly, when token cost matters, when the target model has a small context window, or on trigger phrases like \"token efficient\", \"reduce token cost\", \"card pack\", \"stage cards\", \"run this workflow on a small model\", \"compile this skill into cards\".",
+    "path": "library/nvidia-skills/skills/skills-tao-token-efficient-execution",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-token-efficient-execution",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-token-efficient-execution"
+  },
+  {
+    "id": "skills-tao-train-codetr",
+    "name": "skills-tao-train-codetr",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Co-DETR (CoDINO) for object detection. A DETR-family detector with collaborative hybrid",
+    "path": "library/nvidia-skills/skills/skills-tao-train-codetr",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-train-codetr",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-train-codetr"
+  },
+  {
+    "id": "skills-tao-train-dino",
+    "name": "skills-tao-train-dino",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "DINO (DETR with Improved DeNoising Anchor Boxes) for 2D object detection. Transformer-based detector with",
+    "path": "library/nvidia-skills/skills/skills-tao-train-dino",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-train-dino",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-train-dino"
+  },
+  {
+    "id": "skills-tao-train-optical-inspection",
+    "name": "skills-tao-train-optical-inspection",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Optical Inspection for defect detection using Siamese networks. Compares image pairs to detect manufacturing",
+    "path": "library/nvidia-skills/skills/skills-tao-train-optical-inspection",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-train-optical-inspection",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-train-optical-inspection"
+  },
+  {
+    "id": "skills-tao-train-sparse4d",
+    "name": "skills-tao-train-sparse4d",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Prepare calibrated multi-camera data and train, evaluate, run inference, export, or quantize TAO Sparse4D 3D detection and tracking models. Includes 2D-to-3D geometric distillation with released LTT weights. Use for Sparse4D adaptation and temporal multi-camera perception workflows.",
+    "path": "library/nvidia-skills/skills/skills-tao-train-sparse4d",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-tao-train-sparse4d",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-tao-train-sparse4d"
   },
   {
     "id": "tao-analyze-changenet-rca",
@@ -5378,6 +5798,16 @@
     "path": "library/nvidia-skills/skills/triton-pytorch-model-repository",
     "activation_cmd": "python .agents/library/activate_skill.py activate triton-pytorch-model-repository",
     "link_cmd": "python .agents/library/activate_skill.py link triton-pytorch-model-repository"
+  },
+  {
+    "id": "trtllm-serve-config-guide",
+    "name": "trtllm-serve-config-guide",
+    "repository": "nvidia-skills",
+    "category": "general",
+    "description": "Generate a source-backed starting `trtllm-serve --config` YAML for",
+    "path": "library/nvidia-skills/skills/trtllm-serve-config-guide",
+    "activation_cmd": "python .agents/library/activate_skill.py activate trtllm-serve-config-guide",
+    "link_cmd": "python .agents/library/activate_skill.py link trtllm-serve-config-guide"
   },
   {
     "id": "vss-ask-video",

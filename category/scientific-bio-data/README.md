@@ -1,7 +1,7 @@
 # 🔬 Scientific, Bio-Informatics & Astrophysics
 
 > **Category**: `scientific-bio-data`  
-> **Total Curated Skills**: 157 skills  
+> **Total Curated Skills**: 167 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -93,6 +93,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`nv-reason-ct`](../../library/nvidia-skills/skills/nv-reason-ct) | ⚪ Reserve | `nvidia-skills` | Run NV-Reason-CT inference on user-provided 3D NIfTI chest or abdominal CT volumes for engineer... |
 | [`nv-segment-ct-finetune`](../../library/nvidia-skills/skills/nv-segment-ct-finetune) | ⚪ Reserve | `nvidia-skills` | Runs standard or fixed-channel softmax finetuning of NV-Segment-CT VISTA3D on CT NIfTI image/la... |
 | [`nv-segment-ctmr`](../../library/nvidia-skills/skills/nv-segment-ctmr) | ⚪ Reserve | `nvidia-skills` | Used for running NV-Segment-CTMR on CT or MRI NIfTI volumes and recording label-map evidence. N... |
+| [`openmotion-nova-intro`](../../library/nexu-io-openmotion/skills/openmotion-nova-intro) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a cinematic opener on a dark nebula sky: stars spiral in and form a glowing r... |
 | [`ovnewton-usage`](../../library/nvidia-skills/skills/ovnewton-usage) | ⚪ Reserve | `nvidia-skills` | Connect the Newton physics engine to an Omniverse simulation or ovstage with ovnewton. Use when... |
 | [`particle-physics-guide`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/particle-physics-guide) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Particle physics data analysis with ROOT, HEPData, and event processing |
 | [`pennylane`](../../library/davila7-claude-code-templates/skills/pennylane) | ⚪ Reserve | `davila7-claude-code-templates` | Cross-platform Python library for quantum computing, quantum machine learning, and quantum chem... |
@@ -144,18 +145,27 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-co-marketing`](../../library/coreyhaines31-marketingskills/skills/skills-co-marketing) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a... |
 | [`skills-create-2d-physics`](../../library/unity-technologies-skills/skills/skills-create-2d-physics) | ⚪ Reserve | `unity-technologies-skills` | Creates and fixes Unity 2D physics in both systems, 2D Physics Core and the legacy Rigidbody 2D... |
 | [`skills-create-formal-verification-skill`](../../library/cursor-plugins/skills/skills-create-formal-verification-skill) | ⚪ Reserve | `cursor-plugins` | Generate a project-local skill that formally verifies the code where a bug costs the most and t... |
+| [`skills-dicom-metadata-extract`](../../library/nvidia-skills/skills/skills-dicom-metadata-extract) | ⚪ Reserve | `nvidia-skills` | Used for extracting selected metadata from one DICOM file and flagging standard-tag PHI presenc... |
+| [`skills-dicom-series-preflight`](../../library/nvidia-skills/skills/skills-dicom-series-preflight) | ⚪ Reserve | `nvidia-skills` | Used for header-only preflight of one DICOM series folder before conversion or inference. Not f... |
+| [`skills-dicom-series-to-volume`](../../library/nvidia-skills/skills/skills-dicom-series-to-volume) | ⚪ Reserve | `nvidia-skills` | Used for converting one CT DICOM series folder to a HU NIfTI volume with affine evidence. Not f... |
 | [`skills-fix-3d-physics-collisions`](../../library/unity-technologies-skills/skills/skills-fix-3d-physics-collisions) | ⚪ Reserve | `unity-technologies-skills` | Diagnoses and fixes 3D PhysX collision, trigger, and raycast problems. Use when asked to fix On... |
 | [`skills-hf-mem`](../../library/huggingface-skills/skills/skills-hf-mem) | ⚪ Reserve | `huggingface-skills` | Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference ove... |
 | [`skills-lifecycle-play-advisor`](../../library/deanpeters-product-manager-skills/skills/skills-lifecycle-play-advisor) | ⚪ Reserve | `deanpeters-product-manager-skills` | Diagnose where a product sits in its lifecycle and which play fits — extend, replace, or retire... |
 | [`skills-marketing-ops`](../../library/alirezarezvani-claude-skills/skills/skills-marketing-ops) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when a marketing request spans several skills (a campaign across content, SEO, CRO and chan... |
 | [`skills-marketing-skills`](../../library/alirezarezvani-claude-skills/skills/skills-marketing-skills) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when looking for which of the 44 marketing skills fits a task. Lists them by pod and routes... |
 | [`skills-mdr-745-specialist`](../../library/alirezarezvani-claude-skills/skills/skills-mdr-745-specialist) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for EU MDR 2017/745 work: device classification under Annex VIII, technical file gaps (Anne... |
+| [`skills-medtech-model-evidence-export`](../../library/nvidia-skills/skills/skills-medtech-model-evidence-export) | ⚪ Reserve | `nvidia-skills` | Exports sanitized metadata, parameters, reproducibility details, quality metrics, and optional ... |
 | [`skills-melonjs-physics`](../../library/melonjs-melonjs/skills/skills-melonjs-physics) | ⚪ Reserve | `melonjs-melonjs` | Use this skill for collision, physics bodies, movement, and spatial queries in melonJS: the bui... |
 | [`skills-msw-defaultplayer`](../../library/msw-git-msw-ai-coding-plugins-official/skills/skills-msw-defaultplayer) | ⚪ Reserve | `msw-git-msw-ai-coding-plugins-official` | MSW DefaultPlayer (character) management. Use the msw-general ModelBuilder to inspect/patch Def... |
 | [`skills-nature-figure`](../../library/yuan1z0825-nature-skills/skills/skills-nature-figure) | ⚪ Reserve | `yuan1z0825-nature-skills` | Create, revise, audit, and export manuscript scientific figures in Python or R. Use for 论文配图、科研... |
 | [`skills-nature-reviewer`](../../library/yuan1z0825-nature-skills/skills/skills-nature-reviewer) | ⚪ Reserve | `yuan1z0825-nature-skills` | Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering sign... |
 | [`skills-nature-writing`](../../library/yuan1z0825-nature-skills/skills/skills-nature-writing) | ⚪ Reserve | `yuan1z0825-nature-skills` | Draft or restructure scientific manuscript arguments, sections, and initial-submission material... |
 | [`skills-nextflow-development`](../../library/anthropics-knowledge-work/skills/skills-nextflow-development) | ⚪ Reserve | `anthropics-knowledge-work` | Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when anal... |
+| [`skills-nv-generate-mr-brain-finetune`](../../library/nvidia-skills/skills/skills-nv-generate-mr-brain-finetune) | ⚪ Reserve | `nvidia-skills` | Used for finetuning NV-Generate-CTMR MR-Brain v1 for T1, T2, FLAIR, SWI, or MRA data from a NIf... |
+| [`skills-nv-generate-vae-finetune`](../../library/nvidia-skills/skills/skills-nv-generate-vae-finetune) | ⚪ Reserve | `nvidia-skills` | Used for finetuning the NV-Generate-CTMR MAISI VAE from CT/MRI NIfTI datalists. Not for clinica... |
+| [`skills-nv-reason-ct`](../../library/nvidia-skills/skills/skills-nv-reason-ct) | ⚪ Reserve | `nvidia-skills` | Run NV-Reason-CT inference on user-provided 3D NIfTI chest or abdominal CT volumes for engineer... |
+| [`skills-nv-segment-ct-finetune`](../../library/nvidia-skills/skills/skills-nv-segment-ct-finetune) | ⚪ Reserve | `nvidia-skills` | Runs standard or fixed-channel softmax finetuning of NV-Segment-CT VISTA3D on CT NIfTI image/la... |
+| [`skills-nv-segment-ctmr`](../../library/nvidia-skills/skills/skills-nv-segment-ctmr) | ⚪ Reserve | `nvidia-skills` | Used for running NV-Segment-CTMR on CT or MRI NIfTI volumes and recording label-map evidence. N... |
 | [`skills-ovnewton-usage`](../../library/nvidia-skills/skills/skills-ovnewton-usage) | ⚪ Reserve | `nvidia-skills` | Connect the Newton physics engine to an Omniverse simulation or ovstage with ovnewton. Use when... |
 | [`skills-physics-3d-collision`](../../library/unity-technologies-skills/skills/skills-physics-3d-collision) | ⚪ Reserve | `unity-technologies-skills` | Diagnoses 3D PhysX collision and trigger problems. Use when OnCollisionEnter or OnTriggerEnter ... |
 | [`skills-retention-diagnostic-advisor`](../../library/deanpeters-product-manager-skills/skills/skills-retention-diagnostic-advisor) | ⚪ Reserve | `deanpeters-product-manager-skills` | Find why customers leave or go quiet, then pick the fix that fits. Use when churn or renewal nu... |

@@ -1,7 +1,7 @@
 # 📊 Data Pipelines, BigQuery & Machine Learning
 
 > **Category**: `data-engineering-ml`  
-> **Total Curated Skills**: 3342 skills  
+> **Total Curated Skills**: 3350 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -2041,6 +2041,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`openduck-distributed-duckdb`](../../library/reason-machines-trending-skills/skills/openduck-distributed-duckdb) | ⚪ Reserve | `reason-machines-trending-skills` | OpenDuck — open-source distributed DuckDB with differential storage, hybrid dual execution, and... |
 | [`opengraphio`](../../library/membranedev-application-skills/skills/opengraphio) | ⚪ Reserve | `membranedev-application-skills` | OpenGraph.io integration. Manage data, records, and automate workflows. Use when the user wants... |
 | [`openlayer`](../../library/membranedev-application-skills/skills/openlayer) | ⚪ Reserve | `membranedev-application-skills` | Openlayer integration. Manage data, records, and automate workflows. Use when the user wants to... |
+| [`openmotion-editorial-explainer`](../../library/nexu-io-openmotion/skills/openmotion-editorial-explainer) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Package a presenter video as a calm news explainer: lined-notebook agenda pages, g... |
 | [`openpayd`](../../library/membranedev-application-skills/skills/openpayd) | ⚪ Reserve | `membranedev-application-skills` | OpenPayd integration. Manage data, records, and automate workflows. Use when the user wants to ... |
 | [`opentargets-database`](../../library/davila7-claude-code-templates/skills/opentargets-database) | ⚪ Reserve | `davila7-claude-code-templates` | Query Open Targets Platform for target-disease associations, drug target discovery, tractabilit... |
 | [`openviking-context-database`](../../library/reason-machines-trending-skills/skills/openviking-context-database) | ⚪ Reserve | `reason-machines-trending-skills` | Expert skill for using OpenViking, the open-source context database for AI Agents that manages ... |
@@ -2664,6 +2665,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skeleton-first`](../../library/sickn33-agentic-awesome-skills/skills/skeleton-first) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost... |
 | [`skills-account-research`](../../library/anthropics-knowledge-work/skills/skills-account-research) | ⚪ Reserve | `anthropics-knowledge-work` | Research a company using Common Room data. Triggers on 'research [company]', 'tell me about [do... |
 | [`skills-analyze-results`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/skills-analyze-results) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Analyze ML experiment results, compute statistics, generate comparison tables and insights. Use... |
+| [`skills-asc-metadata-sync`](../../library/rorkai-app-store-connect-cli-skills/skills/skills-asc-metadata-sync) | ⚪ Reserve | `rorkai-app-store-connect-cli-skills` | Sync, validate, and apply App Store metadata and store assets with asc. Use when updating local... |
+| [`skills-asc-screenshot-resize`](../../library/rorkai-app-store-connect-cli-skills/skills/skills-asc-screenshot-resize) | ⚪ Reserve | `rorkai-app-store-connect-cli-skills` | Resize and validate App Store screenshots with current asc screenshot-size data and macOS sips.... |
 | [`skills-azure-kusto`](../../library/microsoft-azure-skills/skills/skills-azure-kusto) | ⚪ Reserve | `microsoft-azure-skills` | Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetr... |
 | [`skills-card-twitter`](../../library/feimacode-open-design-agent-kit/skills/skills-card-twitter) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Twitter quote or data card designed to pair with a post. |
 | [`skills-claude-history-ingest`](../../library/ar9av-obsidian-wiki/skills/skills-claude-history-ingest) | ⚪ Reserve | `ar9av-obsidian-wiki` | Ingest Claude Code conversation/session history into Obsidian as distilled knowledge. Use for i... |
@@ -2679,6 +2682,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-doca-ngauge`](../../library/nvidia-skills/skills/skills-doca-ngauge) | ⚪ Reserve | `nvidia-skills` | Use this skill when the operator is driving the DOCA ngauge tool to analyze, visualize, and deb... |
 | [`skills-experiment-readout`](../../library/feimacode-open-design-agent-kit/skills/skills-experiment-readout) | ⚪ Reserve | `feimacode-open-design-agent-kit` | 假设 + 指标 + 结果 + 解释 + 决策, 把 A/B 或产品实验转成行动建议 |
 | [`skills-explore-data`](../../library/anthropics-knowledge-work/skills/skills-explore-data) | ⚪ Reserve | `anthropics-knowledge-work` | Profile and explore a dataset to understand its shape, quality, and patterns. Use when encounte... |
+| [`skills-extension-authorization`](../../library/caffeinelabs-skills/skills/skills-extension-authorization) | ⚪ Reserve | `caffeinelabs-skills` | Authorization system with role-based access control. Must-have for all apps that manage persona... |
 | [`skills-firecrawl-scrape`](../../library/firecrawl-cli/skills/skills-firecrawl-scrape) | ⚪ Reserve | `firecrawl-cli` | Read a known webpage or execute a discovered workflow or data-provider capability. Use for page... |
 | [`skills-how-it-works`](../../library/thedotmack-claude-mem/skills/skills-how-it-works) | ⚪ Reserve | `thedotmack-claude-mem` | Explain how claude-mem captures observations, when memory injection kicks in, and where data li... |
 | [`skills-info-funnel`](../../library/feimacode-open-design-agent-kit/skills/skills-info-funnel) | ⚪ Reserve | `feimacode-open-design-agent-kit` | 3-6 阶递减漏斗, 突出转化率 / 筛选比例 / 流量损耗。竖图适合 IG Story / 小红书 |
@@ -2686,6 +2690,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-ml-paper-writing`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/skills-ml-paper-writing) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when draftin... |
 | [`skills-nature-data`](../../library/yuan1z0825-nature-skills/skills/skills-nature-data) | ⚪ Reserve | `yuan1z0825-nature-skills` | Draft or audit manuscript Data/Code Availability statements, dataset access routes, repository ... |
 | [`skills-nuxt4-patterns`](../../library/affaan-m-ecc/skills/skills-nuxt4-patterns) | ⚪ Reserve | `affaan-m-ecc` | ハイドレーション安全性、パフォーマンス、ルートルール、遅延ロード、useFetchとuseAsyncDataを使ったSSR安全なデータフェッチングのためのNuxt 4アプリパターン。 |
+| [`skills-nv-generate-ct-rflow`](../../library/nvidia-skills/skills/skills-nv-generate-ct-rflow) | ⚪ Reserve | `nvidia-skills` | Used for generating synthetic CT volumes and masks with NV-Generate-CTMR rflow-ct. Not for prod... |
+| [`skills-nv-generate-mr`](../../library/nvidia-skills/skills/skills-nv-generate-mr) | ⚪ Reserve | `nvidia-skills` | Used for generating synthetic body MRI volumes with NV-Generate-CTMR rflow-mr. Not for paired m... |
+| [`skills-nv-generate-mr-brain`](../../library/nvidia-skills/skills/skills-nv-generate-mr-brain) | ⚪ Reserve | `nvidia-skills` | Used for generating synthetic T1, T2, FLAIR, SWI, or MRA brain MRI volumes with NV-Generate-CTM... |
 | [`skills-obsidian-bases`](../../library/kepano-obsidian-skills/skills/skills-obsidian-bases) | ⚪ Reserve | `kepano-obsidian-skills` | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use ... |
 | [`skills-openclaw-history-ingest`](../../library/ar9av-obsidian-wiki/skills/skills-openclaw-history-ingest) | ⚪ Reserve | `ar9av-obsidian-wiki` | Ingest OpenClaw session/history data into Obsidian as distilled knowledge. Use for importing or... |
 | [`skills-paid-ads-tiktok`](../../library/nowork-studio-notfair-plugin/skills/skills-paid-ads-tiktok) | ⚪ Reserve | `nowork-studio-notfair-plugin` | Audit, diagnose, and safely operate connected TikTok Ads accounts through the NotFair MCP. Use ... |
@@ -2701,6 +2708,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-seo-programmatic`](../../library/agricidaniel-claude-seo/skills/skills-seo-programmatic) | ⚪ Reserve | `agricidaniel-claude-seo` | Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers t... |
 | [`skills-stata`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/skills-stata) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Comprehensive Stata reference for writing correct .do files, data management, econometrics, cau... |
 | [`skills-stock-analysis`](../../library/alirezarezvani-claude-skills/skills/skills-stock-analysis) | ⚪ Reserve | `alirezarezvani-claude-skills` | Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified dat... |
+| [`skills-tao-train-sparse4d`](../../library/nvidia-skills/skills/skills-tao-train-sparse4d) | ⚪ Reserve | `nvidia-skills` | Prepare calibrated multi-camera data and train, evaluate, run inference, export, or quantize TA... |
 | [`skills-usage-data-investigation`](../../library/deanpeters-product-manager-skills/skills/skills-usage-data-investigation) | ⚪ Reserve | `deanpeters-product-manager-skills` | Investigate what customers actually do from product analytics, with every claim labeled Fact, I... |
 | [`skills-why`](../../library/backnotprop-pstack/skills/skills-why) | ⚪ Reserve | `backnotprop-pstack` | Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmorte... |
 | [`skillzrun`](../../library/membranedev-application-skills/skills/skillzrun) | ⚪ Reserve | `membranedev-application-skills` | SkillzRun integration. Manage Organizations, Leads, Projects, Pipelines, Users, Goals and more.... |

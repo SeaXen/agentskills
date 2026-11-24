@@ -1,7 +1,7 @@
 # ⚡ NoSQL, Serverless & Vector DBs
 
 > **Category**: `database-nosql-serverless`  
-> **Total Curated Skills**: 144 skills  
+> **Total Curated Skills**: 147 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -23,6 +23,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`ai-research-rag-pinecone`](../../library/davila7-claude-code-templates/skills/ai-research-rag-pinecone) | ⚪ Reserve | `davila7-claude-code-templates` | Managed vector database for production AI applications. Fully managed, auto-scaling, with hybri... |
 | [`alloydb-basics`](../../library/davila7-claude-code-templates/skills/alloydb-basics) | ⚪ Reserve | `davila7-claude-code-templates` | Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyD... |
 | [`amazon-dynamodb`](../../library/aws-agent-toolkit-for-aws/skills/amazon-dynamodb) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Designs, reviews, and debugs DynamoDB data layers from design axioms — enumerates access patter... |
+| [`amazon-opensearch-memory`](../../library/aws-agent-toolkit-for-aws/skills/amazon-opensearch-memory) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Integrates an AI agent with Amazon OpenSearch Memory (OpenSearch Memory, CLI `aws opensearchmem... |
 | [`arrowspace`](../../library/sickn33-agentic-awesome-skills/skills/arrowspace) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity miss... |
 | [`assessing-vector-and-embedding-weaknesses`](../../library/mukul975-anthropic-cybersecurity-skills/skills/assessing-vector-and-embedding-weaknesses) | ⚪ Reserve | `mukul975-anthropic-cybersecurity-skills` | Test RAG vector stores (Pinecone, Qdrant, Weaviate, Chroma, pgvector, |
 | [`aws-cloudformation-bedrock`](../../library/giuseppe-trisciuoglio-developer-kit/skills/aws-cloudformation-bedrock) | ⚪ Reserve | `giuseppe-trisciuoglio-developer-kit` | Provides AWS CloudFormation patterns for Amazon Bedrock resources including agents, knowledge b... |
@@ -96,6 +97,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`neon-retrofuturism`](../../library/arjun988-blender-skills/skills/neon-retrofuturism) | ⚪ Reserve | `arjun988-blender-skills` | Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizo... |
 | [`nosql-database-design`](../../library/aj-geddes-useful-ai-prompts/skills/nosql-database-design) | ⚪ Reserve | `aj-geddes-useful-ai-prompts` | Design NoSQL database schemas for MongoDB and DynamoDB. Use when modeling document structures, ... |
 | [`nosql-expert`](../../library/antigravity-awesome-skills/skills/nosql-expert) | ⚪ Reserve | `antigravity-awesome-skills` | Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models... |
+| [`openmotion-neon-outline-type`](../../library/nexu-io-openmotion/skills/openmotion-neon-outline-type) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a dark kinetic-type promo where outlined words glow, fill letter by letter an... |
 | [`optimize-for-gpu`](../../library/k-dense-ai-scientific-agent-skills/skills/optimize-for-gpu) | ⚪ Reserve | `k-dense-ai-scientific-agent-skills` | GPU-accelerates scientific Python on NVIDIA hardware and verifies that the result is correct an... |
 | [`paidf-cosmos-predict`](../../library/nvidia-skills/skills/paidf-cosmos-predict) | ⚪ Reserve | `nvidia-skills` | Prepare and run PAIDF Cosmos Predict video generation for DEFT media samples. |
 | [`pdf-callout-box-snapshot-extractor`](../../library/seaxen-skills-backup/skills/pdf-callout-box-snapshot-extractor) | ⚪ Reserve | `seaxen-skills-backup` | Extract visual callout boxes (numbered "Box N.N" or similar boxed figures/tables) from a textbo... |
@@ -135,6 +137,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-rag-architect`](../../library/alirezarezvani-claude-skills/skills/skills-rag-architect) | ⚪ Reserve | `alirezarezvani-claude-skills` | Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metri... |
 | [`skills-rag-implementation`](../../library/wshobson-agents/skills/skills-rag-implementation) | ⚪ Reserve | `wshobson-agents` | Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases a... |
 | [`skills-redis-patterns`](../../library/affaan-m-ecc/skills/skills-redis-patterns) | ⚪ Reserve | `affaan-m-ecc` | Redisデータ構造パターン、キャッシング戦略、分散ロック、レート制限、Pub/Sub、本番アプリケーション用コネクション管理。 |
+| [`skills-tao-finetune-cosmos-embed`](../../library/nvidia-skills/skills/skills-tao-finetune-cosmos-embed) | ⚪ Reserve | `nvidia-skills` | Cosmos-Embed1 video-text embedding for text-to-video retrieval, video-to-video search, semantic... |
 | [`skills-vector-cluster`](../../library/ruvnet-ruflo/skills/skills-vector-cluster) | ⚪ Reserve | `ruvnet-ruflo` | Cluster code by graph community detection via npx ruvector@0.3.13 hooks graph-cluster (spectral... |
 | [`skills-vector-embed`](../../library/ruvnet-ruflo/skills/skills-vector-embed) | ⚪ Reserve | `ruvnet-ruflo` | Generate embeddings via npx ruvector@0.3.13 embed text (ONNX all-MiniLM-L6-v2, 384-dim), normal... |
 | [`skills-vector-hyperbolic`](../../library/ruvnet-ruflo/skills/skills-vector-hyperbolic) | ⚪ Reserve | `ruvnet-ruflo` | Place hierarchical data in the Poincare ball using depth for the radius and npx ruvector@0.3.13... |

@@ -1,7 +1,7 @@
 # 📐 Programming Languages & Type Systems
 
 > **Category**: `programming-languages-core`  
-> **Total Curated Skills**: 471 skills  
+> **Total Curated Skills**: 474 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -179,6 +179,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`expo-react-native-typescript`](../../library/mindrally-skills/skills/expo-react-native-typescript) | ⚪ Reserve | `mindrally-skills` | Expert in Expo React Native TypeScript mobile development with best practices |
 | [`express-typescript`](../../library/mindrally-skills/skills/express-typescript) | ⚪ Reserve | `mindrally-skills` | Guidelines for building robust APIs with Express.js and TypeScript, covering middleware pattern... |
 | [`expression-language-injection`](../../library/yaklang-hack-skills/skills/expression-language-injection) | ⚪ Reserve | `yaklang-hack-skills` | Expression Language injection playbook. Use when Java EL, SpEL, OGNL, or MVEL expressions may e... |
+| [`fast-anything`](../../library/el4cteo-fast-anything/skills/fast-anything) | ⚪ Reserve | `el4cteo-fast-anything` | Speed up a slow Python, Node.js/TypeScript, Ruby, Java, Go, PHP, C, C++ or C# app by porting it... |
 | [`fastify`](../../library/mcollina-skills/skills/fastify) | ⚪ Reserve | `mcollina-skills` | Guides development of Fastify Node.js backend servers and REST APIs using TypeScript or JavaScr... |
 | [`fastify-typescript`](../../library/mindrally-skills/skills/fastify-typescript) | ⚪ Reserve | `mindrally-skills` | Guidelines for building high-performance APIs with Fastify and TypeScript, covering validation,... |
 | [`feature-flags-launchdarkly-flag-qualitative-feedback-setup`](../../library/launchdarkly-ai-tooling/skills/feature-flags-launchdarkly-flag-qualitative-feedback-setup) | ⚪ Reserve | `launchdarkly-ai-tooling` | Integrate LaunchDarkly qualitative user feedback into a JavaScript/TypeScript codebase. Guides ... |
@@ -403,6 +404,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`sign-in-with-google-web`](../../library/google-skills/skills/sign-in-with-google-web) | ⚪ Reserve | `google-skills` | Implement, configure, and secure Sign In With Google (SiwG) using Google Identity Services (GIS... |
 | [`skills-azure-messaging`](../../library/microsoft-azure-skills/skills/skills-azure-messaging) | ⚪ Reserve | `microsoft-azure-skills` | Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Cover... |
 | [`skills-azure-upgrade`](../../library/microsoft-azure-skills/skills/skills-azure-upgrade) | ⚪ Reserve | `microsoft-azure-skills` | Assess and upgrade Azure workloads between plans, tiers, or SKUs, or modernize Azure SDK depend... |
+| [`skills-convex`](../../library/convex-agent-skills/skills/skills-convex) | ⚪ Reserve | `convex-agent-skills` | Convex is the backend agents get right on the first try: an all-TypeScript reactive platform wh... |
 | [`skills-cpp-testing`](../../library/affaan-m-ecc/skills/skills-cpp-testing) | ⚪ Reserve | `affaan-m-ecc` | C++ テストの作成/更新/修正、GoogleTest/CTest の設定、失敗またはフレーキーなテストの診断、カバレッジ/サニタイザーの追加時にのみ使用します。 |
 | [`skills-csharp-expert`](../../library/dotnet-skills/skills/skills-csharp-expert) | ⚪ Reserve | `dotnet-skills` | Route C# and .NET requests to the exact installed specialist or smallest dotnet/skills marketpl... |
 | [`skills-csharp-testing`](../../library/affaan-m-ecc/skills/skills-csharp-testing) | ⚪ Reserve | `affaan-m-ecc` | xUnit、FluentAssertions、モッキング、統合テスト、テスト組織のベストプラクティスを使用したC#と.NETのテストパターン。 |
@@ -427,6 +429,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-springboot-security`](../../library/affaan-m-ecc/skills/skills-springboot-security) | ⚪ Reserve | `affaan-m-ecc` | Buenas prácticas de Spring Security para autenticación/autorización, validación, CSRF, secretos... |
 | [`skills-tinystruct-patterns`](../../library/affaan-m-ecc/skills/skills-tinystruct-patterns) | ⚪ Reserve | `affaan-m-ecc` | tinystruct Java フレームワークで開発する際の専門ガイダンス。tinystruct コードベース、または tinystruct 上に構築されたあらゆるプロジェクトで作業する際に... |
 | [`skills-typescript-best-practices`](../../library/cursor-plugins/skills/skills-typescript-best-practices) | ⚪ Reserve | `cursor-plugins` | TypeScript best practices. Use when reading or editing any .ts or .tsx file. |
+| [`skills-vue-expert`](../../library/jeffallan-claude-skills/skills/skills-vue-expert) | ⚪ Reserve | `jeffallan-claude-skills` | Builds Vue 3 components with Composition API patterns, renders Vue on the server without Nuxt, ... |
 | [`slack-bot-builder`](../../library/antigravity-awesome-skills/skills/slack-bot-builder) | ⚪ Reserve | `antigravity-awesome-skills` | Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Covers Block Kit... |
 | [`solana`](../../library/mindrally-skills/skills/solana) | ⚪ Reserve | `mindrally-skills` | Expert guidelines for Solana program development with Rust, Anchor framework, and Web3.js integ... |
 | [`spec-to-repo`](../../library/alirezarezvani-claude-skills/skills/spec-to-repo) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new re... |

@@ -1,7 +1,7 @@
 # 🤖 Multi-Agent Systems & Swarms
 
 > **Category**: `multi-agent-orchestration`  
-> **Total Curated Skills**: 41 skills  
+> **Total Curated Skills**: 42 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -52,6 +52,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-dispatching-parallel-agents`](../../library/obra-superpowers/skills/skills-dispatching-parallel-agents) | ⚪ Reserve | `obra-superpowers` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential d... |
 | [`skills-executing-plans`](../../library/obra-superpowers/skills/skills-executing-plans) | ⚪ Reserve | `obra-superpowers` | Use when executing an implementation plan in the current session as the implementer yourself — ... |
 | [`skills-subagent-driven-development`](../../library/obra-superpowers/skills/skills-subagent-driven-development) | ⚪ Reserve | `obra-superpowers` | Use when executing implementation plans with independent tasks in the current session |
+| [`skills-task-observer`](../../library/rebelytics-one-skill-to-rule-them-all/skills/skills-task-observer) | ⚪ Reserve | `rebelytics-one-skill-to-rule-them-all` | Turns corrections, repeated workflows and judgement calls from work sessions into small, eviden... |
 | [`slfg`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/slfg) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Full autonomous research workflow using swarm mode for parallel execution |
 | [`slicing-code-context`](../../library/trailofbits-skills/skills/slicing-code-context) | ⚪ Reserve | `trailofbits-skills` | Selects bounded, graph-informed source slices with Trailmark and delegates focused code analysi... |
 | [`subagent-driven-development`](../../skills/subagent-driven-development) | 🟢 Active | `active` | Use when executing implementation plans with independent tasks in the current session |

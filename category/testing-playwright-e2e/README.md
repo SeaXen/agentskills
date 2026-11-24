@@ -1,7 +1,7 @@
 # 🎭 Playwright & Browser Automation
 
 > **Category**: `testing-playwright-e2e`  
-> **Total Curated Skills**: 199 skills  
+> **Total Curated Skills**: 200 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -46,6 +46,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`contentful-automation`](../../library/composio-community-awesome-codex-skills/skills/contentful-automation) | ⚪ Reserve | `composio-community-awesome-codex-skills` | Automate headless CMS operations in Contentful -- list spaces, retrieve space metadata, and upd... |
 | [`dev`](../../library/microsoft-playwright-cli/skills/dev) | ⚪ Reserve | `microsoft-playwright-cli` | Development workflows for the playwright-cli repository. Use when the user asks about rolling d... |
 | [`e2e-seo-assistant`](../../library/irinabuht12-oss-marketing-skills/skills/e2e-seo-assistant) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Full SEO workflow covering technical audits, content gaps, backlink opportunities, on-page fixe... |
+| [`e2e-template-testing`](../../library/github-gh-aw/skills/e2e-template-testing) | ⚪ Reserve | `github-gh-aw` | End-to-end validation of coordinator and agent template changes |
 | [`e2e-testing-automation`](../../library/aj-geddes-useful-ai-prompts/skills/e2e-testing-automation) | ⚪ Reserve | `aj-geddes-useful-ai-prompts` | Build end-to-end automated tests that simulate real user interactions across the full applicati... |
 | [`e2e-testing-patterns`](../../library/antigravity-awesome-skills/skills/e2e-testing-patterns) | ⚪ Reserve | `antigravity-awesome-skills` | Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch ... |
 | [`ebay-item-detail`](../../library/browser-act-skills/skills/ebay-item-detail) | ⚪ Reserve | `browser-act-skills` | Extracts full item detail from any open eBay item URL, returning JSON with url, itemNumber, tit... |

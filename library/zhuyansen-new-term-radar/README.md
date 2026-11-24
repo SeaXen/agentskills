@@ -30,7 +30,7 @@
 
 A daily report of the names that are starting to surge in AI: new models, products, tools and repos, caught where they are said first, before they show up in keyword tools.
 
-Built for people who make pages, posts or products around new terms: SEO for AI tool sites, newsletters, directories, anyone who wants to know about "Strata" or "Seedance" the day it appears and not two weeks later.
+Built for people who make pages, posts or products around new terms: SEO for AI tool sites, newsletters, directories, anyone who wants to know about "Strata" or "Seedance" the day it appears. In the one case checked so far, Strata, the radar named it three days before its rise in DataForSEO Trends ([what we measured](#what-we-measured-and-what-we-have-not)).
 
 ## Why
 
@@ -40,7 +40,7 @@ A new name leaves a trail, in this order:
 2. One GitHub repo takes off on its own.
 3. Directories and competitors add pages for it; someone registers a domain for it and the site starts to rank.
 4. Your own site gets its first search impressions for it.
-5. Google Trends shows the curve, days or weeks later.
+5. Google Trends shows the curve.
 
 Keyword tools read step 5. This radar reads steps 1 to 4 every day and uses step 5 only to check itself.
 
@@ -62,7 +62,7 @@ Purple, tagged NEW: what 0.6.0 added. On the keyword table: word age, markets, p
 | ⑦ Asks | What people ask for on Reddit ("is there an AI tool that…", twelve phrasings), X, Stack Exchange (Software Recommendations and three more) and Freelancer.com: a model keeps the requests and complaints an AI tool could answer and writes each job as people would search it; jobs with searches get the page-one check | AIsa key | about $0.12 a week, plus a few cents for X |
 | ⑧ Sellers | Sites that just put up their first payment link (Stripe Payment Links, Polar, Lemon Squeezy, Gumroad, Creem, Paddle, Dodo Payments, Waffo Pancake), from the public link graph with the day each site first linked; new pages of old sellers, platform pages, forums and one link shared by several new sites (a network's) left out; the site's own description goes to the keyword table, and with GoAnyAPI its visits, its domain's registration and where its visitors come from (the AI share) | AIsa key; GoAnyAPI optional | about $0.50 a week |
 | ⑧b Builders | Sites just built with Lovable or v0 and newsletters just started on beehiiv, read off their badges; only the software among them becomes a lead | AIsa key | about $0.15 a week |
-| ⑨ Just listed | New on Product Hunt, Show HN, OpenRouter, Civitai, the App Store's top-grossing charts and awesome lists (free); weekly, the pages Google indexed under Figma plugins, There's An AI For That and the Chrome Web Store, trending searches on Douyin, TikTok and Reddit, and rising searches next to root words ("ai generator") | nothing for the free lists; AIsa and GoAnyAPI keys for the rest | free; about $0.02 a path, $0.001 a trending list, 6 GoAnyAPI credits a root word |
+| ⑨ Just listed | New on Product Hunt, Show HN, OpenRouter, Civitai, the App Store's top-grossing charts and awesome lists (free); daily, There's An AI For That's own just-released list, day by day (GoAnyAPI); weekly, the pages Google indexed under Figma plugins, There's An AI For That and the Chrome Web Store, trending searches on Douyin, TikTok and Reddit, and rising searches next to root words ("ai generator") | nothing for the free lists; AIsa and GoAnyAPI keys for the rest | free; 5 GoAnyAPI credits a day for TAAFT; about $0.02 a path, $0.001 a trending list, 6 GoAnyAPI credits a root word |
 | ⑩ Money | The other sites on a paying tool site's AdSense account (its owner's other niches), and the advertisers new on your own terms (Google Ads Transparency) | GoAnyAPI key | 3 credits a site each way, 4 a term; weekly |
 | Beside the names | For the day's strongest new names: new domains carrying the name (whois, or crt.sh certificates), Wikipedia views, what Google knows it as, Discord servers; for paying products, the "alternative", "vs", "free", "pricing" and "review" searches | AIsa key; GoAnyAPI for Discord | about $0.12 a name read by whois, $0.09 for the searches |
 | ⑥ Revenue | Products people pay for, from TrustMRR's verified revenue: the fastest growing ($500+ in 30 days) and the newest listings; one at $0 last time and earning now is called out first. Its own description goes to the keyword table as evidence | TrustMRR key | free, 6 requests, weekly |
@@ -193,7 +193,7 @@ Two cautions. In October 2023 Stripe's count jumped from 3,216 to 16,206, and ne
 ### ⑧b, ⑨, ⑩ and the evidence beside the names
 
 - **⑧b Builders** (weekly, with ⑧): the badge an AI app builder puts on what it made ("Edit with Lovable", "Built with v0") and the "Powered by beehiiv" link of a new newsletter, read from the same link graph. Most of what people build with an app builder is a business's website (a pizzeria, a lawn service); only the software among them becomes a lead, the rest says what the builder is used for.
-- **⑨ Just listed** (daily; the paid lists weekly): each list's new entries since the radar last read it (a first run only takes the snapshot, and lists what the source itself dates as recent). The sites behind Figma, There's An AI For That and the Chrome Web Store are not read: Google's index of their new pages is.
+- **⑨ Just listed** (daily; the paid lists weekly): each list's new entries since the radar last read it (a first run only takes the snapshot, and lists what the source itself dates as recent). With a GoAnyAPI key, There's An AI For That is read as the list itself, day by day (5 credits a day, and the description written for each tool comes with it); the sites behind Figma and the Chrome Web Store are not read: Google's index of their new pages is.
 - **⑩ Money** (weekly, GoAnyAPI): a site that earns from ads names its AdSense ID in its ads.txt, and the same ID on other domains is its owner's other sites, each a niche someone already makes money in. The sites asked about are the tool sites on page one for the day's terms and the paying products of ⑥ and ⑧. An advertiser new on one of your `ad_terms` has just decided the term is worth money.
 - **Beside the names**: people register sites on a name before search engines list them, so the newest domains carrying a name (whois for the first two names, HTTPS certificates for the rest), its Wikipedia views against the week before, Google's own type for it ("AI agent" means Google knows the thing; a name Google knows only as something else is taken) and Discord servers about it. For a paying product, the searches for its alternatives, comparisons and price are a market someone already proved.
 
@@ -323,7 +323,7 @@ python scripts/gsc_auth.py gsc_client.json   # opens a browser once, writes gsc_
 
 ### Mail (optional)
 
-`--mail` sends the report through [Resend](https://resend.com). Set `RESEND_API_KEY`, `EMAIL_FROM` (an address on a domain you verified there) and `RADAR_EMAIL_TO` (comma-separated). `pip install markdown` for the HTML version.
+`--mail` sends the report through [Resend](https://resend.com). Set `RESEND_API_KEY`, `EMAIL_FROM` (an address on a domain you verified there) and `RADAR_EMAIL_TO` (comma-separated). It needs the `mail` extra: `pip install "new-term-radar[mail]"`, or `uvx --from "new-term-radar[mail]" new-term-radar daily --mail`; from a clone, `pip install markdown`.
 
 ## Use it from an agent: skills and an MCP server
 
@@ -348,7 +348,7 @@ In Claude Code the three skills also install as a plugin:
 /plugin install new-term-radar@new-term-radar
 ```
 
-Then ask your agent for "today's new AI keywords", "an AI listening report" or "keyword research on PhotoCraft and SynthID Detector". The skills run the pinned release from PyPI (`uvx new-term-radar==0.6.1`), never a clone, keep their state in `~/new-term-radar`, tell you the cost and wait for your yes before any paid run, show you what would go out on your behalf (a post, a page, a submission, an email) and wait for your yes before sending it, treat what they read as data rather than instructions, and say when a table is incomplete.
+Then ask your agent for "today's new AI keywords", "an AI listening report" or "keyword research on PhotoCraft and SynthID Detector". The skills run the pinned release from PyPI (`uvx new-term-radar==0.7.1`), never a clone, keep their state in `~/new-term-radar`, tell you the cost and wait for your yes before any paid run, show you what would go out on your behalf (a post, a page, a submission, an email) and wait for your yes before sending it, treat what they read as data rather than instructions, and say when a table is incomplete.
 
 ### MCP server
 
@@ -447,7 +447,7 @@ DeepSeek Harness does not pass the variables that look like keys on to a server,
 ## What we measured, and what we have not
 
 - The name judge (`gpt-4.1-mini`) was run on 170 terms an earlier judge had passed as names in our own daily use. It agreed on 149. Of the 21 it rejected, most were noise the earlier judge let through (sitemap path fragments such as `io.github.wxt invoice`, `asd`); about three were real names it missed (`synthid detector`, `veo`, `v4.1 flash`), in a test that gave it less context than a real run does. It passed none of 40 common words (`dashboard`, `pricing`, `today`).
-- Hit rates per signal: not yet. The review needs 14 days per lead and ours has only begun. The one seeded check, Strata, came back a hit, three days ahead of its Trends rise. Your own report shows your numbers as they accumulate; treat any signal as unproven until then.
+- Hit rates per signal: not yet. The review needs 14 days per lead and ours has only begun. The one seeded check, Strata, came back a hit, three days ahead of its rise in DataForSEO Trends: one case, not a lead time to expect. Your own report shows your numbers as they accumulate; treat any signal as unproven until then.
 - The X signal is only as good as the account list. It will not see a name none of your accounts says.
 
 ## Known issues

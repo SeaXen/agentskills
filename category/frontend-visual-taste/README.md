@@ -1,7 +1,7 @@
 # 👁️ Visual Taste, Critique & Typography
 
 > **Category**: `frontend-visual-taste`  
-> **Total Curated Skills**: 201 skills  
+> **Total Curated Skills**: 204 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -185,10 +185,13 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-doc-kami-parchment`](../../library/feimacode-open-design-agent-kit/skills/skills-doc-kami-parchment) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and ed... |
 | [`skills-frontend-design`](../../library/anthropics-claude-plugins-official/skills/skills-frontend-design) | ⚪ Reserve | `anthropics-claude-plugins-official` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existi... |
 | [`skills-impeccable`](../../library/pbakaus-impeccable/skills/skills-impeccable) | ⚪ Reserve | `pbakaus-impeccable` | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, ... |
+| [`skills-install-anti-slop`](../../library/dmmulroy-anti-slop/skills/skills-install-anti-slop) | ⚪ Reserve | `dmmulroy-anti-slop` | Install, configure, update, or upgrade vendored anti-slop Oxlint plugins. Use when adding anti-... |
 | [`skills-optimize-text-mesh-pro`](../../library/unity-technologies-skills/skills/skills-optimize-text-mesh-pro) | ⚪ Reserve | `unity-technologies-skills` | Optimizes TextMeshPro rendering, memory, and font setup, including font asset stacks, fallback ... |
 | [`skills-pixijs`](../../library/pixijs-pixijs-skills/skills/skills-pixijs) | ⚪ Reserve | `pixijs-pixijs-skills` | PixiJS v8 (pixi.js) reference. Use it before writing, fixing or porting any PixiJS code, from a... |
+| [`skills-scenario-image-editing`](../../library/scenario-labs-skills/skills/skills-scenario-image-editing) | ⚪ Reserve | `scenario-labs-skills` | Use when editing an existing image on Scenario through MCP with a tool model, not a new generat... |
 | [`skills-scenario-video-editing`](../../library/scenario-labs-skills/skills/skills-scenario-video-editing) | ⚪ Reserve | `scenario-labs-skills` | Use when editing footage already on Scenario through MCP with a tool model, not a new generatio... |
 | [`skills-style-tile`](../../library/feimacode-open-design-agent-kit/skills/skills-style-tile) | ⚪ Reserve | `feimacode-open-design-agent-kit` | One compact board showing a color and type pairing — palette with contrast, type specimen and s... |
+| [`skills-taste-skill`](../../library/taste-skill/skills/skills-taste-skill) | ⚪ Reserve | `taste-skill` | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the lev... |
 | [`skills-urp-postprocessing`](../../library/unity-technologies-skills/skills/skills-urp-postprocessing) | ⚪ Reserve | `unity-technologies-skills` | Sets up, configures, and debugs URP post-processing with the Volume framework. Use for bloom, t... |
 | [`sleek`](../../library/bergside-awesome-design-skills/skills/sleek) | ⚪ Reserve | `bergside-awesome-design-skills` | Modern minimalist aesthetic with clean lines, intentional color palette, subtle interactions, a... |
 | [`split-layout-technical`](../../library/mengto-skills/skills/split-layout-technical) | ⚪ Reserve | `mengto-skills` | Create a technical split-screen design system with dual panels, fine frame lines, mono metadata... |

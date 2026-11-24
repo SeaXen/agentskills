@@ -1,7 +1,7 @@
 # 🐙 Git, Worktrees & PR Workflows
 
 > **Category**: `git-version-control`  
-> **Total Curated Skills**: 702 skills  
+> **Total Curated Skills**: 712 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -30,6 +30,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`ads-attribution`](../../library/agricidaniel-claude-ads/skills/ads-attribution) | ⚪ Reserve | `agricidaniel-claude-ads` | Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices an... |
 | [`affiliate-onboarding-sequence`](../../library/mbfinotti-partnerships-skills/skills/affiliate-onboarding-sequence) | ⚪ Reserve | `mbfinotti-partnerships-skills` | Design the onboarding sequence that carries a newly approved affiliate from approval to first t... |
 | [`afk`](../../library/jakubkrehel-skills/skills/afk) | ⚪ Reserve | `jakubkrehel-skills` | Works through a project while you're away, finding improvements and new ideas, building the bes... |
+| [`agent-collaboration`](../../library/github-gh-aw/skills/agent-collaboration) | ⚪ Reserve | `github-gh-aw` | Standard collaboration patterns for all squad agents — worktree awareness, decisions, cross-age... |
 | [`agent-skill-offering`](../../library/samber-developer-platform-skills/skills/agent-skill-offering) | ⚪ Reserve | `samber-developer-platform-skills` | Ships an Agent Skill (SKILL.md) inside the GitHub repo of the library, CLI or SDK it documents,... |
 | [`agent-skill-stack`](../../library/github-awesome-copilot/skills/agent-skill-stack) | ⚪ Reserve | `github-awesome-copilot` | Find, evaluate, and assemble the smallest compatible set of AI Agent Skills for an end-to-end n... |
 | [`agent-watchdog`](../../library/builderio-skills/skills/agent-watchdog) | ⚪ Reserve | `builderio-skills` | Use when asked to watch, babysit, audit, review, compare, or fix another agent's work from a Co... |
@@ -147,6 +148,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`create-github-issue-feature-from-specification`](../../library/github-awesome-copilot/skills/create-github-issue-feature-from-specification) | ⚪ Reserve | `github-awesome-copilot` | Create GitHub Issue for feature request from specification file using feature_request.yml templ... |
 | [`create-github-issues-feature-from-implementation-plan`](../../library/github-awesome-copilot/skills/create-github-issues-feature-from-implementation-plan) | ⚪ Reserve | `github-awesome-copilot` | Create GitHub Issues from implementation plan phases using feature_request.yml or chore_request... |
 | [`create-github-issues-for-unmet-specification-requirements`](../../library/github-awesome-copilot/skills/create-github-issues-for-unmet-specification-requirements) | ⚪ Reserve | `github-awesome-copilot` | Create GitHub Issues for unimplemented requirements from specification files using feature_requ... |
+| [`cross-machine-coordination`](../../library/github-gh-aw/skills/cross-machine-coordination) | ⚪ Reserve | `github-gh-aw` | Enables squad agents on different machines to share work via git-based task queuing |
 | [`cursor-sdk`](../../library/cursor-plugins/skills/cursor-sdk) | ⚪ Reserve | `cursor-plugins` | Guide users building apps, scripts, CI pipelines, or automations on top of the Cursor TypeScrip... |
 | [`d2r-mobile`](../../library/d2r-mobile-d2r-mobile/skills/d2r-mobile) | ⚪ Reserve | `d2r-mobile-d2r-mobile` | Build and install D2R Mobile (Diablo II Resurrected with Reign of the Warlock, running natively... |
 | [`daily-meeting-update`](../../library/davila7-claude-code-templates/skills/daily-meeting-update) | ⚪ Reserve | `davila7-claude-code-templates` | Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scr... |
@@ -226,6 +228,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`get-pr-comments`](../../library/cursor-plugins/skills/get-pr-comments) | ⚪ Reserve | `cursor-plugins` | Fetch and summarize review comments from the active pull request |
 | [`gh-address-comments`](../../library/composio-community-awesome-codex-skills/skills/gh-address-comments) | ⚪ Reserve | `composio-community-awesome-codex-skills` | Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; v... |
 | [`gh-attach`](../../library/github-awesome-copilot/skills/gh-attach) | ⚪ Reserve | `github-awesome-copilot` | Uploads a local file (screenshot, image, PDF, zip, video) to GitHub user-attachments, downloads... |
+| [`gh-auth-isolation`](../../library/github-gh-aw/skills/gh-auth-isolation) | ⚪ Reserve | `github-gh-aw` | Safely manage multiple GitHub identities (EMU + personal) in agent workflows |
+| [`gh-aw`](../../library/github-gh-aw/skills/gh-aw) | ⚪ Reserve | `github-gh-aw` | GitHub Agentic Workflows (`gh-aw`) is a GitHub CLI extension for writing Agentic Workflows in m... |
 | [`gh-cli`](../../library/trailofbits-skills/skills/gh-cli) | ⚪ Reserve | `trailofbits-skills` | Enforces authenticated gh CLI workflows over unauthenticated curl, WebFetch, and MCP fetch patt... |
 | [`gh-fix-ci`](../../library/composio-community-awesome-codex-skills/skills/gh-fix-ci) | ⚪ Reserve | `composio-community-awesome-codex-skills` | Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, ... |
 | [`gh-image`](../../library/sickn33-agentic-awesome-skills/skills/gh-image) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to ... |
@@ -274,6 +278,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`github-issue-to-pr`](../../library/seaxen-skills-backup/skills/github-issue-to-pr) | ⚪ Reserve | `seaxen-skills-backup` | Carry a GitHub issue to a verified PR with honest CI state. |
 | [`github-issues`](../../library/github-awesome-copilot/skills/github-issues) | ⚪ Reserve | `github-awesome-copilot` | Create, update, and manage GitHub issues using MCP tools. Use this skill when users want to cre... |
 | [`github-marketplace-playbook`](../../library/samber-developer-platform-skills/skills/github-marketplace-playbook) | ⚪ Reserve | `samber-developer-platform-skills` | Gets a vendor's GitHub App or GitHub Action listed on GitHub Marketplace and, for apps, selling... |
+| [`github-multi-account`](../../library/github-gh-aw/skills/github-multi-account) | ⚪ Reserve | `github-gh-aw` | Detect and set up account-locked gh aliases for multi-account GitHub. The AI reads this skill, ... |
 | [`github-operations`](../../library/seaxen-skills-backup/skills/github-operations) | ⚪ Reserve | `seaxen-skills-backup` | Use when working across the GitHub lifecycle: auth, repositories, issues, pull requests, review... |
 | [`github-ops`](../../library/affaan-m-ecc/skills/github-ops) | ⚪ Reserve | `affaan-m-ecc` | GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD op... |
 | [`github-outside-sandbox`](../../library/davidondrej-skills/skills/github-outside-sandbox) | ⚪ Reserve | `davidondrej-skills` | Run Git and GitHub CLI commands on the host when sandboxing blocks Keychain auth, network acces... |
@@ -312,6 +317,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`golang-stay-updated`](../../library/samber-cc-skills-golang/skills/golang-stay-updated) | ⚪ Reserve | `samber-cc-skills-golang` | Golang ecosystem watch list — official sources (go.dev/blog, pkg.go.dev, tour.golang.org, golan... |
 | [`golang-stretchr-testify`](../../library/samber-cc-skills-golang/skills/golang-stretchr-testify) | ⚪ Reserve | `samber-cc-skills-golang` | Comprehensive guide to stretchr/testify for Golang testing. Covers assert, require, mock, and s... |
 | [`golang-swagger`](../../library/samber-cc-skills-golang/skills/golang-swagger) | ⚪ Reserve | `samber-cc-skills-golang` | Golang OpenAPI/Swagger documentation with swaggo/swag — annotation comments (@Summary, @Param, ... |
+| [`google-cloud-solution-event-driven-decoupling`](../../library/google-skills/skills/google-cloud-solution-event-driven-decoupling) | ⚪ Reserve | `google-skills` | Decouples tightly coupled services or monoliths with Google Cloud Pub/Sub so services scale and... |
 | [`google-workspace-cli`](../../library/alirezarezvani-claude-skills/skills/google-workspace-cli) | ⚪ Reserve | `alirezarezvani-claude-skills` | Google Workspace administration via the gws CLI (github.com/googleworkspace/cli). Install, auth... |
 | [`grill-me`](../../library/alirezarezvani-claude-skills/skills/grill-me) | ⚪ Reserve | `alirezarezvani-claude-skills` | Interview the user relentlessly about a plan or design until reaching shared understanding, res... |
 | [`here-be-git`](../../library/intellectronica-agent-skills/skills/here-be-git) | ⚪ Reserve | `intellectronica-agent-skills` | Initialise a git repository with optional agent commit instructions and .gitignore. Use when us... |
@@ -393,6 +399,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`npm-trusted-publishing`](../../library/github-awesome-copilot/skills/npm-trusted-publishing) | ⚪ Reserve | `github-awesome-copilot` | Set up or fix npm trusted publishing (OIDC) in GitHub Actions and remove NPM_TOKEN. Use for ENE... |
 | [`nuget-trusted-publishing`](../../library/dotnet-skills/skills/nuget-trusted-publishing) | ⚪ Reserve | `dotnet-skills` | Set up NuGet trusted publishing (OIDC) on a GitHub Actions repo — replaces long-lived API keys ... |
 | [`nurture-email-sequence-designer`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/nurture-email-sequence-designer) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "design a welcome flow", "set up an abandoned-cart sequence", "build ... |
+| [`observability-observability-plugin-setup`](../../library/launchdarkly-ai-tooling/skills/observability-observability-plugin-setup) | ⚪ Reserve | `launchdarkly-ai-tooling` | Set up LaunchDarkly observability for an app that already uses a LaunchDarkly SDK by adding the... |
 | [`observability-plugin-setup`](../../library/launchdarkly-ai-tooling/skills/observability-plugin-setup) | ⚪ Reserve | `launchdarkly-ai-tooling` | Set up LaunchDarkly observability for an app that already uses a LaunchDarkly SDK by adding the... |
 | [`octocat`](../../library/mcollina-skills/skills/octocat) | ⚪ Reserve | `mcollina-skills` | Use this skill whenever the prompt contains any `github.com` URL, even if the user only pastes ... |
 | [`offensive-cicd-pipeline`](../../library/snailsploit-claude-red/skills/offensive-cicd-pipeline) | ⚪ Reserve | `snailsploit-claude-red` | Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors... |
@@ -469,6 +476,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`pr-review-canvas`](../../library/cursor-plugins/skills/pr-review-canvas) | ⚪ Reserve | `cursor-plugins` | Generate an interactive PR review walkthrough as an HTML page. Fetches PR data via gh API, cate... |
 | [`pr-review-ci-fix`](../../library/composio-community-awesome-codex-skills/skills/pr-review-ci-fix) | ⚪ Reserve | `composio-community-awesome-codex-skills` | Automated PR review and CI auto-fix for GitHub and GitLab using the Composio CLI. Pulls diffs, ... |
 | [`pr-review-comments`](../../library/giuseppe-trisciuoglio-developer-kit/skills/pr-review-comments) | ⚪ Reserve | `giuseppe-trisciuoglio-developer-kit` | Posts review findings from a JSON file as inline comments on a GitHub Pull Request, attaching e... |
+| [`pr-review-response`](../../library/github-gh-aw/skills/pr-review-response) | ⚪ Reserve | `github-gh-aw` | Teaches agents to reply to PR review comment threads after fixing issues, making resolutions tr... |
 | [`pr-screenshot-comparison`](../../library/petekp-claude-code-setup/skills/pr-screenshot-comparison) | ⚪ Reserve | `petekp-claude-code-setup` | Create clear, polished before-and-after screenshots from the actual running product for a GitHu... |
 | [`pr-screenshots`](../../library/getsentry-skills/skills/pr-screenshots) | ⚪ Reserve | `getsentry-skills` | Capture screenshots of the Sentry UI in a web browser, lay them out in a pull request descripti... |
 | [`pr-self-review`](../../library/petekp-claude-code-setup/skills/pr-self-review) | ⚪ Reserve | `petekp-claude-code-setup` | Draft explanatory author-context comments for the user's own PR or local diff. Use for self-rev... |
@@ -490,6 +498,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`push-skill-to-github`](../../library/sickn33-agentic-awesome-skills/skills/push-skill-to-github) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Commit and push skill changes to the configured skills repository after review and validation. |
 | [`python-design-patterns`](../../library/wshobson-agents/skills/python-design-patterns) | ⚪ Reserve | `wshobson-agents` | Python design patterns including KISS, Separation of Concerns, Single Responsibility, and compo... |
 | [`python-pypi-package-builder`](../../library/github-awesome-copilot/skills/python-pypi-package-builder) | ⚪ Reserve | `github-awesome-copilot` | End-to-end skill for building, testing, linting, versioning, and publishing a production-grade ... |
+| [`ralph-two-pass-scan`](../../library/github-gh-aw/skills/ralph-two-pass-scan) | ⚪ Reserve | `github-gh-aw` | Cuts GitHub API calls by separating lightweight list scanning from full hydration |
 | [`react-performance`](../../library/affaan-m-ecc/skills/react-performance) | ⚪ Reserve | `affaan-m-ecc` | React and Next.js performance optimization patterns adapted from Vercel Engineering's React Bes... |
 | [`readme-optimization`](../../library/samber-developer-relations-skills/skills/readme-optimization) | ⚪ Reserve | `samber-developer-relations-skills` | Audits and rewrites a repository README so a developer who has never seen the project can tell ... |
 | [`readout`](../../library/warpdotdev-common-skills/skills/readout) | ⚪ Reserve | `warpdotdev-common-skills` | Produce a polished, self-contained HTML "readout" document under ~/.readouts (with an auto-main... |
@@ -510,6 +519,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`resolve-fixed-pr-comments`](../../library/neolabhq-context-engineering-kit/skills/resolve-fixed-pr-comments) | ⚪ Reserve | `neolabhq-context-engineering-kit` | Verify what PR review comments have been addressed (committed/pushed OR uncommitted local chang... |
 | [`respond-to-pr-comments-in-blocklist`](../../library/warpdotdev-common-skills/skills/respond-to-pr-comments-in-blocklist) | ⚪ Reserve | `warpdotdev-common-skills` | Interactively walk a user through PR review comments one at a time, collect a per-comment decis... |
 | [`resume-tailor`](../../library/chezou-productivity-skills/skills/resume-tailor) | ⚪ Reserve | `chezou-productivity-skills` | Tailor an existing resume to a specific job description, using an optional episode bank (past p... |
+| [`retro-enforcement`](../../library/github-gh-aw/skills/retro-enforcement) | ⚪ Reserve | `github-gh-aw` | Ensure retrospectives happen on schedule and that their action items are tracked in GitHub Issu... |
 | [`revenue-kpi-framework`](../../library/mbfinotti-revops-skills/skills/revenue-kpi-framework) | ⚪ Reserve | `mbfinotti-revops-skills` | Design the org-wide revenue KPI framework at the macro level - which metrics matter at each org... |
 | [`review-and-ship`](../../library/cursor-plugins/skills/review-and-ship) | ⚪ Reserve | `cursor-plugins` | Review the current branch for bugs, intent fit, and test coverage; run or write tests; commit f... |
 | [`review-gate`](../../library/majiayu000-spellbook/skills/review-gate) | ⚪ Reserve | `majiayu000-spellbook` | Use before an agent-produced diff is committed, pushed, opened as a PR, merged, landed, or appl... |

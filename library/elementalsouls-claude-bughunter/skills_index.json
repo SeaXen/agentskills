@@ -90,6 +90,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link evidence-hygiene"
   },
   {
+    "id": "exploit-completion",
+    "name": "exploit-completion",
+    "repository": "elementalsouls-claude-bughunter",
+    "category": "general",
+    "description": "\"Drive a single exploit attempt all the way to proof instead of giving up one step early \u2014 for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step in the flow, not the end \u2014 the reflection or state change often fires only after the Location hop); (2) diff each response against an explicit expected outcome (a named marker, a status, a body delta) \u2014 never assume a 2xx or a delivered POST means success; (3) stop and CHANGE APPROACH after N identical failures instead of re-sending the same request. Use when a payload won't land, when the exploit seems delivered but is unconfirmed, when you are following (or skipping) redirects, or when you catch yourself looping the same request. This is per-attempt proof mechanics; for 'is this signal a finding' see triage-validation, for 'don't abandon surface coverage' see redteam-mindset.\"",
+    "path": "library/elementalsouls-claude-bughunter/skills/exploit-completion",
+    "activation_cmd": "python .agents/library/activate_skill.py activate exploit-completion",
+    "link_cmd": "python .agents/library/activate_skill.py link exploit-completion"
+  },
+  {
     "id": "hunt-api-misconfig",
     "name": "hunt-api-misconfig",
     "repository": "elementalsouls-claude-bughunter",

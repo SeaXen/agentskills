@@ -890,6 +890,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link observability-investigate"
   },
   {
+    "id": "observability-observability-plugin-setup",
+    "name": "observability-observability-plugin-setup",
+    "repository": "launchdarkly-ai-tooling",
+    "category": "general",
+    "description": "\"Set up LaunchDarkly observability for an app that already uses a LaunchDarkly SDK by adding the observability plugin to its existing client and opening a pull request. Use when an observability tool reports the project has never received data (observability_set_up or observabilitySetUp is false), when observability queries come back empty because nothing is instrumented, or when the user asks to add observability, error monitoring, logs, tracing, or session replay to a LaunchDarkly-enabled app.\"",
+    "path": "library/launchdarkly-ai-tooling/skills/observability-observability-plugin-setup",
+    "activation_cmd": "python .agents/library/activate_skill.py activate observability-observability-plugin-setup",
+    "link_cmd": "python .agents/library/activate_skill.py link observability-observability-plugin-setup"
+  },
+  {
     "id": "observability-plugin-setup",
     "name": "observability-plugin-setup",
     "repository": "launchdarkly-ai-tooling",
@@ -1028,6 +1038,16 @@
     "path": "library/launchdarkly-ai-tooling/skills/should-flag-change",
     "activation_cmd": "python .agents/library/activate_skill.py activate should-flag-change",
     "link_cmd": "python .agents/library/activate_skill.py link should-flag-change"
+  },
+  {
+    "id": "skills-onboarding",
+    "name": "skills-onboarding",
+    "repository": "launchdarkly-ai-tooling",
+    "category": "general",
+    "description": "\"Scripted onboarding for LaunchDarkly: quiet execution, fixed sequence, SDK install, first flag with a live reveal, MCP offered afterwards. Enforces step completion before advancing and redirects drift. Use when adding LaunchDarkly, setting up or integrating feature flags in a project, SDK integration, or 'onboard me'.\"",
+    "path": "library/launchdarkly-ai-tooling/skills/skills-onboarding",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-onboarding",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-onboarding"
   },
   {
     "id": "snippets",

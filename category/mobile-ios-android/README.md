@@ -1,7 +1,7 @@
 # 📱 Mobile Development (iOS, Android, React Native)
 
 > **Category**: `mobile-ios-android`  
-> **Total Curated Skills**: 332 skills  
+> **Total Curated Skills**: 339 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -40,6 +40,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`android-for-cars-parked-apps`](../../library/android-skills/skills/android-for-cars-parked-apps) | ⚪ Reserve | `android-skills` | Adapt existing Android video streaming apps, games, and web browsers |
 | [`android-intent-security`](../../library/android-skills/skills/android-intent-security) | ⚪ Reserve | `android-skills` | Best practices for Android Intent security. Use this skill when auditing |
 | [`android-jetpack-compose-expert`](../../library/sickn33-agentic-awesome-skills/skills/android-jetpack-compose-expert) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management... |
+| [`android-jni-security`](../../library/android-skills/skills/android-jni-security) | ⚪ Reserve | `android-skills` | Audits, detects, and remediates Android JNI and native C/C++ boundary |
 | [`android-native-dev`](../../library/minimax-ai-skills/skills/android-native-dev) | ⚪ Reserve | `minimax-ai-skills` | Android native application development and UI design guide. Covers Material Design 3, Kotlin/Co... |
 | [`android-profiler`](../../library/android-skills/skills/android-profiler) | ⚪ Reserve | `android-skills` | Records and analyzes Android performance data and diagnoses performance |
 | [`android-ui-journey-testing`](../../library/sickn33-agentic-awesome-skills/skills/android-ui-journey-testing) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | XML-specified Android UI journey testing, interactive step execution, assertion verification, a... |
@@ -99,6 +100,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`coreml`](../../library/dpearson2699-swift-ios-skills/skills/coreml) | ⚪ Reserve | `dpearson2699-swift-ios-skills` | Integrate Core ML models in iOS apps for on-device machine learning inference. Covers model loa... |
 | [`create-spring-boot-kotlin-project`](../../library/github-awesome-copilot/skills/create-spring-boot-kotlin-project) | ⚪ Reserve | `github-awesome-copilot` | Create Spring Boot Kotlin Project Skeleton |
 | [`creative-design-game-development`](../../library/davila7-claude-code-templates/skills/creative-design-game-development) | ⚪ Reserve | `davila7-claude-code-templates` | Use when building, fixing or tuning any video game. Invoke it before writing or changing game c... |
+| [`credential-issuer`](../../library/android-skills/skills/credential-issuer) | ⚪ Reserve | `android-skills` | Issue digital credentials to user holder wallets from an Android issuer |
 | [`dark-social-attributor`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/dark-social-attributor) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "figure out where our direct traffic really comes from", "measure dar... |
 | [`dart-setup-ffi-assets`](../../library/dart-lang-skills/skills/dart-setup-ffi-assets) | ⚪ Reserve | `dart-lang-skills` | Guides agents in compiling and packaging C/C++ source code into dynamic or static libraries (Co... |
 | [`dart-use-ffigen`](../../library/dart-lang-skills/skills/dart-use-ffigen) | ⚪ Reserve | `dart-lang-skills` | Guide agents to use `package:ffigen` to automatically generate FFI bindings instead of writing ... |
@@ -225,6 +227,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`observe-dark-social-attributor`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/observe-dark-social-attributor) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "figure out where our direct traffic really comes from", "measure dar... |
 | [`open-autoglm-phone-agent`](../../library/reason-machines-trending-skills/skills/open-autoglm-phone-agent) | ⚪ Reserve | `reason-machines-trending-skills` | Expert skill for Open-AutoGLM, an AI phone agent framework that controls Android/HarmonyOS/iOS ... |
 | [`open-design-site-audit`](../../library/feimacode-open-design-agent-kit/skills/open-design-site-audit) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Audit a live website with Open Design's own checks — contrast, tap targets, phone layout, large... |
+| [`openmotion-coral-title-cards`](../../library/nexu-io-openmotion/skills/openmotion-coral-title-cards) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make an app launch video that alternates full-screen coral title cards with phone ... |
 | [`orca-emulator`](../../library/stablyai-orca/skills/orca-emulator) | ⚪ Reserve | `stablyai-orca` | iOS Simulator control from inside Orca, with the live device view in Orca's emulator pane. Use ... |
 | [`paid-ads-review`](../../library/nowork-studio-notfair-plugin/skills/paid-ads-review) | ⚪ Reserve | `nowork-studio-notfair-plugin` | Produce a read-only, evidence-based paid-media performance review across connected platforms or... |
 | [`paid-landing-page-audit`](../../library/mbfinotti-advertising-skills/skills/paid-landing-page-audit) | ⚪ Reserve | `mbfinotti-advertising-skills` | Audit a landing page receiving paid traffic against post-click conversion best practice and ret... |
@@ -241,6 +244,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`platform-conventions`](../../library/owl-listener-designer-skills/skills/platform-conventions) | ⚪ Reserve | `owl-listener-designer-skills` | Design to iOS and Android conventions — what each OS mandates, where they diverge, and when to ... |
 | [`platform-design`](../../library/feimacode-open-design-agent-kit/skills/platform-design) | ⚪ Reserve | `feimacode-open-design-agent-kit` | 300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps. Usef... |
 | [`play-billing-library-version-upgrade`](../../library/android-skills/skills/play-billing-library-version-upgrade) | ⚪ Reserve | `android-skills` | Use this skill when upgrading or migrating an Android project from any |
+| [`play-play-billing-library-version-upgrade`](../../library/android-skills/skills/play-play-billing-library-version-upgrade) | ⚪ Reserve | `android-skills` | Use this skill when upgrading or migrating an Android project from any |
 | [`pokeclaw-android-ai-agent`](../../library/reason-machines-trending-skills/skills/pokeclaw-android-ai-agent) | ⚪ Reserve | `reason-machines-trending-skills` | PokeClaw (PocketClaw) — on-device Android AI phone agent using Gemma 4 via LiteRT-LM with tool ... |
 | [`post-formatter`](../../library/charlie947-social-media-skills/skills/post-formatter) | ⚪ Reserve | `charlie947-social-media-skills` | Turn a topic into a ready-to-publish LinkedIn post using PAS, AIDA, BAB, STAR, or SLAY framewor... |
 | [`press-and-pr`](../../library/appeeky-aso-skills/skills/press-and-pr) | ⚪ Reserve | `appeeky-aso-skills` | When the user wants to get press coverage, media mentions, or editorial features for their app ... |
@@ -275,6 +279,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-antislop-layoutmobile`](../../library/miqdadbadjuber-anti-slop/skills/skills-antislop-layoutmobile) | ⚪ Reserve | `miqdadbadjuber-anti-slop` | Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to des... |
 | [`skills-app-store-optimization`](../../library/alirezarezvani-claude-skills/skills/skills-app-store-optimization) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for any App Store or Google Play listing, keyword, ranking or review question, before writi... |
 | [`skills-apple-hig-expert`](../../library/alirezarezvani-claude-skills/skills/skills-apple-hig-expert) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interf... |
+| [`skills-appllama-usage`](../../library/appllama-appllama-skills/skills/skills-appllama-usage) | ⚪ Reserve | `appllama-appllama-skills` | Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their scr... |
+| [`skills-asc-shots-pipeline`](../../library/rorkai-app-store-connect-cli-skills/skills/skills-asc-shots-pipeline) | ⚪ Reserve | `rorkai-app-store-connect-cli-skills` | Orchestrate iOS screenshot automation with xcodebuild/simctl for build-run, AXe for UI actions,... |
 | [`skills-build-zoom-meeting-app`](../../library/anthropics-knowledge-work/skills/skills-build-zoom-meeting-app) | ⚪ Reserve | `anthropics-knowledge-work` | Build or embed a Zoom meeting flow. Use when implementing Meeting SDK joins, web or mobile meet... |
 | [`skills-cisco-ios-patterns`](../../library/affaan-m-ecc/skills/skills-cisco-ios-patterns) | ⚪ Reserve | `affaan-m-ecc` | showコマンド、コンフィグ階層、ワイルドカードマスク、ACL配置、インターフェースハイジーン、安全な変更ウィンドウ検証のためのCisco IOSおよびIOS-XEレビューパターン。 |
 | [`skills-clerk-android`](../../library/clerk-skills/skills/skills-clerk-android) | ⚪ Reserve | `clerk-skills` | Implement Clerk authentication for native Android apps using Kotlin and |
@@ -295,6 +301,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-flutter-add-widget-preview`](../../library/flutter-agent-plugins/skills/skills-flutter-add-widget-preview) | ⚪ Reserve | `flutter-agent-plugins` | Adds interactive widget previews to the project using the previews.dart system. Use when creati... |
 | [`skills-flutter-build-responsive-layout`](../../library/flutter-agent-plugins/skills/skills-flutter-build-responsive-layout) | ⚪ Reserve | `flutter-agent-plugins` | Use `LayoutBuilder`, `MediaQuery`, or `Expanded/Flexible` to create a layout that adapts to dif... |
 | [`skills-flutter-dart-code-review`](../../library/affaan-m-ecc/skills/skills-flutter-dart-code-review) | ⚪ Reserve | `affaan-m-ecc` | ウィジェットのベストプラクティス、状態管理パターン（BLoC、Riverpod、Provider、GetX、MobX、Signals）、Dartのイディオム、パフォーマンス、アクセシビリティ... |
+| [`skills-flutter-expert`](../../library/jeffallan-claude-skills/skills/skills-flutter-expert) | ⚪ Reserve | `jeffallan-claude-skills` | Use when building cross-platform applications with Flutter 3+ and Dart. Invoke for widget devel... |
 | [`skills-flutter-fix-layout-issues`](../../library/flutter-agent-plugins/skills/skills-flutter-fix-layout-issues) | ⚪ Reserve | `flutter-agent-plugins` | Fixes Flutter layout errors (overflows, unbounded constraints) using Dart and Flutter MCP tools... |
 | [`skills-flutter-implement-json-serialization`](../../library/flutter-agent-plugins/skills/skills-flutter-implement-json-serialization) | ⚪ Reserve | `flutter-agent-plugins` | Create model classes with `fromJson` and `toJson` methods using `dart:convert`. Use when manual... |
 | [`skills-flutter-setup-declarative-routing`](../../library/flutter-agent-plugins/skills/skills-flutter-setup-declarative-routing) | ⚪ Reserve | `flutter-agent-plugins` | Configure `MaterialApp.router` using a package like `go_router` for advanced URL-based navigati... |

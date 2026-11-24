@@ -1,7 +1,7 @@
 # 📊 Technical Diagrams & Isometric SVG
 
 > **Category**: `diagrams-technical-visuals`  
-> **Total Curated Skills**: 107 skills  
+> **Total Curated Skills**: 108 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -86,6 +86,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`mermaid-to-proverif`](../../library/trailofbits-skills/skills/mermaid-to-proverif) | ⚪ Reserve | `trailofbits-skills` | Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal ver... |
 | [`nature-image2ppt`](../../library/yuan1z0825-nature-skills/skills/nature-image2ppt) | ⚪ Reserve | `yuan1z0825-nature-skills` | Reconstruct slide images, screenshots, scanned PDFs, or image-only PPTX files as object-level e... |
 | [`odoo-accounting-setup`](../../library/sickn33-agentic-awesome-skills/skills/odoo-accounting-setup) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Expert guide for configuring Odoo Accounting: chart of accounts, journals, fiscal positions, ta... |
+| [`openmotion-isometric-card-flight`](../../library/nexu-io-openmotion/skills/openmotion-isometric-card-flight) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Fly real product screenshots as tilted isometric cards through a shallow 3D space,... |
 | [`p5js`](../../library/nousresearch-hermes-skills/skills/p5js) | ⚪ Reserve | `nousresearch-hermes-skills` | p5.js sketches: gen art, shaders, interactive, 3D. |
 | [`paper-poster`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/paper-poster) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Generate a conference poster (article + tcbposter LaTeX → A0/A1 PDF + editable PPTX + SVG) from... |
 | [`perspective`](../../library/bergside-awesome-design-skills/skills/perspective) | ⚪ Reserve | `bergside-awesome-design-skills` | Spatial depth design with isometric views, vanishing points, and layered elements that guide at... |

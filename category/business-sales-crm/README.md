@@ -1,7 +1,7 @@
 # 📈 Sales Outreach, Leads & CRM
 
 > **Category**: `business-sales-crm`  
-> **Total Curated Skills**: 704 skills  
+> **Total Curated Skills**: 710 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -242,6 +242,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`examples-orbit-notion`](../../library/feimacode-open-design-agent-kit/skills/examples-orbit-notion) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Open Orbit briefing skill — selected by the Orbit pipeline when Notion is the user's only conne... |
 | [`exec-summary`](../../library/mvschwarz-openrig/skills/exec-summary) | ⚪ Reserve | `mvschwarz-openrig` | Generate a 1-2 page executive summary for a feature — orients sales, leadership, and engineerin... |
 | [`fictiv`](../../library/k-dense-ai-scientific-agent-skills/skills/fictiv) | ⚪ Reserve | `k-dense-ai-scientific-agent-skills` | Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user'... |
+| [`finding-aws-customer-stories`](../../library/aws-agent-toolkit-for-aws/skills/finding-aws-customer-stories) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Helps users work backwards from a business challenge by finding and verifying public AWS custom... |
 | [`firecrawl-business-contacts`](../../library/firecrawl-firecrawl-workflows/skills/firecrawl-business-contacts) | ⚪ Reserve | `firecrawl-firecrawl-workflows` | Find the published business contacts of companies with Firecrawl, whether the user names them o... |
 | [`firecrawl-company-directories`](../../library/firecrawl-firecrawl-workflows/skills/firecrawl-company-directories) | ⚪ Reserve | `firecrawl-firecrawl-workflows` | Extract structured company lists with Firecrawl from any page or site that lists companies: acc... |
 | [`firecrawl-fantasy-sports`](../../library/firecrawl-firecrawl-workflows/skills/firecrawl-fantasy-sports) | ⚪ Reserve | `firecrawl-firecrawl-workflows` | Help fantasy players make start/sit, waiver, streaming, trade, draft and keeper decisions using... |
@@ -400,6 +401,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`omentir-linkedin-outreach`](../../library/sickn33-agentic-awesome-skills/skills/omentir-linkedin-outreach) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, d... |
 | [`one-page-marketing`](../../library/wondelai-skills/skills/one-page-marketing) | ⚪ Reserve | `wondelai-skills` | Build a complete marketing plan covering the full customer journey from stranger to raving fan.... |
 | [`open-researcher-guide`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/open-researcher-guide) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Open pipeline for generating deep research trajectories with LLMs |
+| [`openmotion-retro-print-poster`](../../library/nexu-io-openmotion/skills/openmotion-retro-print-poster) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Build a two-ink risograph-style poster: cream paper, halftone shapes, condensed ty... |
 | [`opensource-pipeline`](../../library/affaan-m-ecc/skills/opensource-pipeline) | ⚪ Reserve | `affaan-m-ecc` | Open-source pipeline: fork, sanitize, and package private projects for safe public release. Cha... |
 | [`orbit-gmail`](../../library/feimacode-open-design-agent-kit/skills/orbit-gmail) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Open Orbit briefing skill — selected by the Orbit pipeline when Gmail is the user's only connec... |
 | [`orbit-linear`](../../library/feimacode-open-design-agent-kit/skills/orbit-linear) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Open Orbit briefing skill — selected by the Orbit pipeline when Linear is the user's only conne... |
@@ -642,6 +644,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-sales-enablement`](../../library/coreyhaines31-marketingskills/skills/skills-sales-enablement) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants sales collateral, or asks what to give a champion or rep, or how to answer ... |
 | [`skills-sales-engineer`](../../library/alirezarezvani-claude-skills/skills/skills-sales-engineer) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring... |
 | [`skills-sales-value-narrative`](../../library/deanpeters-product-manager-skills/skills/skills-sales-value-narrative) | ⚪ Reserve | `deanpeters-product-manager-skills` | Build a sales value narrative: why change, why now, why us, value by buying-group role, objecti... |
+| [`skills-scenario-workflows`](../../library/scenario-labs-skills/skills/skills-scenario-workflows) | ⚪ Reserve | `scenario-labs-skills` | Use when a task involves running a Scenario workflow through MCP, including anything the user c... |
 | [`skills-schedule-meeting`](../../library/anthropics-knowledge-work/skills/skills-schedule-meeting) | ⚪ Reserve | `anthropics-knowledge-work` | Find a time, draft the invite, and book the meeting on Google Calendar or Outlook - then log it... |
 | [`skills-sequence-load`](../../library/anthropics-knowledge-work/skills/skills-sequence-load) | ⚪ Reserve | `anthropics-knowledge-work` | Find leads matching criteria and bulk-add them to an Apollo outreach sequence. Handles enrichme... |
 | [`skills-signup`](../../library/coreyhaines31-marketingskills/skills/skills-signup) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants better signup, registration, and trial start flows, or asks which fields or... |
@@ -650,6 +653,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-stakeholder-update`](../../library/anthropics-knowledge-work/skills/skills-stakeholder-update) | ⚪ Reserve | `anthropics-knowledge-work` | Generate a stakeholder update tailored to audience and cadence. Use when writing a weekly or mo... |
 | [`skills-stripe-directory`](../../library/stripe-ai/skills/skills-stripe-directory) | ⚪ Reserve | `stripe-ai` | Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, a... |
 | [`skills-submit`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/skills-submit) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Submission pipeline — journal targeting, replication package, audit, and final gate. Replaces /... |
+| [`skills-tao-generate-image-grounding`](../../library/nvidia-skills/skills/skills-tao-generate-image-grounding) | ⚪ Reserve | `nvidia-skills` | Two-step image grounding pipeline: extracts referring expressions from (image, caption) pairs a... |
+| [`skills-tao-generate-referring-expressions`](../../library/nvidia-skills/skills/skills-tao-generate-referring-expressions) | ⚪ Reserve | `nvidia-skills` | Four-step image referring-expression pipeline: turns images plus KITTI bounding-box labels into... |
 | [`skills-team-pipeline`](../../library/anthropics-knowledge-work/skills/skills-team-pipeline) | ⚪ Reserve | `anthropics-knowledge-work` | Leader view - roll up a team's pipeline by rep and stage, flag at-risk deals, and surface coach... |
 | [`skills-ticket-triage`](../../library/anthropics-knowledge-work/skills/skills-ticket-triage) | ⚪ Reserve | `anthropics-knowledge-work` | Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and ne... |
 | [`skills-triage-nda`](../../library/anthropics-knowledge-work/skills/skills-triage-nda) | ⚪ Reserve | `anthropics-knowledge-work` | Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel re... |
@@ -692,6 +697,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`team-release`](../../library/donchitos-claude-code-game-studios/skills/team-release) | ⚪ Reserve | `donchitos-claude-code-game-studios` | Orchestrate the release team — release-manager, qa-lead, devops-engineer, producer — to execute... |
 | [`team-ui`](../../library/donchitos-claude-code-game-studios/skills/team-ui) | ⚪ Reserve | `donchitos-claude-code-game-studios` | Orchestrate the UI team through the UX pipeline — authoring, visual design, implementation, rev... |
 | [`teamwork-crm`](../../library/membranedev-application-skills/skills/teamwork-crm) | ⚪ Reserve | `membranedev-application-skills` | Teamwork CRM integration. Manage Deals, Persons, Organizations, Leads, Projects, Activities and... |
+| [`templates-deck-guizang-editorial`](../../library/nexu-io-openmotion/skills/templates-deck-guizang-editorial) | ⚪ Reserve | `nexu-io-openmotion` | OpenDesign's FY26 marketing plan: brand-to-pipeline — audience, offer, channel mix, and the lau... |
 | [`ticket-triage`](../../library/anthropics-knowledge-work/skills/ticket-triage) | ⚪ Reserve | `anthropics-knowledge-work` | Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and ne... |
 | [`tiktok-influencer-marketing`](../../library/nexscope-ai-ecommerce-skills/skills/tiktok-influencer-marketing) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | TikTok creator campaigns and influencer marketing strategy. Creator discovery, outreach, ROI tr... |
 | [`tiktok-shop-customer-service`](../../library/nexscope-ai-ecommerce-skills/skills/tiktok-shop-customer-service) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | Customer service on TikTok Shop — response time, dispute resolution, auto-replies, buyer satisf... |

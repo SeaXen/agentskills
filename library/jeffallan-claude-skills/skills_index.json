@@ -220,6 +220,26 @@
     "link_cmd": "python .agents/library/activate_skill.py link fine-tuning-expert"
   },
   {
+    "id": "firebase-expert",
+    "name": "firebase-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "\"Builds, secures and reviews Firebase apps with the modular JS SDK (firebase 13), firebase-admin 14 and Cloud Functions 2nd gen: Firestore data modeling, queries, indexes, transactions and offline cache, Firestore and Storage Security Rules with emulator tests, Firebase Authentication and Identity Platform (custom claims, session cookies, blocking functions), callable and event-triggered functions with secrets, App Check, Firebase Hosting and App Hosting deploys, and Firestore cost control. Use when code imports from firebase/*, firebase-admin or firebase-functions, when editing firestore.rules, storage.rules, firestore.indexes.json, firebase.json or apphosting.yaml, when choosing between Firestore, Realtime Database and SQL Connect, or when diagnosing permission-denied errors, missing-index errors, runaway read costs or functions that loop on their own writes. Not for Supabase, AWS Amplify or plain Google Cloud projects with no Firebase.\"",
+    "path": "library/jeffallan-claude-skills/skills/firebase-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate firebase-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link firebase-expert"
+  },
+  {
+    "id": "flask-expert",
+    "name": "flask-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "\"Builds, modernizes and audits Flask 3.x applications: application factories and blueprints, Flask-SQLAlchemy 3.1 with SQLAlchemy 2.x typed models and Flask-Migrate, JSON APIs validated with Pydantic or marshmallow and JSON errors, Jinja templates with Flask-WTF CSRF, Flask-Login and Flask-JWT-Extended auth, pytest fixtures over the factory, and gunicorn or waitress deployment with Celery, RQ or APScheduler jobs. Use when code imports from flask or flask_* extensions (create_app, Blueprint, app.route, flask_sqlalchemy, flask_login, flask_wtf), when adding login, an API endpoint, forms, tests, background jobs or production deployment to a Flask app, when reviewing or upgrading an existing Flask project, or when diagnosing Flask errors such as 'Working outside of application context' or a 500 that only appears under gunicorn. Not for Django or FastAPI projects.\"",
+    "path": "library/jeffallan-claude-skills/skills/flask-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate flask-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link flask-expert"
+  },
+  {
     "id": "flutter-expert",
     "name": "flutter-expert",
     "repository": "jeffallan-claude-skills",
@@ -390,6 +410,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link nextjs-developer"
   },
   {
+    "id": "nuxt-expert",
+    "name": "nuxt-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "\"Builds, upgrades and reviews Nuxt 4 full-stack applications: the app/ directory layout, SSR-safe data fetching with useFetch, useAsyncData and $fetch, Nitro server routes with nuxt/server handlers, runtime config and server-only secrets, hybrid rendering with route rules (SSR, SSG, SWR, ISR), server components and islands, lazy hydration, nuxt-security and nuxt-auth-utils, deployment presets for Node, Vercel, Netlify and Cloudflare, and tests with @nuxt/test-utils and Vitest. Use when working in a project with nuxt.config.ts or a nuxt dependency, when adding pages, server API routes, auth, caching or deployment to a Nuxt app, when migrating Nuxt 3 to 4 or preparing for Nuxt 5, or when diagnosing hydration mismatches, double fetching or NUXT_E error codes. Not for plain Vue SPAs without Nuxt or for Next.js projects.\"",
+    "path": "library/jeffallan-claude-skills/skills/nuxt-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate nuxt-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link nuxt-expert"
+  },
+  {
     "id": "pandas-pro",
     "name": "pandas-pro",
     "repository": "jeffallan-claude-skills",
@@ -540,6 +570,116 @@
     "link_cmd": "python .agents/library/activate_skill.py link shopify-expert"
   },
   {
+    "id": "skills-cloud-architect",
+    "name": "skills-cloud-architect",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Designs cloud architectures, creates migration plans, generates cost optimization recommendations, and produces disaster recovery strategies across AWS, Azure, and GCP. Use when designing cloud architectures, planning migrations, or optimizing multi-cloud deployments. Invoke for Well-Architected Framework, cost optimization, disaster recovery, landing zones, security architecture, serverless design.",
+    "path": "library/jeffallan-claude-skills/skills/skills-cloud-architect",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-cloud-architect",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-cloud-architect"
+  },
+  {
+    "id": "skills-code-reviewer",
+    "name": "skills-code-reviewer",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Analyzes code diffs and files to identify bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization), code smells, N+1 queries, naming issues, and architectural concerns, then produces a structured review report with prioritized, actionable feedback. Use when reviewing pull requests, conducting code quality audits, identifying refactoring opportunities, or checking for security issues. Invoke for PR reviews, code quality checks, refactoring suggestions, review code, code quality. Complements specialized skills (security-reviewer, test-master) by providing broad-scope review across correctness, performance, maintainability, and test coverage in a single pass.",
+    "path": "library/jeffallan-claude-skills/skills/skills-code-reviewer",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-code-reviewer",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-code-reviewer"
+  },
+  {
+    "id": "skills-django-expert",
+    "name": "skills-django-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "\"Use when building Django web applications or REST APIs with Django REST Framework. Invoke when working with settings.py, models.py, manage.py, or any Django project file. Creates Django models with proper indexes, optimizes ORM queries using select_related/prefetch_related, builds DRF serializers and viewsets, and configures JWT authentication. Trigger terms: Django, DRF, Django REST Framework, Django ORM, Django model, serializer, viewset, Python web.\"",
+    "path": "library/jeffallan-claude-skills/skills/skills-django-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-django-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-django-expert"
+  },
+  {
+    "id": "skills-fastapi-expert",
+    "name": "skills-fastapi-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "\"Use when building high-performance async Python APIs with FastAPI and Pydantic V2. Invoke to create REST endpoints, define Pydantic models, implement authentication flows, set up async SQLAlchemy database operations, add JWT authentication, build WebSocket endpoints, or generate OpenAPI documentation. Trigger terms: FastAPI, Pydantic, async Python, Python API, REST API Python, SQLAlchemy async, JWT authentication, OpenAPI, Swagger Python.\"",
+    "path": "library/jeffallan-claude-skills/skills/skills-fastapi-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-fastapi-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-fastapi-expert"
+  },
+  {
+    "id": "skills-flutter-expert",
+    "name": "skills-flutter-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Use when building cross-platform applications with Flutter 3+ and Dart. Invoke for widget development, Riverpod/Bloc state management, GoRouter navigation, platform-specific implementations, performance optimization.",
+    "path": "library/jeffallan-claude-skills/skills/skills-flutter-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-flutter-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-flutter-expert"
+  },
+  {
+    "id": "skills-nextjs-developer",
+    "name": "skills-nextjs-developer",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "\"Use when building Next.js 14+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement middleware, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers on: Next.js, Next.js 14, App Router, RSC, use server, Server Components, Server Actions, React Server Components, generateMetadata, loading.tsx, Next.js deployment, Vercel, Next.js performance.\"",
+    "path": "library/jeffallan-claude-skills/skills/skills-nextjs-developer",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-nextjs-developer",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-nextjs-developer"
+  },
+  {
+    "id": "skills-react-expert",
+    "name": "skills-react-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Use when building React 18+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. Creates components, implements custom hooks, debugs rendering issues, migrates class components to functional, and implements state management. Invoke for Server Components, Suspense boundaries, useActionState forms, performance optimization, or React 19 features.",
+    "path": "library/jeffallan-claude-skills/skills/skills-react-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-react-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-react-expert"
+  },
+  {
+    "id": "skills-react-native-expert",
+    "name": "skills-react-native-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Implements navigation hierarchies (tabs, stacks, drawers), configures native modules, optimizes FlatList rendering with memo and useCallback, and handles platform-specific code for iOS and Android. Use when building a React Native or Expo mobile app, setting up navigation, integrating native modules, improving scroll performance, handling SafeArea or keyboard input, or configuring Expo SDK projects.",
+    "path": "library/jeffallan-claude-skills/skills/skills-react-native-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-react-native-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-react-native-expert"
+  },
+  {
+    "id": "skills-secure-code-guardian",
+    "name": "skills-secure-code-guardian",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Use when implementing authentication/authorization, securing user input, or preventing OWASP Top 10 vulnerabilities \u2014 including custom security implementations such as hashing passwords with bcrypt/argon2, sanitizing SQL queries with parameterized statements, configuring CORS/CSP headers, validating input with Zod, and setting up JWT tokens. Invoke for authentication, authorization, input validation, encryption, OWASP Top 10 prevention, secure session management, and security hardening. For pre-built OAuth/SSO integrations or standalone security audits, consider a more specialized skill.",
+    "path": "library/jeffallan-claude-skills/skills/skills-secure-code-guardian",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-secure-code-guardian",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-secure-code-guardian"
+  },
+  {
+    "id": "skills-terraform-engineer",
+    "name": "skills-terraform-engineer",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Use when implementing infrastructure as code with Terraform across AWS, Azure, or GCP. Invoke for module development (create reusable modules, manage module versioning), state management (migrate backends, import existing resources, resolve state conflicts), provider configuration, multi-environment workflows, and infrastructure testing.",
+    "path": "library/jeffallan-claude-skills/skills/skills-terraform-engineer",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-terraform-engineer",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-terraform-engineer"
+  },
+  {
+    "id": "skills-vue-expert",
+    "name": "skills-vue-expert",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Builds Vue 3 components with Composition API patterns, renders Vue on the server without Nuxt, sets up Pinia stores, scaffolds Quasar/Capacitor mobile apps, implements PWA features, and optimises Vite builds. Use when creating Vue 3 applications with Composition API, writing reusable composables, managing state with Pinia, building hybrid mobile apps with Quasar or Capacitor, configuring service workers, or tuning Vite configuration and TypeScript integration. For Nuxt projects, use nuxt-expert.",
+    "path": "library/jeffallan-claude-skills/skills/skills-vue-expert",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-vue-expert",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-vue-expert"
+  },
+  {
     "id": "spark-engineer",
     "name": "spark-engineer",
     "repository": "jeffallan-claude-skills",
@@ -628,6 +768,16 @@
     "path": "library/jeffallan-claude-skills/skills/the-fool",
     "activation_cmd": "python .agents/library/activate_skill.py activate the-fool",
     "link_cmd": "python .agents/library/activate_skill.py link the-fool"
+  },
+  {
+    "id": "ticket-guard",
+    "name": "ticket-guard",
+    "repository": "jeffallan-claude-skills",
+    "category": "general",
+    "description": "Guards one workflow ticket with marker-scoped hooks that freeze its RED tests, re-run GREEN before a goal-mode stop, and restore the ticket's context after compaction. Use when ticket:execute starts or resumes a ticket, or when a session must pick a ticket back up after compaction.",
+    "path": "library/jeffallan-claude-skills/skills/ticket-guard",
+    "activation_cmd": "python .agents/library/activate_skill.py activate ticket-guard",
+    "link_cmd": "python .agents/library/activate_skill.py link ticket-guard"
   },
   {
     "id": "typescript-pro",

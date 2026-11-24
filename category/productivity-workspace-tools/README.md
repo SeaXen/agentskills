@@ -1,7 +1,7 @@
 # 🚀 Productivity, Slack, Notion & Linear
 
 > **Category**: `productivity-workspace-tools`  
-> **Total Curated Skills**: 354 skills  
+> **Total Curated Skills**: 355 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -216,6 +216,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`organize-my-semester`](../../library/makenotion-notion-cookbook/skills/organize-my-semester) | ⚪ Reserve | `makenotion-notion-cookbook` | Organize a semester in Notion from course notes, syllabi, assignments, and chat context. Use wh... |
 | [`outlook-automation`](../../library/antigravity-awesome-skills/skills/outlook-automation) | ⚪ Reserve | `antigravity-awesome-skills` | Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachment... |
 | [`outlook-calendar-automation`](../../library/antigravity-awesome-skills/skills/outlook-calendar-automation) | ⚪ Reserve | `antigravity-awesome-skills` | Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find ... |
+| [`parallel-web-monitor`](../../library/parallel-web-parallel-agent-skills/skills/parallel-web-monitor) | ⚪ Reserve | `parallel-web-parallel-agent-skills` | Watch the web for new events on a schedule through the Parallel MCP web_monitor tools. Only wor... |
 | [`participation-warmup-planner`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/participation-warmup-planner) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "plan the participation ramp before we promote", "how much account hi... |
 | [`pead-screener`](../../library/tradermonty-claude-trading-skills/skills/pead-screener) | ⚪ Reserve | `tradermonty-claude-trading-skills` | Screen post-earnings gap-up stocks for PEAD (Post-Earnings Announcement Drift) patterns. Analyz... |
 | [`persona-exec-assistant`](../../library/googleworkspace-cli/skills/persona-exec-assistant) | ⚪ Reserve | `googleworkspace-cli` | Manage an executive's schedule, inbox, and communications. |

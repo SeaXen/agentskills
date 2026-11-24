@@ -1,7 +1,7 @@
 # 🔒 Auth, Hardening & Compliance
 
 > **Category**: `security-compliance-auth`  
-> **Total Curated Skills**: 474 skills  
+> **Total Curated Skills**: 479 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -29,6 +29,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`add-voice`](../../library/cursor-plugins/skills/add-voice) | ⚪ Reserve | `cursor-plugins` | Use when the user runs /add-voice, types Voice Mode, or asks to add Grok realtime voice to an a... |
 | [`affiliate-disclosure-compliance`](../../library/mbfinotti-partnerships-skills/skills/affiliate-disclosure-compliance) | ⚪ Reserve | `mbfinotti-partnerships-skills` | Check a specific piece of affiliate or influencer content (caption, video script, transcript, s... |
 | [`affiliate-program-terms`](../../library/mbfinotti-partnerships-skills/skills/affiliate-program-terms) | ⚪ Reserve | `mbfinotti-partnerships-skills` | Draft the terms and conditions an affiliate accepts when joining a commission-based program - t... |
+| [`agent-os-skill`](../../library/mjmirza-app-store-compliance/skills/agent-os-skill) | ⚪ Reserve | `mjmirza-app-store-compliance` | Run an enterprise pre submission compliance audit on a mobile app project before uploading to t... |
 | [`agent-platform-access-audit`](../../library/google-skills/skills/agent-platform-access-audit) | ⚪ Reserve | `google-skills` | Audits AI agent data access, blast radius, and blocked policy operations in Google Cloud by que... |
 | [`agent-platform-troubleshooting`](../../library/google-skills/skills/agent-platform-troubleshooting) | ⚪ Reserve | `google-skills` | Troubleshoots Google Cloud Gemini Enterprise Agent Platform issues (Agent Gateway, Registry, Id... |
 | [`agentmemory-config`](../../library/rohitg00-agentmemory/skills/agentmemory-config) | ⚪ Reserve | `rohitg00-agentmemory` | Set up and diagnose local agentmemory, including MCP, environment variables, ports, and feature... |
@@ -56,6 +57,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`auth-sec`](../../library/yaklang-hack-skills/skills/auth-sec) | ⚪ Reserve | `yaklang-hack-skills` | Entry P1 category router for authentication and authorization. Use when testing login flows, se... |
 | [`autonomous-agent-patterns`](../../library/antigravity-awesome-skills/skills/autonomous-agent-patterns) | ⚪ Reserve | `antigravity-awesome-skills` | Design patterns for building autonomous coding agents. Covers tool integration, permission syst... |
 | [`autoteam-f-chatgpt-team-rotation`](../../library/reason-machines-trending-skills/skills/autoteam-f-chatgpt-team-rotation) | ⚪ Reserve | `reason-machines-trending-skills` | AutoTeam-F is a ChatGPT Team account rotation and authentication sync tool with batch free acco... |
+| [`aws-cdk-blocks`](../../library/aws-agent-toolkit-for-aws/skills/aws-cdk-blocks) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Guides building or extending apps with AWS CDK Blocks (formerly AWS Blocks), an Infrastructure-... |
 | [`aws-cleanrooms`](../../library/aws-agent-toolkit-for-aws/skills/aws-cleanrooms) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Troubleshoots and debugs AWS Clean Rooms collaboration issues related to IAM roles, S3 bucket p... |
 | [`aws-cloudformation-ec2`](../../library/giuseppe-trisciuoglio-developer-kit/skills/aws-cloudformation-ec2) | ⚪ Reserve | `giuseppe-trisciuoglio-developer-kit` | Provides AWS CloudFormation patterns for EC2 instances, Security Groups, IAM roles, and load ba... |
 | [`aws-cloudformation-iam`](../../library/giuseppe-trisciuoglio-developer-kit/skills/aws-cloudformation-iam) | ⚪ Reserve | `giuseppe-trisciuoglio-developer-kit` | Provides AWS CloudFormation patterns for IAM roles, policies, managed policies, permission boun... |
@@ -319,6 +321,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`phone`](../../library/anthropics-knowledge-work/skills/phone) | ⚪ Reserve | `anthropics-knowledge-work` | Reference skill for Zoom Phone. Use after routing to a phone workflow when implementing OAuth, ... |
 | [`photokit`](../../library/dpearson2699-swift-ios-skills/skills/photokit) | ⚪ Reserve | `dpearson2699-swift-ios-skills` | Implement, review, or improve photo picking, camera capture, and media handling in iOS apps usi... |
 | [`platform-custom-object-generate`](../../library/forcedotcom-sf-skills/skills/platform-custom-object-generate) | ⚪ Reserve | `forcedotcom-sf-skills` | Use when users create, generate, or validate Salesforce Custom Object metadata. Trigger on cust... |
+| [`platform-oauth-linked-billing`](../../library/davila7-claude-code-templates/skills/platform-oauth-linked-billing) | ⚪ Reserve | `davila7-claude-code-templates` | Use when adding Claude Platform OAuth (linked billing) to an app, so that customers link their ... |
 | [`platform-permission-set-generate`](../../library/forcedotcom-sf-skills/skills/platform-permission-set-generate) | ⚪ Reserve | `forcedotcom-sf-skills` | Generates correct, deployable Salesforce permission set metadata (PermissionSet XML) with objec... |
 | [`platform-policy-rule-generate`](../../library/forcedotcom-sf-skills/skills/platform-policy-rule-generate) | ⚪ Reserve | `forcedotcom-sf-skills` | THE skill for creating a Data Cloud / Data Governance access policy — authors and deploys a Pol... |
 | [`platform-sharing-rules-generate`](../../library/forcedotcom-sf-skills/skills/platform-sharing-rules-generate) | ⚪ Reserve | `forcedotcom-sf-skills` | Use when users get, create, edit, delete, or retrieve Salesforce Sharing Rules metadata for rec... |
@@ -414,6 +417,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-debug-zoom-integration`](../../library/anthropics-knowledge-work/skills/skills-debug-zoom-integration) | ⚪ Reserve | `anthropics-knowledge-work` | Debug broken Zoom implementations quickly. Use when auth, webhooks, SDK joins, MCP transport, o... |
 | [`skills-entra-agent-id`](../../library/microsoft-azure-skills/skills/skills-entra-agent-id) | ⚪ Reserve | `microsoft-azure-skills` | Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agen... |
 | [`skills-eu-ai-act-specialist`](../../library/alirezarezvani-claude-skills/skills/skills-eu-ai-act-specialist) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for EU AI Act (Regulation 2024/1689) compliance work: classifying an AI system's risk tier,... |
+| [`skills-experience-ui-bundle-mfa-configure`](../../library/forcedotcom-sf-skills/skills/skills-experience-ui-bundle-mfa-configure) | ⚪ Reserve | `forcedotcom-sf-skills` | Configure Multi-Factor Authentication (MFA) for Salesforce Experience Site users. TRIGGER when:... |
 | [`skills-fda-qsr-audit-prep`](../../library/alirezarezvani-claude-skills/skills/skills-fda-qsr-audit-prep) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for /compliance-os:fda-qsr-audit-prep, or before an FDA inspection, QMSR internal audit or ... |
 | [`skills-gdpr-audit-prep`](../../library/alirezarezvani-claude-skills/skills/skills-gdpr-audit-prep) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for /compliance-os:gdpr-audit-prep, or before a GDPR review, post-breach audit or DPA inves... |
 | [`skills-gdpr-dsgvo-expert`](../../library/alirezarezvani-claude-skills/skills/skills-gdpr-dsgvo-expert) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for GDPR or DSGVO work: scanning a codebase for privacy risks, writing a DPIA or tracking d... |
@@ -448,6 +452,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-soc2-compliance`](../../library/alirezarezvani-claude-skills/skills/skills-soc2-compliance) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when the user asks to prepare for SOC 2 audits, map Trust Service Criteria, build control m... |
 | [`skills-sox-testing`](../../library/anthropics-knowledge-work/skills/skills-sox-testing) | ⚪ Reserve | `anthropics-knowledge-work` | Generate SOX sample selections, testing workpapers, and control assessments. Use when planning ... |
 | [`skills-vendor-management`](../../library/alirezarezvani-claude-skills/skills/skills-vendor-management) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when scoring or auditing vendors: scorecards, SLA compliance and service credits, third-par... |
+| [`skills-web-design-guidelines`](../../library/vercel-labs-agent-skills/skills/skills-web-design-guidelines) | ⚪ Reserve | `vercel-labs-agent-skills` | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "chec... |
 | [`slack-app-directory-playbook`](../../library/samber-developer-platform-skills/skills/slack-app-directory-playbook) | ⚪ Reserve | `samber-developer-platform-skills` | Gets a B2B SaaS or developer-tools vendor's Slack app approved on the Slack Marketplace (former... |
 | [`soc2-audit-prep`](../../library/alirezarezvani-claude-skills/skills/soc2-audit-prep) | ⚪ Reserve | `alirezarezvani-claude-skills` | /compliance-os:soc2-audit-prep [scope] — SOC 2 Type II readiness 6-question forcing interrogati... |
 | [`soc2-compliance`](../../library/alirezarezvani-claude-skills/skills/soc2-compliance) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when the user asks to prepare for SOC 2 audits, map Trust Service Criteria, build control m... |

@@ -200,6 +200,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link amazon-neptune"
   },
   {
+    "id": "amazon-opensearch-memory",
+    "name": "amazon-opensearch-memory",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "Integrates an AI agent with Amazon OpenSearch Memory (OpenSearch Memory, CLI `aws opensearchmemory`, IAM prefix `osm:`), a managed service that stores conversation events and extracts long-term memories from them. Use only when the user names OpenSearch Memory, an OpenSearch Memory space, or `aws opensearchmemory`, for creating or updating a space and its strategies (SEMANTIC, SUMMARY, CUSTOM), writing events, searching, listing, updating or deleting memories, event and memory retention, IAM policies or customer managed KMS keys for spaces, or OpenSearch Memory errors such as ResourceNotFoundException after a space is ACTIVE, ConflictException while UPDATING, a ValidationException on a search query, or memories not appearing. Does NOT cover Amazon Bedrock AgentCore Memory (use amazon-bedrock), agent memory on Amazon Neptune (use amazon-neptune), or your own vector search on OpenSearch Service or Serverless (use amazon-opensearch-service).",
+    "path": "library/aws-agent-toolkit-for-aws/skills/amazon-opensearch-memory",
+    "activation_cmd": "python .agents/library/activate_skill.py activate amazon-opensearch-memory",
+    "link_cmd": "python .agents/library/activate_skill.py link amazon-opensearch-memory"
+  },
+  {
     "id": "amazon-opensearch-service",
     "name": "amazon-opensearch-service",
     "repository": "aws-agent-toolkit-for-aws",
@@ -368,6 +378,16 @@
     "path": "library/aws-agent-toolkit-for-aws/skills/aws-cdk",
     "activation_cmd": "python .agents/library/activate_skill.py activate aws-cdk",
     "link_cmd": "python .agents/library/activate_skill.py link aws-cdk"
+  },
+  {
+    "id": "aws-cdk-blocks",
+    "name": "aws-cdk-blocks",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "Guides building or extending apps with AWS CDK Blocks (formerly AWS Blocks), an Infrastructure-from-Code framework on CDK. Each Block packages an application capability with its infrastructure, the app code that connects to it, and a local implementation, deployed into the developer's own AWS account. Triggers when the user mentions CDK Blocks, AWS Blocks, or the aws-cdk-blocks, @aws-cdk-blocks or @aws-blocks packages, or adding capabilities such as agents, sign-in, a database, background jobs or file uploads to an app using CDK. Does not apply to requests that name neither Blocks nor CDK. Covers starter templates, composing Blocks into app code (KVStore, Agents, Email, Database, Auth, Realtime, AsyncJob, FileBucket, etc.), running locally, deploying to AWS, Swift, Kotlin and Dart clients, and custom Blocks.",
+    "path": "library/aws-agent-toolkit-for-aws/skills/aws-cdk-blocks",
+    "activation_cmd": "python .agents/library/activate_skill.py activate aws-cdk-blocks",
+    "link_cmd": "python .agents/library/activate_skill.py link aws-cdk-blocks"
   },
   {
     "id": "aws-cleanrooms",
@@ -740,6 +760,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link chatting-with-aws-devops-agent"
   },
   {
+    "id": "claude-apps-to-bedrock",
+    "name": "claude-apps-to-bedrock",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "\"Use when a person or team wants to move the Claude apps they use, Claude Desktop (Chat, Cowork) and Claude Code, from Anthropic direct to Claude on Amazon Bedrock without losing claude.ai history, for example to pay with Activate credits. Asks whether this is an individual, an IT admin rolling out with Jamf or Intune, or a user on an IT-managed computer, checks the machine read-only, then walks only that person's steps. Imports claude.ai chats and projects with Claude Desktop's Import from Claude wizard and carries history into Claude Code. Triggers on: switch Claude Code or Claude Desktop to Bedrock, CLAUDE_CODE_USE_BEDROCK, keep my claude.ai history, Claude Desktop via Jamf or Intune. Also handles Bedrock model access for those apps. Not for code that calls the Claude API (Anthropic SDK, Messages API, Agent SDK), OpenAI, or Gemini: rewriting it, or model access for it, is llm-to-bedrock; scanning and pricing it is bedrock-migration-assessment. Activate questions: knowledge-base-for-startups.\"",
+    "path": "library/aws-agent-toolkit-for-aws/skills/claude-apps-to-bedrock",
+    "activation_cmd": "python .agents/library/activate_skill.py activate claude-apps-to-bedrock",
+    "link_cmd": "python .agents/library/activate_skill.py link claude-apps-to-bedrock"
+  },
+  {
     "id": "cloudfront",
     "name": "cloudfront",
     "repository": "aws-agent-toolkit-for-aws",
@@ -890,6 +920,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link core-skills-aws-storage"
   },
   {
+    "id": "core-skills-aws-well-architected-review",
+    "name": "core-skills-aws-well-architected-review",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "Performs a full AWS Well-Architected Framework review evaluating every framework question across all pillars discovered from the live AWS documentation by analyzing code, IaC, and configurations to produce evidence-backed findings with Eisenhower-prioritized remediation. Supports full reviews (every framework best practice with BP ID citations), quick reviews (question-level), pillar-scoped reviews, and lens-specific reviews using lenses discovered from the live AWS documentation. Triggers on mentions of Well-Architected review, WA review, WAR, WAFR, pillar assessment, architecture review, workload assessment, or cloud readiness evaluation. Does not apply to learning WA concepts without assessing a workload, ADRs, or migration readiness assessments.",
+    "path": "library/aws-agent-toolkit-for-aws/skills/core-skills-aws-well-architected-review",
+    "activation_cmd": "python .agents/library/activate_skill.py activate core-skills-aws-well-architected-review",
+    "link_cmd": "python .agents/library/activate_skill.py link core-skills-aws-well-architected-review"
+  },
+  {
     "id": "core-skills-signing-in-to-aws",
     "name": "core-skills-signing-in-to-aws",
     "repository": "aws-agent-toolkit-for-aws",
@@ -990,6 +1030,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link database-skills-amazon-elasticache"
   },
   {
+    "id": "database-skills-amazon-neptune",
+    "name": "database-skills-amazon-neptune",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "Provides authoritative guidance on Amazon Neptune Database and Neptune Analytics for graph, knowledge-graph, and relationship-heavy workloads \u2014 fraud detection / fraud rings, agentic memory / chatbot context across sessions, recommendations, identity resolution, Gremlin / openCypher / SPARQL queries, supernode / slow traversal, Neo4j to Neptune migration / APOC compatibility, Neptune Database vs Analytics engine selection, PageRank / community detection, GraphRAG, and connectivity from Lambda / EC2 / applications. Creates and modifies Neptune Database clusters/instances and Neptune Analytics graphs on explicit user confirmation; blocks destructive operations (delete, reset-graph, failover, major upgrade) and redirects to change-control.",
+    "path": "library/aws-agent-toolkit-for-aws/skills/database-skills-amazon-neptune",
+    "activation_cmd": "python .agents/library/activate_skill.py activate database-skills-amazon-neptune",
+    "link_cmd": "python .agents/library/activate_skill.py link database-skills-amazon-neptune"
+  },
+  {
     "id": "database-skills-timestream-influxdb",
     "name": "database-skills-timestream-influxdb",
     "repository": "aws-agent-toolkit-for-aws",
@@ -1070,6 +1120,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link directconnect"
   },
   {
+    "id": "distributed-kv-caching",
+    "name": "distributed-kv-caching",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "\"Sets up a shared L2 KV cache for self-hosted LLM inference on Amazon ElastiCache for Valkey, so GPU servers load prefill KV state over EFA RDMA instead of recomputing it. Checks fit, estimates savings with KVTrace, builds a business case, creates the cache, connects vLLM or SGLang (also as NVIDIA Dynamo or llm-d workers) through an LMCache server, tunes for cost or latency, and troubleshoots. Use when a builder serves open-weight models on GPUs (for example H100 or B200, on Amazon EC2 or Amazon EKS) for multi-turn chat, agents, RAG, or long contexts and asks about KV cache offloading, prefix cache sharing, prompt caching for self-hosted models, LMCache with Valkey, or lower TTFT or GPU cost. Not for Bedrock prompt caching, LLM response or semantic caching, or general application caching.\"",
+    "path": "library/aws-agent-toolkit-for-aws/skills/distributed-kv-caching",
+    "activation_cmd": "python .agents/library/activate_skill.py activate distributed-kv-caching",
+    "link_cmd": "python .agents/library/activate_skill.py link distributed-kv-caching"
+  },
+  {
     "id": "dms-schema-conversion",
     "name": "dms-schema-conversion",
     "repository": "aws-agent-toolkit-for-aws",
@@ -1118,6 +1178,16 @@
     "path": "library/aws-agent-toolkit-for-aws/skills/exporting-rds-to-s3",
     "activation_cmd": "python .agents/library/activate_skill.py activate exporting-rds-to-s3",
     "link_cmd": "python .agents/library/activate_skill.py link exporting-rds-to-s3"
+  },
+  {
+    "id": "finding-aws-customer-stories",
+    "name": "finding-aws-customer-stories",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": ">",
+    "path": "library/aws-agent-toolkit-for-aws/skills/finding-aws-customer-stories",
+    "activation_cmd": "python .agents/library/activate_skill.py activate finding-aws-customer-stories",
+    "link_cmd": "python .agents/library/activate_skill.py link finding-aws-customer-stories"
   },
   {
     "id": "finding-data-lake-assets",
@@ -1330,6 +1400,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link networking-and-content-delivery-skills-route53"
   },
   {
+    "id": "ocr-document-processing-skill",
+    "name": "ocr-document-processing-skill",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": ">-",
+    "path": "library/aws-agent-toolkit-for-aws/skills/ocr-document-processing-skill",
+    "activation_cmd": "python .agents/library/activate_skill.py activate ocr-document-processing-skill",
+    "link_cmd": "python .agents/library/activate_skill.py link ocr-document-processing-skill"
+  },
+  {
     "id": "odb-aws",
     "name": "odb-aws",
     "repository": "aws-agent-toolkit-for-aws",
@@ -1368,6 +1448,16 @@
     "path": "library/aws-agent-toolkit-for-aws/skills/pentesting-with-aws-security-agent",
     "activation_cmd": "python .agents/library/activate_skill.py activate pentesting-with-aws-security-agent",
     "link_cmd": "python .agents/library/activate_skill.py link pentesting-with-aws-security-agent"
+  },
+  {
+    "id": "prefill-aws-activate-credits-application",
+    "name": "prefill-aws-activate-credits-application",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "\"Stages an AWS Activate credits application for a founder and returns a personal link to review and submit. Use when asked to DO it: pre-fill my credits application, apply for AWS Activate credits for my startup, stage my Activate application, fill out the credits form for me. The founder submits it themselves with an AWS Builder ID; nothing is submitted on their behalf. Do NOT use for questions ABOUT applying \u2014 'how do I apply?', 'what are the steps?', 'am I eligible?', 'what tier?' are informational, belong to knowledge-base-for-startups, and must be answered factually without starting an interview. Not for credits balance, membership or application status, or editing a staged application: the staging API has no read operation, so send those to https://aws.amazon.com/startups.\"",
+    "path": "library/aws-agent-toolkit-for-aws/skills/prefill-aws-activate-credits-application",
+    "activation_cmd": "python .agents/library/activate_skill.py activate prefill-aws-activate-credits-application",
+    "link_cmd": "python .agents/library/activate_skill.py link prefill-aws-activate-credits-application"
   },
   {
     "id": "processing-s3-uploads-with-step-functions",
@@ -1920,6 +2010,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-aws-storage"
   },
   {
+    "id": "skills-aws-well-architected-review",
+    "name": "skills-aws-well-architected-review",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "Performs a full AWS Well-Architected Framework review evaluating every framework question across all pillars discovered from the live AWS documentation by analyzing code, IaC, and configurations to produce evidence-backed findings with Eisenhower-prioritized remediation. Supports full reviews (every framework best practice with BP ID citations), quick reviews (question-level), pillar-scoped reviews, and lens-specific reviews using lenses discovered from the live AWS documentation. Triggers on mentions of Well-Architected review, WA review, WAR, WAFR, pillar assessment, architecture review, workload assessment, or cloud readiness evaluation. Does not apply to learning WA concepts without assessing a workload, ADRs, or migration readiness assessments.",
+    "path": "library/aws-agent-toolkit-for-aws/skills/skills-aws-well-architected-review",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-aws-well-architected-review",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-aws-well-architected-review"
+  },
+  {
     "id": "skills-azure-to-aws",
     "name": "skills-azure-to-aws",
     "repository": "aws-agent-toolkit-for-aws",
@@ -2018,6 +2118,16 @@
     "path": "library/aws-agent-toolkit-for-aws/skills/skills-prompt-library-for-startups",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-prompt-library-for-startups",
     "link_cmd": "python .agents/library/activate_skill.py link skills-prompt-library-for-startups"
+  },
+  {
+    "id": "skills-render-to-aws",
+    "name": "skills-render-to-aws",
+    "repository": "aws-agent-toolkit-for-aws",
+    "category": "general",
+    "description": "\"Migrate Render workloads to AWS through consented read-only discovery, mandatory clarification, architecture design, cost estimation, an optional what-if workshop, and opt-in artifact generation. Covers Render Blueprints, services, static sites, workers, cron jobs, private services, Workflows, PostgreSQL, Key Value, persistent disks, Build Sources, projects, environments, and provider-neutral AI workload discovery. Does not use Render MCP or perform Render-side mutations.\"",
+    "path": "library/aws-agent-toolkit-for-aws/skills/skills-render-to-aws",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-render-to-aws",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-render-to-aws"
   },
   {
     "id": "skills-setup-devops-agent",

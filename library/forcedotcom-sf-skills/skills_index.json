@@ -1230,6 +1230,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link field-service-work-rule-designer-configure"
   },
   {
+    "id": "industries-patient-card-generate",
+    "name": "industries-patient-card-generate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Build specification for the Health Cloud Patient Card Lightning Web Component: a single-card patient summary with a Provider (clinical) and a Payer (coverage) persona, header, member plan selector, allergy and communication pills, info row, and six expandable summary tiles, all driven by the UI API GraphQL wire adapter (lightning/graphql) with custom labels and Jest tests. Use when the user asks to \\\"build the Patient Card\\\", \\\"create a Health Cloud patient card component\\\", \\\"build a patient summary LWC\\\", or needs the Patient Card spec, deliverables, platform rules, styling values, or acceptance tests.\"",
+    "path": "library/forcedotcom-sf-skills/skills/industries-patient-card-generate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate industries-patient-card-generate",
+    "link_cmd": "python .agents/library/activate_skill.py link industries-patient-card-generate"
+  },
+  {
     "id": "insurance-brokerage-agency-billing-configure",
     "name": "insurance-brokerage-agency-billing-configure",
     "repository": "forcedotcom-sf-skills",
@@ -2760,6 +2770,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-agentforce-bot-upgrade"
   },
   {
+    "id": "skills-agentforce-offline-experimentation-run",
+    "name": "skills-agentforce-offline-experimentation-run",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Use this skill when users want to execute this workflow when a user wants to test how a different LLM model would handle existing Agentforce agent conversations. Trigger when users mention agentforce, offline, experimentation.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-agentforce-offline-experimentation-run",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-agentforce-offline-experimentation-run",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-agentforce-offline-experimentation-run"
+  },
+  {
     "id": "skills-commerce-react-storefront-create",
     "name": "skills-commerce-react-storefront-create",
     "repository": "forcedotcom-sf-skills",
@@ -2778,6 +2798,16 @@
     "path": "library/forcedotcom-sf-skills/skills/skills-data360-code-extension-generate",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-data360-code-extension-generate",
     "link_cmd": "python .agents/library/activate_skill.py link skills-data360-code-extension-generate"
+  },
+  {
+    "id": "skills-dx-apexguru-scan",
+    "name": "skills-dx-apexguru-scan",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Run an ApexGuru performance scan on a Salesforce Apex project via the ApexGuru SFAP Scan API. Zips the project's Apex (any layout), submits it, polls to completion, decodes the base64 report, and presents performance antipattern violations (SOQL in loop, DML in loop, Schema.getGlobalDescribe(), SOQL without WHERE/LIMIT, unused SOQL fields) grouped by rule with severity, file:line, and suggested fixes \u2014 clearly attributed as 'Static only' or 'Production insights'. TRIGGER when the user says 'run ApexGuru', 'ApexGuru scan', 'check Apex performance', 'find governor-limit / performance antipatterns', 'SOQL in loop', 'scan my Apex for performance', or 'ApexGuru performance insights'. DO NOT TRIGGER for general static analysis or security scans (use dx-code-analyzer-run), for fixing code without scanning, or for onboarding an org to ApexGuru.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-dx-apexguru-scan",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-dx-apexguru-scan",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-dx-apexguru-scan"
   },
   {
     "id": "skills-dx-devops-work-item-manage",
@@ -2830,6 +2860,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-dx-project-create"
   },
   {
+    "id": "skills-dx-scratch-def-configure",
+    "name": "skills-dx-scratch-def-configure",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Drafts or refines a schema-valid Salesforce DX scratch-def from natural language. Preview first (confirm card or refine diff); apply via this skill's helper only after consent that the draft/delta is unchanged \u2014 author scratch-def JSON only through the helper. Writes config/<purpose>-scratch-def.json (default project) under an existing SF DX project that already has config/ (requires existing config/). Refine sends a structured delta only (helper copy-through patches the base; catalog on new features only; whole-file diff; apply requires --out equal to --base; optional baseSha256 guards against the file changing between preview and write). Put product names (like Revenue Cloud) in features as-is. Also use for trial, shape/snapshot-only, underspecified, missing config/, multi-def ask-which, invalid JSON, or batch asks: invoke this skill, STOP, and write report.md on disk. Org creation and Dev Hub enablement belong to dx-org-manage / dx-org-devhub-configure. Not for those skills or SKU work.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-dx-scratch-def-configure",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-dx-scratch-def-configure",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-dx-scratch-def-configure"
+  },
+  {
     "id": "skills-education-cloud-academic-calendar-generate",
     "name": "skills-education-cloud-academic-calendar-generate",
     "repository": "forcedotcom-sf-skills",
@@ -2870,6 +2910,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-education-cloud-student-recruitment-agent-configure"
   },
   {
+    "id": "skills-experience-app-mcp-generate",
+    "name": "skills-experience-app-mcp-generate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Create, extend, deploy, review readiness for, or activate an App MCP, a Salesforce custom hosted MCP server for an Aura Experience Site. Trigger when the user wants to expose an Experience UI or backend action to agents, create local ECA and server metadata, add eligible global invocable Apex or autolaunched Flow tools, add Prompt Builder templates as MCP prompts or tools, preview or perform server activation, deploy the existing MCP stack, or review its readiness. For server setup, always ask whether the user wants HXL widgets for eligible Apex-backed tools through platform-mcp-tool-widget-coordinate. For a standalone request to generate Custom Lightning Types or widgets for an Apex-backed MCP tool, route directly to platform-mcp-tool-widget-coordinate; do not trigger this skill for HXL generation alone. Do not trigger for remote MCP registration or generic Apex and Flow work unrelated to Experience Site agent access.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-experience-app-mcp-generate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-experience-app-mcp-generate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-experience-app-mcp-generate"
+  },
+  {
     "id": "skills-experience-cms-content-type-generate",
     "name": "skills-experience-cms-content-type-generate",
     "repository": "forcedotcom-sf-skills",
@@ -2880,6 +2930,36 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-experience-cms-content-type-generate"
   },
   {
+    "id": "skills-experience-lwc-accessibility-jest-run",
+    "name": "skills-experience-lwc-accessibility-jest-run",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Use ALWAYS when running Sa11y accessibility Jest tests for an LWC \u2014 locally before pushing, producing the command(s), running one file vs a suite, selecting tests by naming convention, saving Sa11y-rendered HTML, or reproducing a Sa11y/A11yBug failure. Covers core (Bazel; `bazel test //<module>:<target>`) and standalone `npx jest` (`.accessibility.test.js`, `@sa11y/jest`). REQUIRED for a `run-plan.md`, a failing a11y test's exit code, or `SA11Y_*`/`A11yBug`/core-Bazel test paths. DO NOT TRIGGER for functional Jest tests, a11y review without running tests (use experience-accessibility-validate), or Selenium-based a11y tests.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-experience-lwc-accessibility-jest-run",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-experience-lwc-accessibility-jest-run",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-experience-lwc-accessibility-jest-run"
+  },
+  {
+    "id": "skills-experience-search-coordinate",
+    "name": "skills-experience-search-coordinate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Searches for and retrieves existing content and media (articles, blogs, news, FAQs, events, products, images, logos, icons, photos, graphics, banners, hero images, audio clips, videos, documents) from Salesforce CMS or other connected sources. Use this skill ANY TIME a user says \\\"find\\\", \\\"search\\\", \\\"get\\\", \\\"fetch\\\", \\\"retrieve\\\", \\\"look up\\\", \\\"locate\\\", \\\"show me\\\", \\\"list\\\", or \\\"I need\\\" followed by content or media words like \\\"blog\\\", \\\"article\\\", \\\"news\\\", \\\"FAQ\\\", \\\"event\\\", \\\"product page\\\", \\\"image\\\", \\\"logo\\\", \\\"icon\\\", \\\"photo\\\", \\\"banner\\\", \\\"audio\\\", \\\"video\\\", \\\"document\\\". Also use for requests that mix both, like \\\"reuse existing assets\\\" for a page. Routes each intent to the correct sub-workflow \u2014 structured content search or media search \u2014 and can run both in the same request. Does not apply when the request is to generate NEW content or images from scratch, define content type schemas, or apply brand guidelines.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-experience-search-coordinate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-experience-search-coordinate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-experience-search-coordinate"
+  },
+  {
+    "id": "skills-experience-ui-bundle-mfa-configure",
+    "name": "skills-experience-ui-bundle-mfa-configure",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Configure Multi-Factor Authentication (MFA) for Salesforce Experience Site users. TRIGGER when: user wants to enable MFA on a community, enforce two-factor authentication for portal users, add MFA to a React Experience Site / Web App, configure ForceTwoFactor permission, create MFA permission sets for external users, or troubleshoot MFA not appearing on login. Also triggers on: MFA community, two-factor portal, ForceTwoFactor permission set, MFA Experience Cloud, MFA React site, identity verification community, MFA experience site, ForceTwoFactor permissionset-meta.xml, MFA permissionset-meta.xml. DO NOT TRIGGER when: configuring org-wide MFA for internal users (that's Setup > Identity Verification), building custom login UI components (use experience-ui-bundle-frontend-generate), or generating generic permission sets without MFA context (use platform-permission-set-generate).\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-experience-ui-bundle-mfa-configure",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-experience-ui-bundle-mfa-configure",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-experience-ui-bundle-mfa-configure"
+  },
+  {
     "id": "skills-nonprofit-fundraising-configure",
     "name": "skills-nonprofit-fundraising-configure",
     "repository": "forcedotcom-sf-skills",
@@ -2888,6 +2968,16 @@
     "path": "library/forcedotcom-sf-skills/skills/skills-nonprofit-fundraising-configure",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-nonprofit-fundraising-configure",
     "link_cmd": "python .agents/library/activate_skill.py link skills-nonprofit-fundraising-configure"
+  },
+  {
+    "id": "skills-platform-apex-test-generate",
+    "name": "skills-platform-apex-test-generate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Use to generate and validate Apex test classes with TestDataFactory patterns, bulk testing (251+ records), mocking, assertions, and disciplined test-fix loops. Use when creating Apex test classes (for triggers, services, controllers, batch jobs, queueables, and callouts), improving coverage, debugging or fixing failing Apex tests, or running test/coverage analysis. Triggers on *Test.cls files, sf apex run test, coverage reports. Do NOT trigger for production Apex (use platform-apex-generate) or Jest/LWC tests.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-platform-apex-test-generate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-apex-test-generate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-platform-apex-test-generate"
   },
   {
     "id": "skills-platform-capability-search",
@@ -2920,6 +3010,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-platform-custom-field-generate"
   },
   {
+    "id": "skills-platform-custom-lightning-type-generate",
+    "name": "skills-platform-custom-lightning-type-generate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Use this skill when users need to create Custom Lightning Types (CLTs) for Einstein Agent actions or structured input/output schemas. Trigger when users mention CLT, Custom Lightning Types, JSON schemas for agents, type definitions, lightning__objectType, or editor/renderer configurations. For widget renditions that combine a CLT with a Widget bundle, use the platform-lightning-type-widget-coordinate orchestrator instead. This is complex - always use this skill for CLT work.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-platform-custom-lightning-type-generate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-custom-lightning-type-generate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-platform-custom-lightning-type-generate"
+  },
+  {
     "id": "skills-platform-custom-metadata-type-generate",
     "name": "skills-platform-custom-metadata-type-generate",
     "repository": "forcedotcom-sf-skills",
@@ -2938,6 +3038,16 @@
     "path": "library/forcedotcom-sf-skills/skills/skills-platform-custom-setting-generate",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-custom-setting-generate",
     "link_cmd": "python .agents/library/activate_skill.py link skills-platform-custom-setting-generate"
+  },
+  {
+    "id": "skills-platform-data-and-tooling-api-context-get",
+    "name": "skills-platform-data-and-tooling-api-context-get",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Authoritative field/schema reference for 2161 STANDARD Salesforce objects, including Tooling API records. Use to verify exact field names, types, relationships, Filter/Sort/Group/Create/Update properties, supported calls and query limitations before SOQL/SOSL or DML. Covers Account, Contact, Opportunity, TraceFlag/DebugLevel debug logging and MetadataComponentDependency dependency checks before deletion. Load alongside platform-soql-query for query authoring; use this reference even for offline templates or fictional Ids. Not query syntax/optimization alone. Custom __c objects/fields require live describe. Not authoring/deploying *-meta.xml (use platform-metadata-api-context-get).\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-platform-data-and-tooling-api-context-get",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-data-and-tooling-api-context-get",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-platform-data-and-tooling-api-context-get"
   },
   {
     "id": "skills-platform-datamask-run",
@@ -3000,6 +3110,26 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-platform-flexipage-generate"
   },
   {
+    "id": "skills-platform-headless-360-integrate",
+    "name": "skills-platform-headless-360-integrate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Read org state and change Setup through the Headless 360 (H360) MCP tools discover, describe, dispatch_readonly, and dispatch. Use when H360 tools are present and the answer is org state no skill or sf command reads: Setup settings, feature or license access, org-specific caps, health checks, release updates. Also H360 setup and errors (401, 403, 404, ROUTE_NOT_FOUND, INVALID_ARGUMENT). DO NOT TRIGGER for records, SOQL, schema, limits in sf org list limits, deploys, or which-plugin questions.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-platform-headless-360-integrate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-headless-360-integrate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-platform-headless-360-integrate"
+  },
+  {
+    "id": "skills-platform-lightning-app-coordinate",
+    "name": "skills-platform-lightning-app-coordinate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Build complete, tab-based Salesforce Lightning Experience applications from natural language descriptions. Load this coordinator before individual metadata generators when a request combines a CustomApplication with supporting custom objects, fields, relationships, tabs, Lightning record pages (FlexiPages), list views, or permission sets\u2014for example an employee directory or project-management app in the App Launcher. Load platform-metadata-api-context-get alongside the per-type generators before writing metadata. Do not use for a single component, an app container grouping existing tabs, or a React/UI bundle application.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-platform-lightning-app-coordinate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-lightning-app-coordinate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-platform-lightning-app-coordinate"
+  },
+  {
     "id": "skills-platform-lsp-integrate",
     "name": "skills-platform-lsp-integrate",
     "repository": "forcedotcom-sf-skills",
@@ -3048,6 +3178,16 @@
     "path": "library/forcedotcom-sf-skills/skills/skills-platform-sharing-rules-generate",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-sharing-rules-generate",
     "link_cmd": "python .agents/library/activate_skill.py link skills-platform-sharing-rules-generate"
+  },
+  {
+    "id": "skills-platform-trust-archive-manage",
+    "name": "skills-platform-trust-archive-manage",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"ALWAYS USE THIS SKILL for anything involving Salesforce Archive (also called Trusted Services Archive) \u2014 search, view, unarchive, analyze, mask, and erase (RTBF) archived records via the Archive Connect API, and reading archive job status from the ArchiveActivity object. TRIGGER when: user mentions Salesforce Archive, Trusted Services Archive, archive/unarchive records, ArchiveActivity, archive jobs, archive policy, archive analyzer, archived record search, archive storage, archive failure logs, right to be forgotten / RTBF on archived data, or masking archived PII \u2014 including phrasings like 'find records that were archived', 'restore archived data', 'why did the archive job fail', 'check whether the archive failure log exists', or 'monitor my archive jobs', AND even when they ask you to explain, give guidance, or write a runbook/doc about these topics rather than run code. SKIP when: the user wants generic data-export/backup unrelated to the Archive add-on, or wants to build the archive policy UI metadata.\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-platform-trust-archive-manage",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-platform-trust-archive-manage",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-platform-trust-archive-manage"
   },
   {
     "id": "skills-service-agentforce-channel-configure",
@@ -3128,6 +3268,16 @@
     "path": "library/forcedotcom-sf-skills/skills/skills-service-digital-engagement-deployment-configure",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-service-digital-engagement-deployment-configure",
     "link_cmd": "python .agents/library/activate_skill.py link skills-service-digital-engagement-deployment-configure"
+  },
+  {
+    "id": "skills-service-helpagent-coordinate",
+    "name": "skills-service-helpagent-coordinate",
+    "repository": "forcedotcom-sf-skills",
+    "category": "general",
+    "description": "\"Use to set up, configure, ground, or go live with a Salesforce Help Agent (an Agentforce Service Agent in Service Cloud) via a guided four-checkpoint flow. Use whenever a user says any of: set up / create / build / add a help agent, service agent, or support chat agent; add or embed a chat widget on a website or Experience Cloud / LWR site; put a help agent on a channel (web chat, voice, phone, help portal); ground a help agent on Salesforce Knowledge; or wants an AI to answer customer questions, manage support cases, and escalate to a human. The right skill even when the request names only one part or references help-agent-spec.md or the Agentforce Quick Setup wizard. DO NOT TRIGGER when authoring a brand-new agent with no Help Agent lineage (use agentforce-generate), configuring OAuth/ECAs (use integration-connectivity-connected-app-configure), or only deploying metadata (use platform-metadata-deploy).\"",
+    "path": "library/forcedotcom-sf-skills/skills/skills-service-helpagent-coordinate",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-service-helpagent-coordinate",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-service-helpagent-coordinate"
   },
   {
     "id": "skills-service-itsm-agentic-setup-agent-runtime-access-assign",

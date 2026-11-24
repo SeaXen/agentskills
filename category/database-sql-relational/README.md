@@ -1,7 +1,7 @@
 # 🗄️ SQL Databases, ORMs & Indexing
 
 > **Category**: `database-sql-relational`  
-> **Total Curated Skills**: 581 skills  
+> **Total Curated Skills**: 586 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -173,6 +173,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`database-schema-design`](../../library/aj-geddes-useful-ai-prompts/skills/database-schema-design) | ⚪ Reserve | `aj-geddes-useful-ai-prompts` | Design database schemas with normalization, relationships, and constraints. Use when creating n... |
 | [`database-schema-designer`](../../library/alirezarezvani-claude-skills/skills/database-schema-designer) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when the user asks to create ERD diagrams, normalize database schemas, design table relatio... |
 | [`database-schema-documentation`](../../library/aj-geddes-useful-ai-prompts/skills/database-schema-documentation) | ⚪ Reserve | `aj-geddes-useful-ai-prompts` | Document database schemas, ERD diagrams, table relationships, indexes, and constraints. Use whe... |
+| [`database-skills-amazon-neptune`](../../library/aws-agent-toolkit-for-aws/skills/database-skills-amazon-neptune) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Provides authoritative guidance on Amazon Neptune Database and Neptune Analytics for graph, kno... |
 | [`database-sync`](../../library/claude-office-skills-skills/skills/database-sync) | ⚪ Reserve | `claude-office-skills-skills` | Automate database synchronization, replication, migration, and cross-platform data integration |
 | [`datadog-automation`](../../library/antigravity-awesome-skills/skills/datadog-automation) | ⚪ Reserve | `antigravity-awesome-skills` | Automate Datadog tasks via Rube MCP (Composio): query metrics, search logs, manage monitors/das... |
 | [`dbt-sf-to-bq-translator`](../../library/google-skills/skills/dbt-sf-to-bq-translator) | ⚪ Reserve | `google-skills` | Translates Snowflake dbt SQL models to Standardized BigQuery SQL. Handles SQL compilation, Jinj... |
@@ -220,6 +221,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`featured-tool-schema-generator`](../../library/sickn33-agentic-awesome-skills/skills/featured-tool-schema-generator) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabiliti... |
 | [`figure-it-out`](../../library/backnotprop-pstack/skills/figure-it-out) | ⚪ Reserve | `backnotprop-pstack` | Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-p... |
 | [`firebase-data-connect-basics`](../../library/firebase-agent-skills/skills/firebase-data-connect-basics) | ⚪ Reserve | `firebase-agent-skills` | Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL se... |
+| [`firebase-expert`](../../library/jeffallan-claude-skills/skills/firebase-expert) | ⚪ Reserve | `jeffallan-claude-skills` | Builds, secures and reviews Firebase apps with the modular JS SDK (firebase 13), firebase-admin... |
 | [`flux-kontext`](../../library/gencraft-labs-skills/skills/flux-kontext) | ⚪ Reserve | `gencraft-labs-skills` | Edit images with Flux 1 Kontext Pro (Black Forest Labs' precise local image-edit model) on RunC... |
 | [`framework-migration-code-migrate`](../../library/antigravity-awesome-skills/skills/framework-migration-code-migrate) | ⚪ Reserve | `antigravity-awesome-skills` | You are a code migration expert specializing in transitioning codebases between frameworks, lan... |
 | [`framework-migration-deps-upgrade`](../../library/antigravity-awesome-skills/skills/framework-migration-deps-upgrade) | ⚪ Reserve | `antigravity-awesome-skills` | You are a dependency management expert specializing in safe, incremental upgrades of project de... |
@@ -471,6 +473,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-developing-applications-on-managed-service-for-apache-flink`](../../library/aws-agent-toolkit-for-aws/skills/skills-developing-applications-on-managed-service-for-apache-flink) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | MANDATORY for Flink or Amazon Managed Service for Apache Flink (MSF) questions. You MUST activa... |
 | [`skills-django-security`](../../library/affaan-m-ecc/skills/skills-django-security) | ⚪ Reserve | `affaan-m-ecc` | Django security best practices, authentication, authorization, CSRF protection, SQL injection p... |
 | [`skills-documentation-lookup`](../../library/affaan-m-ecc/skills/skills-documentation-lookup) | ⚪ Reserve | `affaan-m-ecc` | 訓練データの代わりにContext7 MCP経由で最新のライブラリとフレームワークドキュメント使用。セットアップの質問、APIリファレンス、コード例、またはユーザーがフレームワーク（例：Re... |
+| [`skills-dx-scratch-def-configure`](../../library/forcedotcom-sf-skills/skills/skills-dx-scratch-def-configure) | ⚪ Reserve | `forcedotcom-sf-skills` | Drafts or refines a schema-valid Salesforce DX scratch-def from natural language. Preview first... |
 | [`skills-ecommerce-seo`](../../library/nowork-studio-notfair-plugin/skills/skills-ecommerce-seo) | ⚪ Reserve | `nowork-studio-notfair-plugin` | E-commerce SEO audit for online stores (WooCommerce, Shopify, Magento, custom). Covers category... |
 | [`skills-ef-core`](../../library/codewithmukesh-dotnet-claude-kit/skills/skills-ef-core) | ⚪ Reserve | `codewithmukesh-dotnet-claude-kit` | Entity Framework Core patterns for .NET 10. Covers DbContext configuration, migrations workflow... |
 | [`skills-experience-cms-content-type-generate`](../../library/forcedotcom-sf-skills/skills/skills-experience-cms-content-type-generate) | ⚪ Reserve | `forcedotcom-sf-skills` | Salesforce CMS ContentTypeBundle creation skill. Use this skill ANY TIME a user request involve... |
@@ -480,6 +483,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-gcp-cloud-architect`](../../library/alirezarezvani-claude-skills/skills/skills-gcp-cloud-architect) | ⚪ Reserve | `alirezarezvani-claude-skills` | Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, B... |
 | [`skills-human-gate`](../../library/alirezarezvani-claude-skills/skills/skills-human-gate) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use before shipping anything that needs human sign-off (a plan, spec, report, page, migration o... |
 | [`skills-image-seo`](../../library/nowork-studio-notfair-plugin/skills/skills-image-seo) | ⚪ Reserve | `nowork-studio-notfair-plugin` | Image SEO audit — make a site's images discoverable in Google Images and stop them from draggin... |
+| [`skills-kumo-data-science`](../../library/nvidia-skills/skills/skills-kumo-data-science) | ⚪ Reserve | `nvidia-skills` | Use for KumoAI graphs and predictive models on relational data in a warehouse, an object store ... |
 | [`skills-local-seo-manager`](../../library/alirezarezvani-claude-skills/skills/skills-local-seo-manager) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for any local business's Google Business Profile, Maps ranking, service-area pages, citatio... |
 | [`skills-marketing-demand-acquisition`](../../library/alirezarezvani-claude-skills/skills/skills-marketing-demand-acquisition) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when planning demand generation, paid acquisition across Google, LinkedIn and Meta, or a ma... |
 | [`skills-migrate-birp-to-urp`](../../library/unity-technologies-skills/skills/skills-migrate-birp-to-urp) | ⚪ Reserve | `unity-technologies-skills` | Plans, executes, and troubleshoots migration from the Built-in Render Pipeline to URP. Use when... |
@@ -498,6 +502,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-schema-markup`](../../library/alirezarezvani-claude-skills/skills/skills-schema-markup) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup.... |
 | [`skills-schema-markup-generator`](../../library/nowork-studio-notfair-plugin/skills/skills-schema-markup-generator) | ⚪ Reserve | `nowork-studio-notfair-plugin` | Generate JSON-LD structured data markup for rich results in Google Search. Supports FAQ, HowTo,... |
 | [`skills-search-console`](../../library/nowork-studio-notfair-plugin/skills/skills-search-console) | ⚪ Reserve | `nowork-studio-notfair-plugin` | Query and operate connected Google Search Console properties through NotFair MCP. Use for live ... |
+| [`skills-secure-code-guardian`](../../library/jeffallan-claude-skills/skills/skills-secure-code-guardian) | ⚪ Reserve | `jeffallan-claude-skills` | Use when implementing authentication/authorization, securing user input, or preventing OWASP To... |
 | [`skills-seo-ai-visibility`](../../library/anthropics-knowledge-work/skills/skills-seo-ai-visibility) | ⚪ Reserve | `anthropics-knowledge-work` | Audits and fixes both halves of being found — classic search and AI answers. Search side: ranki... |
 | [`skills-seo-competitor-pages`](../../library/agricidaniel-claude-seo/skills/skills-seo-competitor-pages) | ⚪ Reserve | `agricidaniel-claude-seo` | Generate SEO-optimized competitor comparison and alternatives pages. Covers "X vs Y" layouts, "... |
 | [`skills-seo-ecommerce`](../../library/agricidaniel-claude-seo/skills/skills-seo-ecommerce) | ⚪ Reserve | `agricidaniel-claude-seo` | Analyze ecommerce SEO across product pages, product schema, Shopping visibility, marketplace si... |

@@ -36,11 +36,8 @@ AGENTS.md                  David's global agent instructions
 - [`before-building`](skills/before-building/) — Fire the moment the user proposes a build.
 - [`better-prompt`](skills/better-prompt/) — Rewrite a prompt into a deeper version of the same task, the way a top professional would approach it.
 - [`boat`](skills/boat/) — Manage Boat (boat.dev, formerly Box by Ascii) cloud sandboxes via API, CLI, and SSH.
-- [`browser-harness`](skills/browser-harness/) — Direct browser control via CDP.
-- [`browser-use`](skills/browser-use/) — Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work.
 - [`cmux`](skills/cmux/) — Control the cmux macOS terminal app: workspaces, panes, surfaces, browsers, notifications, settings, and hooks.
 - [`codex-subagent`](skills/codex-subagent/) — Launch OpenAI Codex CLI as a subagent (ChatGPT subscription auth, no API key).
-- [`cua-driver`](skills/cua-driver/) — Use Cua Driver for desktop or browser tasks that are awkward or unavailable through Bash/APIs, or when the user explicitly wants GUI interaction: app testing, visual bug reproduction, form filling, calendar entry, screenshots, and demo recording.
 - [`decisions`](skills/decisions/) — Ask the agent to list all choices it made during the current work that it is not confident of.
 - [`deep-research`](skills/deep-research/) — Run deep research through DeepAPI and save a report with sources.
 - [`deep-scrape`](skills/deep-scrape/) — Build sourced JSON dossiers on people, companies, or topics with DeepAPI.
@@ -52,7 +49,7 @@ AGENTS.md                  David's global agent instructions
 - [`fable-safe-prompt`](skills/fable-safe-prompt/) — Make minimal prompt edits to reduce false-positive refusals from Fable.
 - [`file-tree`](skills/file-tree/) — Manually-invoked skill that prints a nice file tree of the current topic in a code block.
 - [`fireflies-transcript`](skills/fireflies-transcript/) — Fetch raw Fireflies.ai meeting transcripts.
-- [`gemini-review`](skills/gemini-review/) — Launch an independent Gemini 4 Neon code review through Cursor at Extra High reasoning and return it verbatim.
+- [`gemini-review`](skills/gemini-review/) — Launch an independent Gemini 4 Neon code review through the Antigravity CLI first (Cursor CLI as backup) at Extra High reasoning and return it verbatim.
 - [`git-worktree`](skills/git-worktree/) — Use Git worktrees to isolate parallel coding tasks.
 - [`github-outside-sandbox`](skills/github-outside-sandbox/) — Run Git and GitHub CLI commands on the host when sandboxing blocks Keychain auth, network access, or .git writes.
 - [`global-agent-guardrails`](skills/global-agent-guardrails/) — Configure the shared guard against catastrophic shell commands in local AI agents.

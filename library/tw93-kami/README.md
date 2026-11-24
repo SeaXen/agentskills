@@ -11,7 +11,7 @@
 
 ## Why
 
-Kami (紙, かみ) means "paper" in Japanese. It gives AI agents layout rules and templates for PDF, PNG, and editable PowerPoint output, with eight built-in document templates and a product landing page.
+Kami (紙, かみ) means "paper" in Japanese. It gives AI agents layout rules and templates for PDF, PNG, and editable PowerPoint output, with nine built-in document templates and a product landing page.
 
 As the delivery piece of the trilogy, Kami works alongside [Kaku](https://github.com/tw93/Kaku) (書く), built for writing code, and [Waza](https://github.com/tw93/Waza) (技), built around engineering habits, so technical work is not only logically rigorous but also visually compelling.
 
@@ -66,6 +66,35 @@ Sample PDFs in several formats and languages. Click any preview to open it.
 </tr>
 </table>
 
+## Social Cards
+
+Image cards for Instagram and X, in eight paper colors. The four below use what I posted about my own products. Click any card to see it full size.
+
+<table>
+<tr>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-social-cards-mole-en.jpg"><img src="site/assets/demos/demo-social-cards-mole-en.jpg" alt="Mole cover card"></a>
+    <br><b>Mole</b>
+    <br><sub>Cover, ink paper</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-social-cards-kaku-en.jpg"><img src="site/assets/demos/demo-social-cards-kaku-en.jpg" alt="Kaku list card"></a>
+    <br><b>Kaku</b>
+    <br><sub>List, pine paper</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-social-cards-pake-en.jpg"><img src="site/assets/demos/demo-social-cards-pake-en.jpg" alt="Pake text card"></a>
+    <br><b>Pake</b>
+    <br><sub>Text, crimson paper</sub>
+  </td>
+  <td align="center" width="25%">
+    <a href="site/assets/demos/demo-social-cards-miaoyan-en.jpg"><img src="site/assets/demos/demo-social-cards-miaoyan-en.jpg" alt="MiaoYan screenshot card"></a>
+    <br><b>MiaoYan</b>
+    <br><sub>Screenshot, char paper</sub>
+  </td>
+</tr>
+</table>
+
 ## Install
 
 **Claude Code, Codex, Cursor, and other agents**
@@ -103,14 +132,17 @@ Kami also runs a quiet version check at most once a day and tells you in chat wh
 
 ### Supported Languages
 
-English and Chinese have the most complete support. Japanese and Korean use language-specific font fallbacks and layout adjustments, with each output checked before delivery. Each language uses a single serif font for the whole page, with font terms under [License](#license):
+English and Chinese have the most complete support. Japanese and Korean use language-specific font fallbacks and layout adjustments, with each output checked before delivery. Each language uses a single typeface for the whole page, with font terms under [License](#license):
 
-| Language | Support Level | Default Serif Font |
+| Language | Support Level | Default Font |
 | :--- | :--- | :--- |
 | **English** | Complete | Charter |
-| **Chinese** (简体 / 繁體) | Complete | TsangerJinKai02 (仓耳今楷) |
+| **Chinese** (简体) | Complete | TsangerJinKai02 (仓耳今楷) |
+| **Chinese** (繁體) | Complete | Source Han Serif TC (思源宋體) |
 | **Japanese** (日本語) | Font fallbacks & layout check | YuMincho (游明朝) |
 | **Korean** (한국어) | Font fallbacks & layout check | Source Han Serif K (본명조) |
+
+TsangerJinKai02 is a Kai face, not a Song serif, and its punctuation is narrower than one character. Traditional Chinese centers its punctuation, so PDF and web output use Source Han Serif TC, falling back to Noto Serif CJK TC, Songti TC or PMingLiU when it is not installed; editable PPTX and Marp decks keep TsangerJinKai02.
 
 The skill auto-triggers from natural requests, no slash command needed. Example prompts by language:
 
@@ -127,13 +159,14 @@ Create `~/.config/kami/brand.md` to persist identity, brand, defaults, and writi
 
 The defaults are a warm parchment background (`#f5f4ed`), ink-blue accents (`#1B365D`), and serif fonts. Templates use type size and spacing to separate titles, body text, and notes. You can adjust the defaults for your brand.
 
-- **Templates.** Eight document templates: One-Pager, Long Doc, Letter, Portfolio, Resume, Slides, Equity Report, and Changelog, plus a Landing Page system, in EN, CN, and KO. Kami picks the right variant based on the language you write in.
+- **Templates.** Nine document templates: One-Pager, Long Doc, Letter, Portfolio, Resume, Slides, Equity Report, Changelog, and Social Cards, plus a Landing Page system, in EN, CN, and KO. Kami picks the right variant based on the language you write in.
 - **Diagrams.** Eighteen inline SVG types, including a report-scale architecture board. Sequence, class, and ER can be authored from Mermaid text: [beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid) renders the SVG and `skills/kami/scripts/mermaid_normalize.py` re-themes it to the Kami palette and makes it WeasyPrint-safe, no Node bundled.
 - **Slides.** Three rendering paths: WeasyPrint HTML to PDF by default, python-pptx for editable PPTX on request, and a Marp variant in `skills/kami/assets/templates/marp/` for Markdown-first decks.
 - **Code.** Pygments-based syntax highlighting when `Pygments` is installed; without it, PDFs still render and code stays monochrome.
 - **Verification.** Content schemas check structure before layout; coverage checks look for content missing from the filled page. A structured brief records the audience and requirements, and page images support the final visual review.
 - **MCP.** A zero-dependency MCP server (`skills/kami/scripts/mcp_server.py`) exposes capability diagnosis, render, structured check, and screenshot tools, so any MCP-capable agent can drive Kami as an engine without loading the full skill prompt. Render only trusted local HTML: referenced file, HTTP, and HTTPS resources load with the MCP process's permissions.
 - **Print.** Parchment is the default canvas; an opt-in white-paper variant flips any document to a white background for home or office printers, keeping warm backgrounds in cards and tables. The [one-page Kami intro](site/assets/demos/demo-kami-print.pdf) (Chinese) is rendered with this variant; recipe in [production.md](skills/kami/references/production.md).
+- **Social cards.** Image cards for Instagram and X, one 1242x1660 page each, on eight papers that each carry a single accent, one paper per set. Delivery checks every card for text that outgrows it, runs onto the photo, or ends on a line of one or two characters. The author's words never change; line breaks are fixed with layout.
 
 Full spec: [design.md](skills/kami/references/design.md). Cheatsheet: [CHEATSHEET.md](skills/kami/CHEATSHEET.md).
 
@@ -141,22 +174,32 @@ Full spec: [design.md](skills/kami/references/design.md). Cheatsheet: [CHEATSHEE
 
 <table>
 <tr>
-  <td align="center" width="25%" valign="top">
-    <a href="https://kami.tw93.fun"><img src="site/assets/showcase/kami-landing.png" alt="Kami landing page" height="150"></a>
-    <br><b>Kami</b> · landing page
-    <br><sub>Design system homepage</sub>
+  <td align="center" width="33%" valign="top">
+    <a href="https://pake.run"><img src="site/assets/showcase/pake-landing-en.png" alt="Pake landing page" height="150"></a>
+    <br><b>Pake</b> · landing page
+    <br><sub>Websites as desktop apps</sub>
   </td>
-  <td align="center" width="25%" valign="top">
-    <a href="https://mole.fit"><img src="site/assets/showcase/mole-landing.png" alt="Mole landing page" height="150"></a>
+  <td align="center" width="33%" valign="top">
+    <a href="https://miaoyan.app"><img src="site/assets/showcase/miaoyan-landing-en.png" alt="MiaoYan landing page" height="150"></a>
+    <br><b>MiaoYan</b> · landing page
+    <br><sub>Light Markdown notebook</sub>
+  </td>
+  <td align="center" width="33%" valign="top">
+    <a href="https://mole.fit"><img src="site/assets/showcase/mole-landing-en.png" alt="Mole landing page" height="150"></a>
     <br><b>Mole</b> · landing page
-    <br><sub>macOS system utility</sub>
+    <br><sub>Mac cleaner and system tool</sub>
   </td>
-  <td align="center" width="25%" valign="top">
+</tr>
+</table>
+
+<table>
+<tr>
+  <td align="center" width="50%" valign="top">
     <img src="site/assets/illustrations/travel-spatialvla.png" alt="SpatialVLA architecture redraw" height="150">
     <br><b>Architecture redraw</b> · English
     <br><sub>SpatialVLA Figure 1, schematic</sub>
   </td>
-  <td align="center" width="25%" valign="top">
+  <td align="center" width="50%" valign="top">
     <img src="site/assets/illustrations/travel-tesla-optimus.png" alt="Tesla Optimus patent overview" height="150">
     <br><b>Evidence layout</b> · 中文
     <br><sub>Tesla Optimus 专利图一览</sub>

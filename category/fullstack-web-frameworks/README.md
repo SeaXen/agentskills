@@ -1,7 +1,7 @@
 # 🌐 Fullstack Web Frameworks & Apps
 
 > **Category**: `fullstack-web-frameworks`  
-> **Total Curated Skills**: 64 skills  
+> **Total Curated Skills**: 66 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -53,6 +53,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`nextjs-server-action-recon`](../../library/seaxen-skills-backup/skills/nextjs-server-action-recon) | ⚪ Reserve | `seaxen-skills-backup` | Extract Next.js action IDs; replay proxied web trackers. |
 | [`nextjs-server-action-scraping`](../../library/seaxen-skills-backup/skills/nextjs-server-action-scraping) | ⚪ Reserve | `seaxen-skills-backup` | Script Next.js Server Action POST calls with no public API. |
 | [`nextjs-supabase-auth`](../../library/antigravity-awesome-skills/skills/nextjs-supabase-auth) | ⚪ Reserve | `antigravity-awesome-skills` | Expert integration of Supabase Auth with Next.js App Router Use when: supabase auth next, authe... |
+| [`openmotion-game`](../../library/nexu-io-openmotion/skills/openmotion-game) | ⚪ Reserve | `nexu-io-openmotion` | Build, remix, validate and locally publish playable browser games through the OpenMotion game t... |
 | [`pixelfx`](../../library/patch-gg-pixelfx/skills/pixelfx) | ⚪ Reserve | `patch-gg-pixelfx` | Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 re... |
 | [`react-native-patterns`](../../library/affaan-m-ecc/skills/react-native-patterns) | ⚪ Reserve | `affaan-m-ecc` | React Native and Expo app patterns — Expo Router navigation, state separation (server/client/ro... |
 | [`react-router-v7`](../../library/mindrally-skills/skills/react-router-v7) | ⚪ Reserve | `mindrally-skills` | React Router v7 framework mode conventions for route modules, data loaders, actions, and progre... |
@@ -69,6 +70,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-clerk-nextjs-patterns`](../../library/clerk-skills/skills/skills-clerk-nextjs-patterns) | ⚪ Reserve | `clerk-skills` | Advanced Next.js patterns - middleware, Server Actions, caching with |
 | [`skills-clerk-tanstack-patterns`](../../library/clerk-skills/skills/skills-clerk-tanstack-patterns) | ⚪ Reserve | `clerk-skills` | TanStack React Start auth patterns with @clerk/tanstack-react-start |
 | [`skills-neon-realtime`](../../library/neondatabase-agent-skills/skills/skills-neon-realtime) | ⚪ Reserve | `neondatabase-agent-skills` | Neon Realtime makes any SQL query live. Build realtime, reactive apps and agents on Lakebase Po... |
+| [`skills-nextjs-developer`](../../library/jeffallan-claude-skills/skills/skills-nextjs-developer) | ⚪ Reserve | `jeffallan-claude-skills` | Use when building Next.js 14+ applications with App Router, server components, or server action... |
 | [`skills-nextjs-turbopack`](../../library/affaan-m-ecc/skills/skills-nextjs-turbopack) | ⚪ Reserve | `affaan-m-ecc` | Next.js 16+ y Turbopack — bundling incremental, caché en sistema de archivos, velocidad de desa... |
 | [`skills-pixelfx`](../../library/patch-gg-pixelfx/skills/skills-pixelfx) | ⚪ Reserve | `patch-gg-pixelfx` | Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 re... |
 | [`skills-remix`](../../library/builderio-skills/skills/skills-remix) | ⚪ Reserve | `builderio-skills` | Rebuild website effects in your repo or Design with exact behavior and original code. Use when ... |

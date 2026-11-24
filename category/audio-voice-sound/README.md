@@ -1,7 +1,7 @@
 # 🎙️ Audio, Voice Cloning & Sound Design
 
 > **Category**: `audio-voice-sound`  
-> **Total Curated Skills**: 248 skills  
+> **Total Curated Skills**: 254 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -156,6 +156,12 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`offensive-bluetooth-classic`](../../library/snailsploit-claude-red/skills/offensive-bluetooth-classic) | ⚪ Reserve | `snailsploit-claude-red` | Bluetooth Classic (BR/EDR) attack methodology — device discovery, service enumeration via SDP, ... |
 | [`omnivoice-tts`](../../library/reason-machines-trending-skills/skills/omnivoice-tts) | ⚪ Reserve | `reason-machines-trending-skills` | Expert skill for OmniVoice, a massively multilingual zero-shot TTS model supporting 600+ langua... |
 | [`openless-voice-input`](../../library/reason-machines-trending-skills/skills/openless-voice-input) | ⚪ Reserve | `reason-machines-trending-skills` | OpenLess open-source voice input for macOS & Windows — press a hotkey, speak, get AI-polished t... |
+| [`openmotion-bubble-field`](../../library/nexu-io-openmotion/skills/openmotion-bubble-field) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a playful brand promo on a full field of bobbing gradient bubbles that clear ... |
+| [`openmotion-dark-premium-poster`](../../library/nexu-io-openmotion/skills/openmotion-dark-premium-poster) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Animate a dark premium product poster: near-black stage, one spotlight, slow revea... |
+| [`openmotion-flat-beat`](../../library/nexu-io-openmotion/skills/openmotion-flat-beat) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a punchy product promo that hard-cuts full-screen solid colours on the music ... |
+| [`openmotion-premium-halo`](../../library/nexu-io-openmotion/skills/openmotion-premium-halo) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a high-end product promo on deep blue: a comet draws a glowing halo around th... |
+| [`openmotion-shortlist-shorts`](../../library/nexu-io-openmotion/skills/openmotion-shortlist-shorts) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Cut one long podcast, interview, course or livestream into stand-alone vertical sh... |
+| [`openmotion-whiteboard-doodle`](../../library/nexu-io-openmotion/skills/openmotion-whiteboard-doodle) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a narrated whiteboard-doodle explainer: simple line drawings drawn in sync wi... |
 | [`optimize-audio`](../../library/unity-technologies-skills/skills/optimize-audio) | ⚪ Reserve | `unity-technologies-skills` | Optimizes audio memory, CPU cost, and playback quality through import settings and mixer config... |
 | [`oss-license-strategy`](../../library/samber-developer-relations-skills/skills/oss-license-strategy) | ⚪ Reserve | `samber-developer-relations-skills` | Chooses an open-source project's license and contribution policy as one decision - permissive v... |
 | [`outreach-composer`](../../library/anthropics-knowledge-work/skills/outreach-composer) | ⚪ Reserve | `anthropics-knowledge-work` | Writes prospect outreach and follow-up sequences that sound like the owner wrote them, not like... |

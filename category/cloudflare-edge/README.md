@@ -1,7 +1,7 @@
 # ☁️ Cloudflare Workers, Pages & Edge
 
 > **Category**: `cloudflare-edge`  
-> **Total Curated Skills**: 166 skills  
+> **Total Curated Skills**: 168 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -68,6 +68,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`demo-video`](../../library/alirezarezvani-claude-skills/skills/demo-video) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when the user asks to create a demo video, product walkthrough, feature showcase, animated ... |
 | [`deploying-cloudflare-access-for-zero-trust`](../../library/mukul975-anthropic-cybersecurity-skills/skills/deploying-cloudflare-access-for-zero-trust) | ⚪ Reserve | `mukul975-anthropic-cybersecurity-skills` | Deploys Cloudflare Access with Cloudflare Tunnel for zero trust access to self-hosted apps, con... |
 | [`devil`](../../library/davila7-claude-code-templates/skills/devil) | ⚪ Reserve | `davila7-claude-code-templates` | Reviews a product document (PRD, spec, design brief) BEFORE implementation to surface holes — u... |
+| [`distributed-kv-caching`](../../library/aws-agent-toolkit-for-aws/skills/distributed-kv-caching) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Sets up a shared L2 KV cache for self-hosted LLM inference on Amazon ElastiCache for Valkey, so... |
 | [`domain-iot`](../../library/actionbook-rust-skills/skills/domain-iot) | ⚪ Reserve | `actionbook-rust-skills` | Use when building IoT apps. Keywords: IoT, Internet of Things, sensor, MQTT, device, edge compu... |
 | [`durable-objects`](../../library/cloudflare-skills/skills/durable-objects) | ⚪ Reserve | `cloudflare-skills` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
 | [`dynamo-troubleshoot`](../../library/nvidia-skills/skills/dynamo-troubleshoot) | ⚪ Reserve | `nvidia-skills` | Diagnose failed or unhealthy Dynamo deployments. Use when pods, model-cache jobs, PVCs, workers... |
@@ -123,6 +124,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`om-implement-feature-optimized`](../../library/open-mercato-skills/skills/om-implement-feature-optimized) | ⚪ Reserve | `open-mercato-skills` | Thin worker-optimized alias for om-implement-feature that delegates bounded implementation pack... |
 | [`om-setup-agent-harness`](../../library/open-mercato-skills/skills/om-setup-agent-harness) | ⚪ Reserve | `open-mercato-skills` | Configure or diagnose the staged-only multi-model harness, including selectable implementation ... |
 | [`openai-cloudflare-deploy`](../../library/trailofbits-skills-curated/skills/openai-cloudflare-deploy) | ⚪ Reserve | `trailofbits-skills-curated` | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform |
+| [`openmotion-giant-flip-type`](../../library/nexu-io-openmotion/skills/openmotion-giant-flip-type) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Fill the frame edge to edge with giant caps and huge numbers that flip like a spli... |
 | [`orchestrate`](../../library/cursor-plugins/skills/orchestrate) | ⚪ Reserve | `cursor-plugins` | Use only when the user explicitly types `/orchestrate <goal>` to decompose a large task, spawn ... |
 | [`owl`](../../skills/owl) | 🟢 Active | `active` | Activates the OWL (Optimized Workforce Learning) decoupled multi-agent pipeline: uses DeepInves... |
 | [`pixijs-environments`](../../library/pixijs-pixijs-skills/skills/pixijs-environments) | ⚪ Reserve | `pixijs-pixijs-skills` | Use this skill when running PixiJS v8 outside a standard browser: Web Workers, OffscreenCanvas,... |

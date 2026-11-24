@@ -1,7 +1,7 @@
 # ⚔️ Core Antigravity Kit Protocols
 
 > **Category**: `core-antigravity-protocols`  
-> **Total Curated Skills**: 42 skills  
+> **Total Curated Skills**: 43 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -59,5 +59,6 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-story-setup`](../../library/zenstory-ai-oh-story-claudecode/skills/skills-story-setup) | ⚪ Reserve | `zenstory-ai-oh-story-claudecode` | 网文写作工具集基础设施部署与检查。为 Claude Code / OpenCode / Codex / Google Antigravity / ZCode / OpenClaw / Rea... |
 | [`story-setup`](../../library/zenstory-ai-oh-story-claudecode/skills/story-setup) | ⚪ Reserve | `zenstory-ai-oh-story-claudecode` | 网文写作工具集基础设施部署与检查。为 Claude Code / OpenCode / Codex / Google Antigravity / ZCode / OpenClaw / Rea... |
 | [`strategic-compact`](../../library/affaan-m-ecc/skills/strategic-compact) | ⚪ Reserve | `affaan-m-ecc` | Suggests manual context compaction at logical intervals to preserve context through task phases... |
+| [`ticket-guard`](../../library/jeffallan-claude-skills/skills/ticket-guard) | ⚪ Reserve | `jeffallan-claude-skills` | Guards one workflow ticket with marker-scoped hooks that freeze its RED tests, re-run GREEN bef... |
 | [`wordpress-sage-theme`](../../library/giuseppe-trisciuoglio-developer-kit/skills/wordpress-sage-theme) | ⚪ Reserve | `giuseppe-trisciuoglio-developer-kit` | Provides WordPress theme development patterns using Sage (roots/sage) framework. Use when creat... |
 | [`wordpress-woocommerce-development`](../../library/sickn33-agentic-awesome-skills/skills/wordpress-woocommerce-development) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | WooCommerce store development workflow covering store setup, payment integration, shipping conf... |
