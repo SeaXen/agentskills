@@ -1,7 +1,7 @@
 # 💰 Financial Modeling, Tax & Accounting
 
 > **Category**: `business-finance-accounting`  
-> **Total Curated Skills**: 295 skills  
+> **Total Curated Skills**: 299 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -233,9 +233,11 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`sales-comp-design`](../../library/mbfinotti-sales-skills/skills/sales-comp-design) | ⚪ Reserve | `mbfinotti-sales-skills` | Designs the sales compensation plan structure - pay mix (base/variable split) set by role influ... |
 | [`sales-forecast`](../../library/genspark-ai-genoffice/skills/sales-forecast) | ⚪ Reserve | `genspark-ai-genoffice` | Forecast sales from historical data using trend and seasonality, with confidence bands, scenari... |
 | [`sensenova`](../../library/opensensenova-sensenova-skills/skills/sensenova) | ⚪ Reserve | `opensensenova-sensenova-skills` | A library of modular AI skills for office automation, featuring advanced Excel data cleaning, P... |
+| [`skills-ab-test-analyzer`](../../library/irinabuht12-oss-marketing-skills/skills/skills-ab-test-analyzer) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Designs A/B tests before launch and judges them after, from baselines and per-arm results (Goog... |
 | [`skills-ap-processor`](../../library/anthropics-knowledge-work/skills/skills-ap-processor) | ⚪ Reserve | `anthropics-knowledge-work` | Works the bill pile end to end: reads bills and vendor statements out of the AP inbox or from u... |
 | [`skills-asc-metrics`](../../library/appeeky-aso-skills/skills/skills-asc-metrics) | ⚪ Reserve | `appeeky-aso-skills` | When the user wants to analyze their own app's actual performance data from App Store Connect —... |
 | [`skills-attribution`](../../library/coreyhaines31-marketingskills/skills/skills-attribution) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants to work out which marketing drives revenue, or asks whether a channel is re... |
+| [`skills-build-in-public`](../../library/samber-developer-relations-skills/skills/skills-build-in-public) | ⚪ Reserve | `samber-developer-relations-skills` | Designs a sustainable build-in-public practice for an open-source project or developer tool: ho... |
 | [`skills-business-growth-skills`](../../library/alirezarezvani-claude-skills/skills/skills-business-growth-skills) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when a growth request needs routing between customer-success-manager, sales-engineer, reven... |
 | [`skills-cash-flow-snapshot`](../../library/anthropics-knowledge-work/skills/skills-cash-flow-snapshot) | ⚪ Reserve | `anthropics-knowledge-work` | Reads AR/AP, historical cash timing, and known fixed costs from the ledger (MYOB, NetSuite, Qui... |
 | [`skills-cfo-advisor`](../../library/alirezarezvani-claude-skills/skills/skills-cfo-advisor) | ⚪ Reserve | `alirezarezvani-claude-skills` | Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution.... |
@@ -255,6 +257,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-isms-audit-expert`](../../library/alirezarezvani-claude-skills/skills/skills-isms-audit-expert) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for ISO 27001 audit work: internal or surveillance audits, Annex A control evidence, Statem... |
 | [`skills-journal-entry`](../../library/anthropics-knowledge-work/skills/skills-journal-entry) | ⚪ Reserve | `anthropics-knowledge-work` | Prepare journal entries with proper debits, credits, and supporting detail. Use when booking mo... |
 | [`skills-journal-entry-prep`](../../library/anthropics-knowledge-work/skills/skills-journal-entry-prep) | ⚪ Reserve | `anthropics-knowledge-work` | Prepare journal entries with proper debits, credits, and supporting documentation for month-end... |
+| [`skills-longbridge-fundamentals`](../../library/longbridge-skills/skills/skills-longbridge-fundamentals) | ⚪ Reserve | `longbridge-skills` | Financial statements, business segments, dividends, valuation multiples (PE/PB/PS), industry co... |
 | [`skills-marketing-strategy-pmm`](../../library/alirezarezvani-claude-skills/skills/skills-marketing-strategy-pmm) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for product positioning, ICP, competitive battlecards or a go-to-market plan, before drafti... |
 | [`skills-payroll-prep`](../../library/anthropics-knowledge-work/skills/skills-payroll-prep) | ⚪ Reserve | `anthropics-knowledge-work` | Gets payroll ready to run without anyone getting shorted: pulls timesheets from Gusto, QuickBoo... |
 | [`skills-plan-payroll`](../../library/anthropics-knowledge-work/skills/skills-plan-payroll) | ⚪ Reserve | `anthropics-knowledge-work` | Runs the payroll-confidence chain end to end — forecasts cash across the payroll window with ca... |
@@ -263,6 +266,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-research-finance`](../../library/alirezarezvani-claude-skills/skills/skills-research-finance) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for R&D program money: multi-period budgets with indirect cost split, burn and runway again... |
 | [`skills-research-ops-skills`](../../library/alirezarezvani-claude-skills/skills/skills-research-ops-skills) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when an enterprise research request needs routing (clinical study design, R&D finance, mark... |
 | [`skills-revenue-operations`](../../library/alirezarezvani-claude-skills/skills/skills-revenue-operations) | ⚪ Reserve | `alirezarezvani-claude-skills` | Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC pay... |
+| [`skills-roas-forecasting`](../../library/irinabuht12-oss-marketing-skills/skills/skills-roas-forecasting) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Forecasts ROAS and revenue for the next 30, 60 and 90 days as a conservative, expected and best... |
 | [`skills-saas-metrics-coach`](../../library/alirezarezvani-claude-skills/skills/skills-saas-metrics-coach) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, C... |
 | [`skills-sprint-planning`](../../library/anthropics-knowledge-work/skills/skills-sprint-planning) | ⚪ Reserve | `anthropics-knowledge-work` | Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. Use when kic... |
 | [`skills-tax-season-organizer`](../../library/anthropics-knowledge-work/skills/skills-tax-season-organizer) | ⚪ Reserve | `anthropics-knowledge-work` | Prepares tax-season materials for the owner's accountant, not tax advice. US federal tax; a non... |

@@ -290,6 +290,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-agent-cost-report"
   },
   {
+    "id": "skills-ccs-align",
+    "name": "skills-ccs-align",
+    "repository": "thedotmack-claude-mem",
+    "category": "general",
+    "description": "Run the CCS Align seat's hourly breathing cycle \u2014 prove the local claude-mem worker is healthy, pull needle observations through search \u2192 timeline \u2192 get_observations, land them in a seat-owned middle cache via atomic grab \u2192 append \u2192 filter exclude-marks \u2192 replace, manage exclude marks, and walk house \u2192 project \u2192 seat rules to detect conflicts (SHADOW_HOUSE, DENY_ALLOW, DRIFT, CLOCK_HEADER) with an append-only rules-report.md. Use when asked to run CCS Align, breathe the alignment seat, refresh the middle cache, exclude or restore an observation, walk rules, check rules conflicts, or check the Worker Watch board.",
+    "path": "library/thedotmack-claude-mem/skills/skills-ccs-align",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-ccs-align",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-ccs-align"
+  },
+  {
     "id": "skills-childhood",
     "name": "skills-childhood",
     "repository": "thedotmack-claude-mem",
@@ -430,6 +440,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-smart-explore"
   },
   {
+    "id": "skills-timeline-report",
+    "name": "skills-timeline-report",
+    "repository": "thedotmack-claude-mem",
+    "category": "general",
+    "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report.",
+    "path": "library/thedotmack-claude-mem/skills/skills-timeline-report",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-timeline-report",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-timeline-report"
+  },
+  {
     "id": "skills-version-bump",
     "name": "skills-version-bump",
     "repository": "thedotmack-claude-mem",
@@ -438,6 +458,16 @@
     "path": "library/thedotmack-claude-mem/skills/skills-version-bump",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-version-bump",
     "link_cmd": "python .agents/library/activate_skill.py link skills-version-bump"
+  },
+  {
+    "id": "skills-weekly-digests",
+    "name": "skills-weekly-digests",
+    "repository": "thedotmack-claude-mem",
+    "category": "general",
+    "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week \u2014 each receiving the prior week's carry-forward block \u2014 to produce one chapter per ISO week of data. Use when asked for \"weekly digests\", \"week-by-week story\", \"serial timeline\", or \"narrative chapters\" of a project's history.",
+    "path": "library/thedotmack-claude-mem/skills/skills-weekly-digests",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-weekly-digests",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-weekly-digests"
   },
   {
     "id": "smart-explore",

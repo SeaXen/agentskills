@@ -1,7 +1,7 @@
 # 📊 Technical Diagrams & Isometric SVG
 
 > **Category**: `diagrams-technical-visuals`  
-> **Total Curated Skills**: 108 skills  
+> **Total Curated Skills**: 111 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -74,6 +74,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`instrument-events`](../../library/amplitude-mcp-marketplace/skills/instrument-events) | ⚪ Reserve | `amplitude-mcp-marketplace` | Given event_candidates YAML (output from discover-event-surfaces), generates a concrete instrum... |
 | [`isometric-style`](../../library/arjun988-blender-skills/skills/isometric-style) | ⚪ Reserve | `arjun988-blender-skills` | Isometric and strategy-game art direction for Blender including diorama framing, true-iso camer... |
 | [`journey-map`](../../library/owl-listener-designer-skills/skills/journey-map) | ⚪ Reserve | `owl-listener-designer-skills` | Map one persona's end-to-end experience with stages, touchpoints, emotions, and pain points. Us... |
+| [`kibana-dashboards`](../../library/elastic-agent-skills/skills/kibana-dashboards) | ⚪ Reserve | `elastic-agent-skills` | Create and manage Kibana Dashboards and Lens visualizations. Use when you need to define dashbo... |
 | [`markdown-mermaid-writing`](../../library/k-dense-ai-scientific-agent-skills/skills/markdown-mermaid-writing) | ⚪ Reserve | `k-dense-ai-scientific-agent-skills` | Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, tim... |
 | [`markdown-to-word-mermaid`](../../library/github-awesome-copilot/skills/markdown-to-word-mermaid) | ⚪ Reserve | `github-awesome-copilot` | Export Markdown containing Mermaid code fences to Word (.docx) with embedded SVG diagrams and P... |
 | [`market-movers`](../../library/appeeky-aso-skills/skills/market-movers) | ⚪ Reserve | `appeeky-aso-skills` | When the user wants to track App Store chart rank changes, find top gainers and losers, detect ... |
@@ -87,6 +88,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`nature-image2ppt`](../../library/yuan1z0825-nature-skills/skills/nature-image2ppt) | ⚪ Reserve | `yuan1z0825-nature-skills` | Reconstruct slide images, screenshots, scanned PDFs, or image-only PPTX files as object-level e... |
 | [`odoo-accounting-setup`](../../library/sickn33-agentic-awesome-skills/skills/odoo-accounting-setup) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Expert guide for configuring Odoo Accounting: chart of accounts, journals, fiscal positions, ta... |
 | [`openmotion-isometric-card-flight`](../../library/nexu-io-openmotion/skills/openmotion-isometric-card-flight) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Fly real product screenshots as tilted isometric cards through a shallow 3D space,... |
+| [`ops-huawei-cloud-network-topology-audit`](../../library/huaweicloud-huaweicloud-skills/skills/ops-huawei-cloud-network-topology-audit) | ⚪ Reserve | `huaweicloud-huaweicloud-skills` | Orchestrator skill that audits Huawei Cloud network topology for security and configuration ris... |
 | [`p5js`](../../library/nousresearch-hermes-skills/skills/p5js) | ⚪ Reserve | `nousresearch-hermes-skills` | p5.js sketches: gen art, shaders, interactive, 3D. |
 | [`paper-poster`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/paper-poster) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Generate a conference poster (article + tcbposter LaTeX → A0/A1 PDF + editable PPTX + SVG) from... |
 | [`perspective`](../../library/bergside-awesome-design-skills/skills/perspective) | ⚪ Reserve | `bergside-awesome-design-skills` | Spatial depth design with isometric views, vanishing points, and layered elements that guide at... |
@@ -120,6 +122,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`trader-alerts`](../../library/jakeschincariol-day-trader-skill/skills/trader-alerts) | ⚪ Reserve | `jakeschincariol-day-trader-skill` | Price Alerts. Rings when a price, a stop or the opening bell hits. Turns the trade plan into th... |
 | [`trader-scanner`](../../library/jakeschincariol-day-trader-skill/skills/trader-scanner) | ⚪ Reserve | `jakeschincariol-day-trader-skill` | Chart Scanner. Scans thousands of charts for setups: opening-range breakouts, flags, oversold b... |
 | [`unity-tilemap-2d`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-tilemap-2d) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rul... |
+| [`unity-unity-tilemap-2d`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-unity-tilemap-2d) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rul... |
 | [`us-stock-analysis`](../../library/tradermonty-claude-trading-skills/skills/us-stock-analysis) | ⚪ Reserve | `tradermonty-claude-trading-skills` | Comprehensive US stock analysis including fundamental analysis (financial metrics, business qua... |
 | [`vision-analysis`](../../library/minimax-ai-skills/skills/vision-analysis) | ⚪ Reserve | `minimax-ai-skills` | Analyze, describe, and extract information from images using the MiniMax vision MCP tool. Use w... |
 | [`visualize`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/visualize) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Create publication-quality figures that meet journal submission standards. APA 7th defaults wit... |

@@ -1,7 +1,7 @@
 # 🧊 3D Web Experiences & Three.js
 
 > **Category**: `3d-web-threejs`  
-> **Total Curated Skills**: 57 skills  
+> **Total Curated Skills**: 59 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -68,7 +68,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`threejs-tresjs`](../../library/martinholovsky-claude-skills-generator/skills/threejs-tresjs) | ⚪ Reserve | `martinholovsky-claude-skills-generator` | 3D HUD rendering with Three.js and TresJS for JARVIS AI Assistant |
 | [`threejs-weather`](../../library/mengto-skills/skills/threejs-weather) | ⚪ Reserve | `mengto-skills` | Put weather into a Three.js scene that reads as weather — rain anchored inside the frustum, a s... |
 | [`unity-build-size`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-build-size) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed ... |
+| [`unity-unity-build-size`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-unity-build-size) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed ... |
 | [`vantajs`](../../library/mengto-skills/skills/vantajs) | ⚪ Reserve | `mengto-skills` | Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, p... |
+| [`web-engines-threejs-gltf-loading`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines-threejs-gltf-loading) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt... |
 | [`webgl`](../../library/martinholovsky-claude-skills-generator/skills/webgl) | ⚪ Reserve | `martinholovsky-claude-skills-generator` | WebGL shaders and effects for JARVIS 3D HUD |
 | [`webgl-aurora-veil`](../../library/feimacode-open-design-agent-kit/skills/webgl-aurora-veil) | ⚪ Reserve | `feimacode-open-design-agent-kit` | A self-contained WebGL2 hero: layered aurora light curtains warped over a night sky scattered w... |
 | [`webgl-caustic-pool`](../../library/feimacode-open-design-agent-kit/skills/webgl-caustic-pool) | ⚪ Reserve | `feimacode-open-design-agent-kit` | A self-contained WebGL2 hero: animated water caustics woven from domain-warped ripples; click t... |

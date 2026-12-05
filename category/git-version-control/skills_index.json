@@ -216,6 +216,14 @@
     "path": "category/git-version-control/antfu-issue-triage"
   },
   {
+    "id": "antfu-review",
+    "name": "antfu-review",
+    "category": "git-version-control",
+    "repository": "antfu-skills",
+    "description": "Review single or batched GitHub PRs in isolated worktrees - close spam or malicious PRs, approve first-time contributor CI, resolve merge conflicts, review high-level maintenance surface strictly, push clear fixes and simplifications, normalize the PR title, raise open questions to the user instead of commenting, and add a bot:reviewed label when ready. Use when asked to review PRs or process the PR queue.",
+    "path": "category/git-version-control/antfu-review"
+  },
+  {
     "id": "apple-design",
     "name": "apple-design",
     "category": "git-version-control",
@@ -627,9 +635,17 @@
     "id": "ci-cd",
     "name": "ci-cd",
     "category": "git-version-control",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "CI/CD pipelines for .NET applications. Covers GitHub Actions and Azure DevOps YAML pipelines with build, test, publish, and deploy stages. Load this skill when setting up continuous integration, automated testing, deployment workflows, or when the user mentions \"CI/CD\", \"pipeline\", \"GitHub Actions\", \"Azure DevOps\", \"workflow\", \"deploy\", \"build pipeline\", \"publish\", \"NuGet push\", \"release\", or \"continuous integration\".",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "CI/CD pipelines for .NET: GitHub Actions and Azure DevOps YAML with build, test, publish and deploy stages. Use for \"CI/CD\", \"pipeline\", \"GitHub Actions\", \"Azure DevOps\", \"deploy\", \"NuGet push\", \"release\". Do NOT use for Dockerfiles (use docker), local pre-PR checks (use verify), a broken local build (use build-fix), or test design (use testing).",
     "path": "category/git-version-control/ci-cd"
+  },
+  {
+    "id": "ci-review",
+    "name": "ci-review",
+    "category": "git-version-control",
+    "repository": "anthropics-claude-plugins-official",
+    "description": "The scan that the plugin's GitHub Action runs.",
+    "path": "category/git-version-control/ci-review"
   },
   {
     "id": "ci-security-scanning-with-strix",
@@ -686,6 +702,14 @@
     "repository": "github-awesome-copilot",
     "description": "Interactive training for the GitHub Copilot CLI. Guided lessons, quizzes, scenario challenges, and a full reference covering slash commands, shortcuts, modes, agents, skills, MCP, and configuration. Say \"cliexpert\" to start.",
     "path": "category/git-version-control/cli-mastery"
+  },
+  {
+    "id": "cloud-google-cloud-solution-event-driven-decoupling",
+    "name": "cloud-google-cloud-solution-event-driven-decoupling",
+    "category": "git-version-control",
+    "repository": "google-skills",
+    "description": "Decouples tightly coupled services or monoliths with Google Cloud Pub/Sub so services scale and fail independently, using Go reference implementations adaptable to Java, Python, Node.js, and other stacks. Use when breaking apart synchronous chains, defining transaction boundaries, bulkheads, and Transactional Outbox or post-commit publishing; sizing Pub/Sub topics, subscription filters, dead-letter policies, backoff, 10 MB Cloud Storage claim-check, or database-bounded flow control; building idempotent consumers with ack/nack/quarantine handling, SIGTERM draining, GKE HPA, Cloud Run push, Eventarc, or Cloud Run functions (--retry); or instrumenting OpenTelemetry W3C Trace Context across HTTP, gRPC, and Pub/Sub with Cloud Trace OTLP export and Cloud Logging correlation. Don't use for querying existing traces (use cloud-trace-querying), Kafka or non-Google brokers, or orchestration engines such as Workflows or Managed Service for Apache Airflow.",
+    "path": "category/git-version-control/cloud-google-cloud-solution-event-driven-decoupling"
   },
   {
     "id": "cmux-capture",
@@ -968,6 +992,22 @@
     "path": "category/git-version-control/copilot-usage-metrics"
   },
   {
+    "id": "copy-tracking-plan-to-projects",
+    "name": "copy-tracking-plan-to-projects",
+    "category": "git-version-control",
+    "repository": "amplitude-mcp-marketplace",
+    "description": "Copies selected tracking-plan events, or every event in the plan, from one Amplitude project's main or branch, or from a tracking-plan CSV file, to other projects through run_amp tracking-plan CSV export/import, reviews each import branch, then merges, deletes, or leaves it as the user chooses. Use when asked to copy a tracking plan, tracking-plan changes or events to other projects, to apply a tracking-plan CSV to several projects, or to keep the same tracking-plan edits in sync across projects.",
+    "path": "category/git-version-control/copy-tracking-plan-to-projects"
+  },
+  {
+    "id": "core-tools-bmad-review",
+    "name": "core-tools-bmad-review",
+    "category": "git-version-control",
+    "repository": "bmad-code-org-bmad-method",
+    "description": "Runs one or more installed review lenses \u2014 adversarial critique, edge cases, verification gaps, structure, prose \u2014 and reports triaged findings. Use when, and only when, the user asks you to review a diff, a pull request, or an artifact \u2014 code or documents, one or many \u2014 and actually says \"review\"; an explicit skill:bmad-review directive from another skill counts as that ask. A request to act on feedback from an earlier review is a change, not a review. Never invoke this uninvited, including on edits you just made.",
+    "path": "category/git-version-control/core-tools-bmad-review"
+  },
+  {
     "id": "cost-diff",
     "name": "cost-diff",
     "category": "git-version-control",
@@ -1190,6 +1230,14 @@
     "repository": "sickn33-agentic-awesome-skills",
     "description": "Design frictionless signup experiences for developers including GitHub OAuth, API key generation, and onboarding personalization.",
     "path": "category/git-version-control/developer-signup-flow"
+  },
+  {
+    "id": "developers-gerrit-code-review",
+    "name": "developers-gerrit-code-review",
+    "category": "git-version-control",
+    "repository": "google-skills",
+    "description": "Reads and manages Gerrit code reviews over the HTTPS REST API: change metadata and diffs, inline comments and drafts, reviewers and CCs, labels and votes, checks, topics, hashtags, commit messages, cherry-picks, abandon, and submit. Use when working with Android (AOSP), Chromium, Fuchsia, or self-hosted Gerrit, when given a Gerrit change URL (https://*-review.googlesource.com/*, https://r.android.com/*, https://crrev.com/c/*, https://fxrev.dev/*, or https://*/c/*/+/*), or when git commands target a Gerrit host (refs/for/ pushes or branch cherry-picks). Don't use for local-only git operations or GitHub and GitLab pull requests.",
+    "path": "category/git-version-control/developers-gerrit-code-review"
   },
   {
     "id": "developing-openrig",
@@ -2296,6 +2344,14 @@
     "path": "category/git-version-control/godot-gdscript-headless-testing"
   },
   {
+    "id": "godot-godot-gdscript-headless-testing",
+    "name": "godot-godot-gdscript-headless-testing",
+    "category": "git-version-control",
+    "repository": "gamedev-skills-awesome-gamedev-agent-skills",
+    "description": "Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges. Owns Godot tests in CI. Use for GitHub Actions jobs or a headless run that hangs or exits 0 despite SCRIPT ERROR lines. Not for export in CI (`godot-export`), GDScript language (`godot-gdscript`) or Unity tests (`unity-csharp-scripting`).",
+    "path": "category/git-version-control/godot-godot-gdscript-headless-testing"
+  },
+  {
     "id": "golang-google-wire",
     "name": "golang-google-wire",
     "category": "git-version-control",
@@ -2470,6 +2526,22 @@
     "repository": "mengto-skills",
     "description": "Convert a supplied HTML page or generated HTML reference into a screenshot-backed article containing multiple reusable interaction prompts. Use when the user provides an HTML file, exported page, generated-page.html, or local/live reference and asks to extract animation/interactions, create prompts, capture screenshots for each prompt, add them to an article, or commit the resulting article/assets.",
     "path": "category/git-version-control/html-to-interaction-prompts"
+  },
+  {
+    "id": "huawei-cloud-devbox-sandbox",
+    "name": "huawei-cloud-devbox-sandbox",
+    "category": "git-version-control",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Create and manage DevBox cloud sandboxes (isolated cloud Linux environments) via three official channels, in order of preference: (1) the `devbox` CLI for terminal/interactive work, (2) the JavaScript/TypeScript SDK (devbox-js-sdk) for Node.js integration, (3) the Python SDK (devbox-sdk) for scripts and automation. Based on devspace-devbox `dev` branch (CLI 0.1.x \u2014 release and internal test builds, e.g. `test1106.002`; SDKs 0.1.x) and API Key authentication. Use when the user wants to: (1) install and use the DevBox CLI, (2) create/connect/list sandboxes, (3) open an interactive sandbox terminal or run one-off commands, (4) manage sandbox lifecycle (timeout, refresh, pause, resume, kill), (5) list and select sandbox templates, (6) integrate sandboxes into Node.js code with the JS SDK, (7) integrate sandboxes into Python code with the Python SDK (commands, processes, files, PTY, Git, async). Triggers include: user mentions \"DevBox\", \"devbox\", \"devbox cli\", \"devbox-sdk\", \"devbox-js-sdk\", \"devspace-devbox\", \"\u4e91\u6c99\u7bb1\", \"\u4e91\u7aef\u6c99\u7bb1\", \"\u6c99\u7bb1\", \"cloud sandbox\", \"sandbox\", \"\u521b\u5efa\u6c99\u7bb1\", \"\u9694\u79bb\u5f00\u53d1\u73af\u5883\", \"code execution sandbox\", \"AI sandbox\", \"remote dev environment\", \"devbox sbx",
+    "path": "category/git-version-control/huawei-cloud-devbox-sandbox"
+  },
+  {
+    "id": "huawei-cloud-rds-supabase-mgr",
+    "name": "huawei-cloud-rds-supabase-mgr",
+    "category": "git-version-control",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Huawei Cloud RDS Supabase management-plane skill: full application lifecycle via the MCP server mcp-huaweicloud-rds-supabase-mgr (58 tools). Use this skill when the user wants to: provision an app on a new or attached PostgreSQL instance; plan a creation baseline; buy and bind an EIP; enable HTTPS with a purchased or existing cert; attach or rotate an OBS bucket; configure SMTP/GitHub login; deliver API keys to files; pay or cancel orders; start/stop/restart apps and managed instances; change passwords, reset keys, toggle SSL, or rebind security groups; delete apps and clean residuals. Not for: in-database SQL and data operations (route to the data-plane MCP server mcp-huaweicloud-rds-supabase, distributed separately); direct hcloud usage outside this MCP (only exception: operator-side 0.0.0.0/0 rule); SQL authoring, schema changes, data migration. Triggers include: create supabase app, bind eip, ssl cert, obs bucket, api key delivery, order payment, supabase cleanup, huawei cloud supabase app management.",
+    "path": "category/git-version-control/huawei-cloud-rds-supabase-mgr"
   },
   {
     "id": "hub-status",
@@ -2872,6 +2944,14 @@
     "path": "category/git-version-control/message-system-architect"
   },
   {
+    "id": "method-bmad-walkthrough",
+    "name": "method-bmad-walkthrough",
+    "category": "git-version-control",
+    "repository": "bmad-code-org-bmad-method",
+    "description": "Guide a human review of a commit, PR, file, or directory. Use when invoked by name",
+    "path": "category/git-version-control/method-bmad-walkthrough"
+  },
+  {
     "id": "metronome",
     "name": "metronome",
     "category": "git-version-control",
@@ -3270,6 +3350,14 @@
     "repository": "open-mercato-skills",
     "description": "Diagnose what state one open PR is actually in \u2014 unfinished plan steps, missing review, unresolved conversations, red CI, base conflicts, missing QA evidence, merge-ready \u2014 then run the matching chain of om-* skills in order and publish a status report. Use for \"finish PR 123\", \"what is left on PR 123\", \"drive PR 123 to the end\".",
     "path": "category/git-version-control/om-pr-autopilot"
+  },
+  {
+    "id": "om-qa-batch",
+    "name": "om-qa-batch",
+    "category": "git-version-control",
+    "repository": "open-mercato-skills",
+    "description": "Tester-side QA of a daily batch PR (the base branch cut) or a release line. Picks the merged PRs that need a human eye, builds a smoke-plus-checklist, marks testing started so the batch is not refreshed, and records blockers, bugs and the stable or unstable verdict. Use for \"test today's batch\", \"batch verdict\".",
+    "path": "category/git-version-control/om-qa-batch"
   },
   {
     "id": "om-qa-buddy",
@@ -4328,6 +4416,14 @@
     "path": "category/git-version-control/skill-tester"
   },
   {
+    "id": "skills-ads-research",
+    "name": "skills-ads-research",
+    "category": "git-version-control",
+    "repository": "agricidaniel-claude-ads",
+    "description": "Refresh stale paid-ads API, policy, benchmark, and GitHub research sources, handling expired refresh_due dates and reverify-or-demote checks cleanly.",
+    "path": "category/git-version-control/skills-ads-research"
+  },
+  {
     "id": "skills-afk",
     "name": "skills-afk",
     "category": "git-version-control",
@@ -4360,6 +4456,14 @@
     "path": "category/git-version-control/skills-antfu-create-pr"
   },
   {
+    "id": "skills-antfu-issue-triage",
+    "name": "skills-antfu-issue-triage",
+    "category": "git-version-control",
+    "repository": "antfu-skills",
+    "description": "Triage open issues and PRs of the current GitHub repo - find already-fixed, duplicate, and spam items, suggest labels, gauge demand from reactions and comments, then present a table of proposed actions and comments for confirmation before touching anything. Use when asked to triage, organize, clean up, or groom issues and PRs.",
+    "path": "category/git-version-control/skills-antfu-issue-triage"
+  },
+  {
     "id": "skills-ar-resume",
     "name": "skills-ar-resume",
     "category": "git-version-control",
@@ -4374,6 +4478,14 @@
     "repository": "deanpeters-product-manager-skills",
     "description": "List the assumptions behind an idea and rank them by importance and evidence. Use when a plan feels solid and you need to find the beliefs it rests on before you commit.",
     "path": "category/git-version-control/skills-assumption-mapping"
+  },
+  {
+    "id": "skills-babysit-pr",
+    "name": "skills-babysit-pr",
+    "category": "git-version-control",
+    "repository": "t3dotgg-tstack",
+    "description": "Monitor a pull request through review and CI. Use when the user asks to monitor, watch, or babysit a PR.",
+    "path": "category/git-version-control/skills-babysit-pr"
   },
   {
     "id": "skills-baoyu-wechat-summary",
@@ -4568,6 +4680,30 @@
     "path": "category/git-version-control/skills-doca-structured-tools-contract"
   },
   {
+    "id": "skills-figma-code-workflows",
+    "name": "skills-figma-code-workflows",
+    "category": "git-version-control",
+    "repository": "figma-mcp-server-guide",
+    "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews. Requires a specified Figma output, by type or intent, or a destination Figma file link/key. Running, clicking through, or interacting with the imported app in Figma specifies runnable code; Figma Code/Make names alone do not specify an output. Excludes Gallery publishing/sharing, new code components, local builds, and vague \u201cmake a code project\u201d requests.",
+    "path": "category/git-version-control/skills-figma-code-workflows"
+  },
+  {
+    "id": "skills-figquery-figma-code-workflows",
+    "name": "skills-figquery-figma-code-workflows",
+    "category": "git-version-control",
+    "repository": "figma-mcp-server-guide",
+    "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews. Requires a specified Figma output, by type or intent, or a destination Figma file link/key. Running, clicking through, or interacting with the imported app in Figma specifies runnable code; Figma Code/Make names alone do not specify an output. Excludes Gallery publishing/sharing, new code components, local builds, and vague \u201cmake a code project\u201d requests.",
+    "path": "category/git-version-control/skills-figquery-figma-code-workflows"
+  },
+  {
+    "id": "skills-file-pr",
+    "name": "skills-file-pr",
+    "category": "git-version-control",
+    "repository": "t3dotgg-tstack",
+    "description": "File a concise pull request. Use when the user asks to file, open, or create a PR.",
+    "path": "category/git-version-control/skills-file-pr"
+  },
+  {
     "id": "skills-finishing-a-development-branch",
     "name": "skills-finishing-a-development-branch",
     "category": "git-version-control",
@@ -4606,6 +4742,14 @@
     "repository": "affaan-m-ecc",
     "description": "Git\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u3001\u30d6\u30e9\u30f3\u30c1\u6226\u7565\u3001\u30b3\u30df\u30c3\u30c8\u30e1\u30c3\u30bb\u30fc\u30b8\u898f\u7d04\u3001\u304a\u3088\u3073\u30d7\u30eb\u30ea\u30af\u30a8\u30b9\u30c8\u30d7\u30ed\u30bb\u30b9\u3002",
     "path": "category/git-version-control/skills-git-workflow"
+  },
+  {
+    "id": "skills-git-workflow-and-versioning",
+    "name": "skills-git-workflow-and-versioning",
+    "category": "git-version-control",
+    "repository": "addyosmani-agent-skills",
+    "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog. Use when asked to write a commit message or a changelog entry for a change, or to split a change into commits, even when the diff is pasted inline and the message seems easy to write from it.",
+    "path": "category/git-version-control/skills-git-workflow-and-versioning"
   },
   {
     "id": "skills-git-worktree-manager",
@@ -4662,6 +4806,14 @@
     "repository": "mvanhorn-last30days-skill",
     "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
     "path": "category/git-version-control/skills-last30days"
+  },
+  {
+    "id": "skills-leaving-pr-comments",
+    "name": "skills-leaving-pr-comments",
+    "category": "git-version-control",
+    "repository": "t3dotgg-tstack",
+    "description": "Use whenever leaving comments on GitHub.",
+    "path": "category/git-version-control/skills-leaving-pr-comments"
   },
   {
     "id": "skills-lfg",

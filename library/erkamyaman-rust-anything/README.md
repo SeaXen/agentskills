@@ -1,369 +1,201 @@
 <p align="center">
-  <img src="docs/assets/logo.png" width="160" height="160" alt="The rust-anything crab">
+  <a href="https://rustanything.ai/">
+    <img src="docs/assets/logo.png" width="140" height="140" alt="The Rust Anything crab">
+  </a>
 </p>
 
-<h1 align="center">rust-anything</h1>
+<h1 align="center">Rust Anything</h1>
 
-<p align="center"><sub>English · <a href="docs/README_TR.md">Türkçe</a> · <a href="docs/README_UK.md">Українська</a> · <a href="docs/README_ZH.md">简体中文</a> · <a href="docs/README_ZH-TW.md">繁體中文</a> · <a href="docs/README_DE.md">Deutsch</a> · <a href="docs/README_FR.md">Français</a> · <a href="docs/README_RU.md">Русский</a> · <a href="docs/README_JA.md">日本語</a> · <a href="docs/README_KO.md">한국어</a> · <a href="docs/README_AZ.md">Azərbaycanca</a> · <a href="docs/README_UZ.md">Oʻzbekcha</a> · <a href="docs/README_KK.md">Қазақша</a> · <a href="docs/README_KY.md">Кыргызча</a> · <a href="docs/README_TK.md">Türkmençe</a> · <a href="docs/README_TT.md">Татарча</a> · <a href="docs/README_UG.md">ئۇيغۇرچە</a> · <a href="docs/README_PT.md">Português</a> · <a href="docs/README_VI.md">Tiếng Việt</a> · <a href="docs/README_ES.md">Español</a> · <a href="docs/README_IT.md">Italiano</a> · <a href="docs/README_ID.md">Bahasa Indonesia</a></sub></p>
-
-<p align="center"><b>Rewrite your app in Rust, and prove it still behaves the same.</b><br>
-Point it at your app: it records what the original does, your coding agent writes the Rust one piece at a time,<br>
-and every piece is checked against that recording before it moves on. It doesn't translate code; it proves the rewrite.</p>
-
-<p align="center"><b>Documentation:</b> <a href="https://rust-anything.com/">https://rust-anything.com/</a></p>
+<p align="center"><b>Port your app to Rust with your coding agent, and prove the port still behaves the same. Free and open source, runs on your machine, no account.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/languages/top/erkamyaman/rust-anything?logo=rust&label=Rust&color=CE422B" alt="Rust share of the code">
-  <img src="https://img.shields.io/badge/macOS%20·%20Linux%20·%20Windows-native-2563EB" alt="Native binaries for macOS, Linux and Windows">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555" alt="MIT license"></a>
-  <a href="https://crates.io/crates/rust-anything"><img src="https://img.shields.io/crates/v/rust-anything?color=E2862A&label=crates.io" alt="crates.io version"></a>
-  <a href="https://www.npmjs.com/package/rust-anything"><img src="https://img.shields.io/npm/v/rust-anything?color=E2862A&label=npm" alt="npm version"></a>
-  <br>
-  <a href="https://coderabbit.link/er-kam"><img src="https://img.shields.io/coderabbit/prs/github/erkamyaman/rust-anything?labelColor=171717&color=FF570A&label=Reviewed+by+CodeRabbit" alt="Pull requests reviewed by CodeRabbit"></a>
-  <a href="https://github.com/rust-unofficial/awesome-rust#development-tools"><img src="https://awesome.re/mentioned-badge.svg" alt="Mentioned in Awesome Rust"></a>
-  <a href="https://github.com/AIshihzong/awesome-reverse-engineer-anything"><img src="https://img.shields.io/badge/Featured%20in-Awesome%20REA-f0b429" alt="Featured in Awesome REA"></a>
-  <a href="https://github.com/erkamyaman/rust-anything"><img src="https://img.shields.io/github/stars/erkamyaman/rust-anything?style=social" alt="GitHub stars"></a>
+<a href="https://crates.io/crates/rust-anything"><img src="https://img.shields.io/crates/v/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=crates.io" alt="crates.io version"></a>
+<a href="https://www.npmjs.com/package/rust-anything"><img src="https://img.shields.io/npm/v/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=npm" alt="npm version"></a>
+<a href="https://github.com/erkamyaman/rust-anything/stargazers"><img src="https://img.shields.io/github/stars/erkamyaman/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=stars" alt="GitHub stars"></a>
+<a href="https://discord.gg/FXhUEA8eBR"><img src="https://img.shields.io/badge/discord-join-111111?style=flat&colorA=111111&colorB=b34a1a" alt="Discord"></a>
+<a href="#license"><img src="https://img.shields.io/badge/license-MIT-111111?style=flat&colorA=111111&colorB=b34a1a" alt="MIT license"></a>
+<a href="https://rustanything.ai/"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frustanything.ai%2Fbadge-downloads.json&style=flat" alt="Total downloads, crates.io and npm"></a>
+<a href="https://crates.io/crates/rust-anything"><img src="https://img.shields.io/crates/d/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=crates.io%20downloads" alt="crates.io downloads"></a>
+<a href="https://www.npmjs.com/package/rust-anything"><img src="https://img.shields.io/npm/d18m/rust-anything?style=flat&colorA=111111&colorB=b34a1a&label=npm%20downloads" alt="npm downloads"></a>
 </p>
 
-<p align="center"><a href="https://github.com/erkamyaman/rust-anything/discussions/127"><img src="https://img.shields.io/badge/Join%20the%20discussion-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="Join the discussion"></a> <a href="https://discord.gg/FXhUEA8eBR"><img src="https://img.shields.io/badge/Join%20the%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a></p>
+**13.8K GitHub stars · 1.1K forks · 86 contributors** (read 2026-12-04) · #1 Rust repository of the day and the week on Trendshift · live on [Product Hunt](https://www.producthunt.com/products/rust-anything?launch=rust-anything) today
 
-<p align="center"><a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/daily" alt="erkamyaman/rust-anything: #2 repository of the day on Trendshift" width="250" height="55"/></a>
+> Rust Anything has no translator inside. Your coding agent writes the Rust. Rust Anything records what the original code does, replays every recorded case against the port, and only calls the port done when every case matches. [Docs](https://rustanything.ai/)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/how-it-works-dark.svg">
+    <img src="docs/assets/how-it-works-light.svg" width="880" alt="analyze plans what to port; rust-anything go bridges, records, lets your agent port and gates the result">
+  </picture>
+</p>
+
+**Contents:** [Why](#why) · [Install](#install) · [Try it](#try-it) · [Results](#results) · [How it works](#how-it-works) · [Languages](#languages) · [Commands](#commands) · [Security and privacy](#security-and-privacy) · [Consulting](#consulting) · [Sponsors](#sponsors) · [License](#license) · [Community](#community)
+
+## Why
+
+Coding agents made rewriting cheap. The hard part is the question after: is the Rust version the same? Same output, same errors, same edge cases.
+
+- **Done means same behavior, not "it compiles".** `gate` passes only when every recorded case matches, and `cargo fmt`, `clippy`, `cargo test`, an `unsafe` check and a stub check pass.
+- **One function at a time.** Callers keep the same API, the rest of the app stays where it is, and `disable` switches back.
+- **Whole apps too.** A Rust front door sits in front of a CLI or server and sends each request to Rust or to the original, so the app works at every step.
+- **Runs on your machine.** No telemetry and no account. The plan (`analyze`) needs no model and costs no tokens.
+- **Checked on real code.** Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See [Results](#results).
+
+<p align="center">
 <a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/daily?language=Rust" alt="erkamyaman/rust-anything: #1 Rust repository of the day on Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/weekly" alt="erkamyaman/rust-anything: #6 repository of the week on Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/weekly?language=Rust" alt="erkamyaman/rust-anything: #1 Rust repository of the week on Trendshift" width="250" height="55"/></a></p>
-
-<p align="center"><b><a href="#quick-start">Install</a></b> · <a href="https://github.com/erkamyaman/rust-anything/releases">Releases</a> · <a href="#quick-start">Claude Code plugin</a> · <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=rust-anything">MCP Registry</a> · <a href="docs/real-world.md">Real-world ports</a> · <a href="docs/faq.md#faq">FAQ</a><br>
-<sub><a href="#languages">Languages</a> · <a href="docs/how-it-works.md#how-it-works">How it works</a> · <a href="docs/whole-apps.md#port-a-whole-app">Whole apps</a> · <a href="#sponsors">Sponsors</a> · <a href="LICENSE">MIT</a></sub><br>
-Made in Türkiye 🇹🇷 by <a href="https://github.com/erkamyaman">erKam Yaman</a> · <a href="https://github.com/sponsors/erkamyaman">❤️ Sponsor me</a> · Sponsored by <a href="https://coderabbit.link/er-kam"><img src="docs/assets/brands/coderabbit.png" width="22" height="22" align="absmiddle" alt=""> <b>CodeRabbit</b></a></p>
-
-<p align="center">Also by me: <a href="https://github.com/erkamyaman/safe-anything"><b>safe-anything</b></a>, a 100% Rust security scanner for code, secrets, configs and AI agent setups. Find the holes before someone else does.</p>
-
-<p align="center">New in 2.0: <a href="docs/real-world.md#prettier">Prettier, ported to Rust</a>. 19x faster · 15,861 of 17,224 recorded runs fully in Rust · every run byte-identical</p>
-
-<p align="center">
-  <img src="docs/assets/prettier.gif" alt="Prettier and its Rust port format the same 59 real files, one process per file: Prettier takes 3.63 s, the Rust port 0.20 s, with the same output byte for byte." width="820">
-  <br>
-  <sub>Prettier against its Rust port on 59 real files from ms, Fuse.js and json-server (Apple M4). Same output, byte for byte. <a href="docs/real-world.md#prettier">How it was measured</a>.</sub>
+<a href="https://trendshift.io/repositories/363468" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/363468/weekly?language=Rust" alt="erkamyaman/rust-anything: #1 Rust repository of the week on Trendshift" width="250" height="55"/></a>
 </p>
 
-<p align="center"><sub>PHP and C#: unit ports, through FFI and P/Invoke.</sub></p>
+## Install
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <b>Record</b><br>
-      <code>record</code> runs the original on generated edge cases, semantic traps and your own inputs, and saves what it returns or throws.
-    </td>
-    <td width="25%" valign="top">
-      <b>Port</b><br>
-      <code>bridge</code> generates the Rust crate and a wrapper, so callers keep the original API. You or your agent write the Rust.
-    </td>
-    <td width="25%" valign="top">
-      <b>Check</b><br>
-      <code>diff</code> replays every recorded case against the Rust, and nothing ships until they all match and <code>gate</code> passes.
-    </td>
-    <td width="25%" valign="top">
-      <b>Lift</b><br>
-      When replay passes with no fallback and every unit passes gate, <code>app lift</code> makes it a pure Rust app. The original is never touched.
-    </td>
-  </tr>
-</table>
 
-**Rewrite your whole app in Rust, one piece at a time.** rust-anything records what your
-Node.js (TypeScript/JavaScript), Python, C, Go, Ruby, Java or Kotlin app does today, then checks every piece of the
-Rust rewrite against that recording before it moves on, until the app is pure Rust. CLIs, HTTP
-servers and libraries; your coding agent (or you) writes the Rust. It is built on
-[napi-rs](https://github.com/napi-rs/napi-rs), [PyO3](https://github.com/PyO3/pyo3) and
-[wasm-bindgen](https://github.com/wasm-bindgen/wasm-bindgen), which carry the calls between your
-language and Rust; rust-anything decides what to move and proves it matches. It can only catch what the
-recording covers: see [What it can't catch](docs/how-it-works.md#what-it-cant-catch). Whole tools
-and servers, or only the slow part, one hot path at a time:
-
-| Real project, same output as the original | Original | With rust-anything |
-| --- | ---: | ---: |
-| [Prettier](docs/real-world.md#prettier) 3.6.2, 2,360 JS/TS files from the command line | 128.6 s | **6.9 s: 19x faster** |
-| Prettier, 6,305 Markdown files from the command line | 352 s | **22.5 s: 15.6x faster** |
-| [json-server](docs/real-world.md#json-server), a whole Node server: memory at idle | 74 MB | **3.5 MB**, one 5.3 MB binary |
-| json-server, from start to first response | 79 to 85 ms | **8 to 10 ms** |
-| [Fuse.js](docs/real-world.md#fusejs) search over 50,000 strings, per query | 91.2 ms | **2.8 ms: 32x faster** |
-
-Prettier: 15,861 of 17,224 recorded runs format fully in Rust across 10 languages (JavaScript,
-TypeScript, JSX, JSON, GraphQL, YAML, Markdown, CSS, SCSS, Less), and all 17,224 match Prettier
-byte for byte, since anything not ported yet falls back to Prettier. json-server: 514/514
-recorded HTTP cases match on a pure Rust binary. Measured on an Apple M4, two runs each, every
-output compared before timing ([details](docs/real-world.md)). Calling Rust once per small
-function is usually *slower* than a JIT; rust-anything finds the loop worth moving, and moves it. Against
-C the win is safety, not speed: [ffmpeg's libavutil](docs/real-world.md#ffmpeg) ported to Rust
-matches all 226,447 recorded calls and runs at about C's speed (18 of 42 benchmarks even, 8
-faster, 16 slower by 3 to 40%).
-
-## Only the slow part
-
-You don't have to port the whole app. Point `go` at a command that is too slow, and it ports
-the one function that takes the time:
-
-```sh
-rust-anything go --agent claude -- python3 app.py
-```
-
-It profiles the run, picks the outermost function worth moving (the loop, not the small call
-inside it, batched where the profile says so), records it on generated inputs plus the calls your
-run makes, and hands `src/port.rs` to your agent (`claude`, `codex`, or any command that reads a
-prompt on stdin; without `--agent` it writes `TASK.md` for you and stops). It switches the
-function on only when every recorded case matches and `gate` passes. Then:
-
-```sh
-rust-anything report rust/dedupe-rs     # REPORT.md and card.svg for the pull request
-rust-anything disable rust/dedupe-rs    # back to the original, byte for byte
-```
-
-The [Fuse.js](docs/real-world.md#fusejs) row above is this shape: Fuse's score for one string,
-batched over the list, moved to Rust while object keys, extended search and the rest stay in
-JavaScript, for 91.2 ms to 2.8 ms per query over 50,000 strings. Try `go` on
-[`tests/fixtures/go-fuzzy`](tests/fixtures/go-fuzzy), a 20-line Python dedupe. Every way to switch
-a port on and off: [Switch a port on and off](docs/how-it-works.md#switch-a-port-on-and-off).
-
-<p align="center">
-  <img src="docs/assets/json-server.gif" alt="json-server as a Node server and as one Rust binary: memory at idle 74 MB and 3.5 MB, start to first response 79 to 85 ms and 8 to 10 ms, and 514 of 514 recorded HTTP cases match." width="820">
-  <br>
-  <sub>json-server, a whole Node server, lifted to a pure Rust binary (Apple M4). <a href="docs/real-world.md#json-server">How it was measured</a>.</sub>
-</p>
-
-> rust-anything is an independent project, not affiliated with or endorsed by the Rust Project
-> or the Rust Foundation. "Rust" is a trademark of the Rust Foundation.
-
-> [!WARNING]
-> `record` and `app record` run your original code, calling each function (or the whole app) on
-> many generated inputs, and `app record` runs every case twice. `diff`, `gate` and `app replay`
-> run the same cases again, on the port or the original. Code that writes files, talks to a
-> database or calls the network does that once per case. Run them on a copy of the project, with a
-> test database and no production credentials in the environment.
-
-## Install the ports
-
-The ESLint port is an npm command. It runs the Rust port for what it covers and ESLint 10.15.0,
-pinned as a dependency, for everything else, so the output is ESLint's either way:
-
-```sh
-npm install -g eslint-rs     # ESLint 10.15.0
-```
-
-| Command | Answered in Rust | Handed to ESLint 10.15.0 |
-| --- | --- | --- |
-| `eslint-rs` | `--no-config-lookup --rule ... --stdin` with the 90 ported rules (`stylish` and `json` output, fixes, suggestions) | `eslint.config.*` lookups (`eslint .`), files and folders, the other 202 core rules, plugins, parsers, the other formatters, parse errors |
-
-The binary comes for macOS (arm64, x64) and Linux (x64, arm64, glibc). On Windows and elsewhere,
-or with `RUST_ANYTHING_MODE=old`, `eslint-rs` runs ESLint itself: same output, no speedup.
-Installed from its tarballs on macOS arm64, `eslint-rs` matches ESLint 10.15.0 installed beside it
-on all 10,585 recorded runs ([how](docs/packaging.md#a-whole-cli-front-door)).
-
-The Prettier port is packaged the same way (`prettier-rs`, Prettier 3.6.2) and replays
-17,224/17,224 recorded runs from its tarballs, 7.9% handed to Prettier, but it is not on npm.
-`rust-anything package` makes this kind of package from any CLI front door.
-
-## Quick start
-
-Paste this into Claude Code, Codex, Cursor, Gemini CLI or OpenCode and let your agent install it:
+Paste this into your coding agent:
 
 ```text
-Install rust-anything: run `cargo install rust-anything`, then `rust-anything setup`.
-Tell me when to restart you.
+Install Rust Anything with npm i -g rust-anything, then run rust-anything setup. Run rust-anything go -- <slow command of this app> and finish the port until rust-anything gate passes.
 ```
 
-Or yourself:
+Or install it yourself:
 
 ```sh
-cargo install rust-anything   # from crates.io
-rust-anything setup           # registers it with Claude Code, Codex, Cursor, Gemini CLI and OpenCode
+cargo install rust-anything   # or: npm install -g rust-anything
+rust-anything setup           # adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode
+rust-anything doctor          # checks the runtimes your original needs, with the fix for each
 ```
 
-No Rust toolchain yet? Prebuilt binaries for macOS, Linux and Windows are attached to each
-[GitHub release](https://github.com/erkamyaman/rust-anything/releases), and for JavaScript
-projects `npm install -g rust-anything` installs the same binary.
+Or with a package manager (the `.deb` is attached to each [release](https://github.com/erkamyaman/rust-anything/releases/latest); more in [install](docs/install.md#package-managers)):
 
-In Claude Code you can also install it as a plugin (the MCP server and the skill; the CLI above
-must be on your `PATH`):
+```sh
+brew install erkamyaman/tap/rust-anything                              # macOS, Linux
+scoop bucket add erkamyaman https://github.com/erkamyaman/scoop-bucket  # Windows
+scoop install erkamyaman/rust-anything
+sudo apt install ./rust-anything_*_amd64.deb                           # Debian, Ubuntu
+nix run github:erkamyaman/rust-anything                                # Nix
+```
+
+**Agents:** read [rustanything.ai/llms.txt](https://rustanything.ai/llms.txt) for the install steps, every command and the porting workflow.
+
+## Try it
+
+Paste this into your agent after the install, with the command that is slow in your app:
 
 ```text
-/plugin install rust-anything --marketplace erkamyaman/rust-anything
+Run rust-anything go -- <slow command of this app> and finish the port until rust-anything gate passes.
 ```
 
-In Codex, from the agents marketplace in this repo (`.agents/plugins/marketplace.json`, the same
-plugin under `plugin/`, with the skill and MCP server):
+`go` profiles the workload, picks the hottest function that can be ported, bridges it, records it, hands the port to your agent and gates it. Want the plan first? `rust-anything analyze .` gives a ranked list of what to port and what is risky, with no model and no tokens.
 
-```sh
-codex plugin marketplace add erkamyaman/rust-anything
-codex plugin add rust-anything@rust-anything
-```
+## Results
 
-`setup` adds the MCP server to each agent it finds and installs the workflow skill where the agent
-reads skills. It keeps your other settings, is safe to run again, and `--remove` undoes it.
-Then ask your agent, for example:
+Real code someone else wrote, run through Rust Anything. Every row links to the full run, with dates, commands and the cases that failed on the way ([all runs](docs/real-world.md)).
 
-- *"Rewrite this CLI in Rust with rust-anything, end to end, and prove it behaves the same."*
-- *"This search feels slow. Profile it with rust-anything and move the hot loop to Rust."*
-- *"Plan a migration of `src/parser/` to Rust with rust-anything; port the first unit and prove it."*
-- *"Bench the Rust port in `rust/text-rs` against the original and tell me whether to ship it."*
+| Project | What was ported | Behavior | Speed |
+|---|---|---|---|
+| [Prettier](docs/real-world.md#prettier) | JS, TS, JSON, GraphQL, YAML, Markdown, CSS, SCSS, Less | 17,224/17,224 byte-identical, 15,861 fully in Rust | CLI on 59 real files: 3.63 s to 0.20 s, **18x** (mostly Node start-up; about 7x per file in process) |
+| [ESLint](docs/real-world.md#eslint) | the linter core and 90 rules, behind a Rust front door | 10,585/10,585 byte-identical stdout, stderr and exit code, 10,204 fully in Rust | |
+| [ffmpeg libavutil](docs/real-world.md#ffmpeg) | 10 crates of portable C | 226,447/226,447 recorded calls | |
+| [json-server](docs/real-world.md#json-server) | the whole server, lifted to a 5.3 MB Rust binary | 514/514 recorded requests | `GET /posts`, 50 connections: 19.7k to 115.0k requests/s |
+| [Fuse.js](docs/real-world.md#fusejs) | fuzzy search | 3,414/3,414 | 50,000 strings: **32x** on all cores, 5.3x on one |
+| [vercel/ms](docs/real-world.md#vercelms) | `parse`, `format` | 975/975, including 340 calls from its own Jest tests | `parse` x100,000 in a batch: **18x** |
 
-### Works with
+Rust is not automatically faster. A small function called across a bridge one call at a time is often slower than the JIT, and `bench` shows it. Port what is hot, or batch it.
 
-| Agent | `rust-anything setup` adds |
-| --- | --- |
-| Claude Code | MCP server in `~/.claude.json`, skill in `~/.claude/skills/` |
-| Codex | MCP server in `~/.codex/config.toml`, skill in `~/.codex/skills/` |
-| Cursor | MCP server in `~/.cursor/mcp.json` |
-| Gemini CLI | MCP server in `~/.gemini/settings.json` |
-| OpenCode | MCP server in `~/.config/opencode/opencode.json` (`mcp.servers`), skill in `~/.config/opencode/skills/` |
-| Any other MCP client | add `rust-anything mcp` as a stdio server by hand (see [Install](docs/install.md#install)) |
+## How it works
 
-Before changing a file that exists, `setup` saves a copy beside it (`<file>.rust-anything.bak`); `--no-backup` skips the copy.
+**What counts as done.** Behavior, not your tests. `record` runs the original on generated and given inputs and saves what each call returns, throws and prints. A port is done when `gate` passes: every recorded case matches (an error must have the original's type; its message text is not compared), and fmt, clippy, `cargo test`, the `unsafe` check, the stub check and the check for recorded answers pasted into the port all pass. Your own tests run too.
 
-To wire OpenCode up by hand, put the server in `~/.config/opencode/opencode.json` (`command` is
-the whole argv) and copy [`skills/rust-anything/`](./skills/rust-anything) to
-`~/.config/opencode/skills/rust-anything/`:
-
-```json
-{
-  "mcp": {
-    "servers": {
-      "rust-anything": { "type": "local", "command": ["rust-anything", "mcp"] }
-    }
-  }
-}
-```
-
-Or run the steps yourself:
-
-```sh
-rust-anything profile . -- node bench.mjs              # what is hot, and who calls it
-rust-anything bridge . src/fuzzy.ts --batch fuzzyScore:text
-# write src/port.rs (or let your agent), then:
-rust-anything record rust/fuzzy-rs && rust-anything build rust/fuzzy-rs
-rust-anything diff rust/fuzzy-rs                       # every recorded case must match
-rust-anything fuzz rust/fuzzy-rs --time 60 --keep      # fresh inputs: what the recording missed
-rust-anything bench rust/fuzzy-rs                      # faster? the verdict says
-rust-anything gate rust/fuzzy-rs                       # done means this passes
-```
-
-rust-anything does not translate code: your coding agent (Claude Code, Codex, Cursor, OpenCode, ...) or you write
-the Rust. rust-anything supplies what an agent cannot guess reliably: where the time goes, what to port
-first and in which order, a bridge so the rest of the code calls the Rust with its API unchanged,
-the exact behavior the port must match, a safe way to ship it, and a gate that says when a port is
-done.
-
-Same output is not enough. Record what the app sends too, and a rewrite that mails twice fails:
+**Your tests become cases.** `record --from-tests -- npx jest` (or `pytest`) runs the original's own suite and records the calls it makes to the unit. `--pin-clock` fixes the clock and random numbers on both sides (TS/JS with the napi bridge, and Python), so date-dependent code can match. Calls whose arguments include a function, a symbol, a cycle, a RegExp or an Error are left out of what `--from-tests` records.
 
 <p align="center">
-  <img src="docs/assets/effects.gif" alt="app record with --effects smtp records one welcome email per signup; app replay of a rewrite that prints the same output but mails twice reports 0/2 cases passed, failing on effects, and the report shows the extra email." width="820">
-  <br>
-  <sub>A real run of <code>app record --effects</code> and <code>app replay</code>. See <a href="docs/whole-apps.md#side-effects-email-webhooks-and-databases">Side effects</a>.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/how-it-works-app-dark.svg">
+    <img src="docs/assets/how-it-works-app-light.svg" width="880" alt="Porting a whole app: analyze plans it, you settle the decisions, app record captures its real behavior, the front door runs Rust in front of the original, units move over one by one until nothing falls back, then lift leaves a pure Rust app">
+  </picture>
 </p>
+
+**Whole apps: CLIs and servers.** `app record` records a CLI (exit code, stdout, stderr, files written) or, with `--http`, a server's answers to every request. `app front-door` scaffolds `rust/app`, a Rust binary that owns the entry point and hands everything not ported yet to the original. `app wire` moves units over one at a time, `app replay` must stay at 100% while the fallback rate drops to zero, and `app lift` leaves a pure Rust app.
+
+**Side effects count.** A port that forgets to send the webhook or the email must fail. `app record --effects http,smtp` (or `--effect-env WEBHOOK_URL=http-url`) points the app at local stand-ins that record every outgoing call and mail, and `--db-dump "sqlite3 app.db .dump"` records the database after each request; replay checks the port does the same.
+
+**What `app lift` waits for.** `rust-anything obligations <repo>` lists what the original offers (exports, commands, flags, routes, environment variables, the places it fails on purpose), and `--evidence` links each item to the recorded cases that exercise it. `obligations --check` says what still blocks `app lift`: an item no case exercises, a family nobody attested, an expected file with a `...` line, a fallback the front door took that no case explains. Only exports can be listed in full; the rest is what the detectors recognise, and a person attests it (`obligations attest`) or waives an item with a reason (`obligations waive`); each decision writes an ADR. The MCP server offers `obligations`, `obligations_check` and `obligations_fallbacks`; the first two only read, the third writes only when given `write` or `inputs`, and none of them waives, attests or binds a case to an obligation: deciding is left to you. A port made with an earlier release stops at its next `app lift` until `obligations <repo> --check` lists nothing.
+
+**The original keeps changing?** `app drift` replays the original against its recording and lists what now answers differently, and the [GitHub Action](docs/install.md#in-ci) runs `gate` on every push.
+
+**You make the calls.** When you correct the port's behavior, `rules --add "<rule>"` keeps it, and every later agent prompt includes it. Everything rust-anything generates lives in `<repo>/rust/`; `enable` edits the original's files with one removable block, and `setup` writes your agents' config.
+
+**Report or migrate, you pick.** `analyze` and `profile` only report: a ranked plan of what to port, and what is hot under a real workload. They are plain commands, so the report costs no tokens. `go` migrates one unit: it bridges the hottest function, records it, hands the port to your agent, then builds, diffs and gates it, and switches it on only when everything matches. It needs `profile`, so it runs for TS/JS, Python, Go, Ruby and Java; it switches on in place for TS/JS and Python (`disable` switches it back off), and for the others it stops after `gate` and `bench`. PowerShell units go through `bridge`, `record`, `diff`, `gate` and `enable` by hand: `profile` does not run PowerShell.
+
+**How long a run takes.** One `go` run ports one unit, with at most `--rounds` agent turns (3 by default): one for the port, then one per failing diff or gate. A whole app is one run per unit, so you can stop after any of them.
+
+**Cheap model for the plan, strong model for the port.** The plan needs no model. For the port, pass any agent command: `rust-anything go --agent "claude --model <model>" -- <workload>`.
+
+**Agents.** `rust-anything setup` adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode. Any other MCP client can run `rust-anything mcp`, and the skill also installs on its own with `npx skills add erkamyaman/rust-anything` (see [install](docs/install.md)).
 
 ## Languages
 
-| Language | Unit | Bridge | Recorded and replayed by |
-| --- | --- | --- | --- |
-| TypeScript/JavaScript | folder or file | napi-rs or wasm-bindgen with a generated binary wire; classes and async included | Node, running the `.ts` sources |
-| Python | package or module | PyO3 (abi3), direct conversion, typed exceptions | Python, importing the original |
-| C | `.c` file | `extern "C"` functions with the original names and a header | the original compiled to a shared library, called through ctypes, one fork per case |
-| Go | package | typed cgo calls and a generated binary wire, in a package with the original API | a generated Go driver, built as its own module |
-| Ruby | file or folder of module functions | a magnus extension under the original modules | a generated Ruby driver |
-| Java | package of `public static` methods | typed JNI and a generated binary wire, in wrapper classes with the original methods | a generated reflection driver |
-| Kotlin | Gradle module of top-level functions and `@JvmStatic` methods | the Java bridge: typed JNI in Java wrapper classes calling the compiled Kotlin statics | a generated reflection driver, with the Kotlin sources compiled by `kotlinc` |
-| PHP | file or folder of top-level functions (`public static` methods stay in PHP) | a JSON dispatcher over `ext-ffi`, in a file that redeclares the functions with the original parameters | a generated PHP driver; whole apps with `app record`, `app replay` and the front door, for CLIs and servers (`php -S`) |
-| PowerShell | `.psm1` module or `.ps1` script of functions with `param()` blocks (exported per `Export-ModuleMember`) | a JSON dispatcher over P/Invoke, declared at load time with Reflection.Emit, in a `.ps1` that redeclares each function with its original `param()` block | a generated `pwsh` driver (PowerShell 7.4+) |
-| C# | file or folder of `public static` methods | a JSON dispatcher over P/Invoke, in `<namespace>.Rust` classes with the original methods | a generated reflection driver, compiled with the project's sources by `dotnet build`; whole apps with `app record`, `app replay` and the front door, for CLIs and ASP.NET servers (`dotnet <app>.dll`) |
+| Language | Status | Checked on |
+| --- | --- | --- |
+| TypeScript/JavaScript | Verified | ESLint, Prettier, json-server, Fuse.js, vercel/ms |
+| Python | Verified | CPython's `colorsys` (2,400/2,400 cases) |
+| Go | Verified | Go's `path` (2,642/2,642) |
+| Ruby | Verified | `shellwords` from Ruby 3.3 (1,617/1,617) |
+| Java | Verified | JDK 21 behind a facade (4,492/4,492) |
+| C | Verified | ffmpeg's libavutil, glibc |
+| C# | Verified | Google.Protobuf (2,941/2,941) |
+| PHP | Verified | PEAR `XML_Util` (1,838/1,838) |
+| Kotlin | Tested | this repository's fixtures; Android on one TV, 279 of 291 cases matched, 12 not investigated |
+| PowerShell | Tested | this repository's fixtures |
+| Swift | Tested | this repository's fixtures |
 
-Every language except C, PHP, C# and PowerShell also gets batch classes (`--batch`): the items cross once and stay in
-Rust, and each call runs over all of them on all cores.
+**Verified** means ported end to end on real code someone else wrote; **Tested** means covered by this repository's tests on fixtures. Every run, with dates and how it was checked: [docs/STATUS.md](docs/STATUS.md).
 
-The language is detected from the repository (`go.mod`, `pom.xml`, `build.gradle`/`build.gradle.kts`,
-a `.csproj` or `.sln`, `pyproject.toml`, `Gemfile`, `composer.json`, `package.json`, else the most
-common source files); a Gradle module with `.kt` sources and no `.java` sources is Kotlin, mixed
-modules stay Java. `--lang` overrides it. Types come from the source: TS types, Python hints, C, Go,
-Java, Kotlin and C# signatures, Ruby YARD tags, PHP types and phpdoc; untyped parameters used as
-numbers are inferred as numbers.
+## Commands
 
-For Android, `rust-anything build <crate> --profile android` builds the same JNI library with the
-NDK for `arm64-v8a`, `armeabi-v7a` and `x86_64` (or the `--abi` values you pass) and installs it
-into `<crate>/jniLibs/<abi>/`; `--api` sets the API level (minimum 26, which the generated Java
-runtime needs). It finds the NDK from `ANDROID_NDK_HOME`/`ANDROID_NDK_ROOT` or the SDK, needs the
-Rust targets (`rustup target add aarch64-linux-android armv7-linux-androideabi
-x86_64-linux-android`), links 64-bit libraries with 16 KB page alignment, and checks that every
-JNI entry point is exported. Gradle looks in `src/main/jniLibs` by default, so pass
-`--jni-libs app/src/main/jniLibs` or add `<crate>/jniLibs` to `sourceSets.main.jniLibs.srcDirs`.
-`rust-anything record <crate> --profile android` runs the original Kotlin unit under ART on a
-connected device (adb), dexes the generated driver with `d8` from the SDK's build-tools, and pulls
-the results back as the same `cases.jsonl`; `diff <crate> --profile android` replays them against
-the `.so` built for the device's ABI. Both need `adb`, a device, `kotlinc`, an SDK with build-tools
-and a platform, and `--device <serial>` when more than one device is connected. The profile covers
-logic units: Activity/Compose/XML UI, lifecycle and SDK-only classes stay in Kotlin, and each call
-crosses JNI, so prefer the generated batch wrappers for hot loops. On a host, `record` and `diff`
-keep using the desktop JVM.
+| Command | What it does |
+| --- | --- |
+| `rust-anything go -- <workload>` | Profile, bridge the hottest function, record it, hand the port to your agent, gate it, switch it on |
+| `rust-anything analyze <repo>` | Ranked migration plan: units, readiness, risks, dependencies |
+| `rust-anything profile <repo> -- <workload>` | What is hot under a real workload, and what to port or batch |
+| `rust-anything bridge <repo> <unit>` | Rust crate with bindings for one unit, stubs in `src/port.rs` |
+| `rust-anything record <crate>` | Record what the original returns, throws and prints (`--inputs`, `--from-tests`, `--pin-clock`) |
+| `rust-anything diff <crate>` | Replay every recorded case against the Rust module |
+| `rust-anything bench <crate>` | Time the original and Rust on the recorded cases, bridge included |
+| `rust-anything fuzz <crate>` | Fresh inputs through both sides: what the recording did not cover |
+| `rust-anything gate <crate>` | The definition of done |
+| `rust-anything selftest` | Plant wrong ports in a scratch folder and check that `diff` and `gate` refuse each |
+| `rust-anything enable` / `disable <crate>` | Switch callers to Rust, or back |
+| `rust-anything report <crate>` | `REPORT.md` and a card for a pull request |
+| `rust-anything app record` / `front-door` / `wire` / `replay` / `lift` / `drift` | Port a whole CLI or server |
+| `rust-anything rules <repo> --add "<rule>"` | Behavior you corrected, kept by every later port |
+| `rust-anything map <repo>` | Every unit, its crate, cases and last diff |
+| `rust-anything log <repo>` | Every switch on or off, wire, lift and gate result, from `rust/audit.jsonl` |
+| `rust-anything setup` / `doctor` / `mcp` | Install for agents, check runtimes, MCP server |
 
-For PHP, `analyze` plans a PHP app (Composer packages and PSR-4 autoloading, risks
-such as loose comparison and integer overflow into floats, Composer packages mapped to crates),
-and a PHP CLI or server can be recorded, replayed and put behind a Rust front door. A unit's
-top-level functions with scalar, string, list and assoc-array parameters are bridged through PHP's
-FFI extension (`php` with `ext-ffi`, on by default for the CLI): once `diff` passes, require the
-generated `php/<crate>.php` (the name is the crate with `-` written as `_`, so `foo-rs` is
-`php/foo_rs.php`) where the app required the original, and leave both files where they are: the
-wrapper loads its native library relative to its own folder, so moving it breaks the load. The wrapper
-declares each bridged function unconditionally, with no `function_exists` guard, so it replaces the
-original file rather than joining it. Whatever else that file holds cannot come along: classes,
-`public static` methods, functions the bridge keeps in PHP (a `callable` or `Closure` parameter, say),
-and top-level statements such as `define('FEATURE_ENABLED', true)` are not in the wrapper, and requiring
-both files redeclares the bridged functions. Keep those in a file that stays required.
-Each
-call crosses as JSON, about 1 µs, so `bench` shows small functions slower than PHP; there is no `shadow` for PHP yet
-([issue #200](https://github.com/erkamyaman/rust-anything/issues/200)).
+## Security and privacy
 
-C# works the same way: `analyze` reads `.csproj` projects and their NuGet packages
-(mapped to crates), resolves `using` directives to folders, and flags what C# does differently
-(`decimal`, `dynamic`, LINQ's deferred queries, `Task`, `lock`, reflection). A C# CLI or ASP.NET
-server can be recorded, replayed and put behind a Rust front door. A unit's public static methods
-with scalar, string, array, list, dictionary and record or plain-class parameters are bridged
-through P/Invoke (`dotnet` on PATH to record and diff): once `diff` passes, compile the generated
-`cs/` wrapper (one file named after the crate: `foo-rs` gives `cs/FooRs.cs`) into the project and keep
-the built native library next to the app, then call
-the generated classes in the `<namespace>.Rust` namespace (`Acme.Text.Slug.Slugify` becomes
-`Acme.Text.Rust.Slug.Slugify`), or alias them with `using`. Each call crosses as JSON, about 1-3 µs,
-so `bench` shows small methods slower than .NET; there is no `shadow` for C# yet
-([issue #200](https://github.com/erkamyaman/rust-anything/issues/200)).
+Recording runs the original's real code. Work on a copy, and point a server at a test database.
+`record --sandbox` and `app record --sandbox` run it with no network, the repository read-only
+and a CPU limit (sandbox-exec on macOS, bubblewrap on Linux; `doctor` checks for it). There is no
+memory limit on macOS, and the Linux path has not been run yet (see [STATUS](docs/STATUS.md)).
 
-For PowerShell, `analyze` reads `.psm1` modules, `.ps1` scripts and `.psd1` manifests
-(`RequiredModules`), follows `Import-Module`, `using module` and dot-sourced files, and flags what
-PowerShell does differently: implicit output and array unrolling, case-insensitive `-eq`, `-match`
-and hashtable keys, `$null`, and implicit conversions (`5 / 2` is 2.5, `[int]2.5` is 2). A unit's
-functions with `[string]`, integer, `[double]`, `[bool]`/`[switch]`, array, `[hashtable]` or untyped
-parameters are bridged through P/Invoke from a generated `ps/<crate>.ps1`; filters, `begin`/`process`
-blocks, pipeline input, `[scriptblock]`, `[ref]` and other .NET types stay in PowerShell with the
-reason. Once `diff` passes, `rust-anything enable <crate>` dot-sources the wrapper at the end of the
-original file. Each call crosses as JSON encoded by PowerShell code: about 0.1 ms for a few
-scalars on an Apple M4, more for arrays and hashtables, so only functions that do more work than
-that per call get faster (`bench` measures it for yours). Most slow PowerShell in tools is the
-start-up of a new `pwsh` or `powershell.exe` per command (0.24 to 0.45 s for
-`pwsh -NoProfile -c 1` on the same M4), which no port fixes: keep one shell open and send it the
-commands (see the [FAQ](docs/faq.md)).
+rust-anything runs on your machine. The CLI, the MCP server and the skill send none of your code, recordings or results anywhere, collect no telemetry, and need no account. What reaches the network is what you or your agent run: Cargo, the package managers your original needs, and the RustSec database when `gate` runs `cargo deny` or `cargo audit`. Details: [Privacy](docs/privacy.md).
 
-## Learn more
+## Consulting
 
-- [How it works](docs/how-it-works.md): the loop, what `bridge` and `analyze` decide, hot paths, what it can't catch, what a real port takes, and keeping up with the original (`map`)
-- [Ship a port as a package](docs/packaging.md): maturin wheels and napi-rs per-platform npm packages, with the CI that builds them
-- [Port a whole app](docs/whole-apps.md): servers, CLIs and libraries, from the front door to `app lift`
-- [Examples and case studies](docs/examples.md): x18n, and real code in eight languages
-- [Real-world ports](docs/real-world.md): json-server, Fuse.js, vercel/ms, with benchmarks
-- [Install, update and develop](docs/install.md): every install method, Windows, and building from source
-- [FAQ](docs/faq.md) · [Status](docs/STATUS.md) · [MCP tools](docs/tools.md)
+Moving a codebase to Rust? I offer consulting for Rust migrations: [hello@rustanything.ai](mailto:hello@rustanything.ai)
 
 ## Sponsors
 
 <p align="center">
-  <a href="https://github.com/erkamyaman/rust-anything">rust-anything</a> is free and open source. If it helps your work, please consider sponsoring it.<br>
-  Your support keeps development going.
+  Made in Türkiye 🇹🇷 by <a href="https://github.com/erkamyaman">erKam Yaman</a><br>
+  X: <a href="https://x.com/RustAnything">@RustAnything</a> · <a href="https://x.com/erkamyaman_ng">@erkamyaman_ng</a><br>
+  Rust Anything is free and open source. If it helps your work, sponsoring keeps it going.
 </p>
 
-<p align="center"><sub>Your safety comes first: sponsors get a logo and a link here, nothing more. No paid recommendations and no setup guides for third-party AI API resellers, so nothing here steers your code, keys or data somewhere you didn't choose.</sub></p>
+<p align="center"><sub>Your safety comes first: sponsors get a logo and a link here, and a shout-out on social media. No paid recommendations and no setup guides for third-party AI API resellers, so nothing here steers your code, keys or data somewhere you didn't choose.</sub></p>
+
+<p align="center"><sub><b>There is no Rust Anything coin or token.</b> Anyone offering or selling one is not affiliated with this project or with me, so don't trust anything shady or dodgy that uses these names.</sub></p>
 
 <p align="center">
   <a href="https://coderabbit.link/er-kam">
@@ -375,10 +207,19 @@ commands (see the [FAQ](docs/faq.md)).
 </p>
 
 <p align="center">
+  <a href="https://www.atakdomain.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/domain-dark.svg">
+      <img src="docs/assets/sponsors/domain-light.svg" width="800" alt="Domain sponsor: Atak Domain">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/sponsors/erkamyaman">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/sponsors-dark.svg">
-      <img src="docs/assets/sponsors/sponsors-light.svg" width="800" alt="Sponsors: Santosh Yadav, Hakan Soytürk, Ali Yilmaz, Ashley Hunter, Fatih Uzuntaş">
+      <img src="docs/assets/sponsors/sponsors-light.svg" width="800" alt="Sponsors: Santosh Yadav, Hakan Soytürk, Ali Yilmaz, Ashley Hunter, Fatih Uzuntaş, bugrcvi, starwish.ing, omerrgoren">
     </picture>
   </a>
 </p>
@@ -388,14 +229,16 @@ commands (see the [FAQ](docs/faq.md)).
   <a href="https://buymeacoffee.com/erkamyaman"><img src="https://img.shields.io/badge/Buy_me_a_coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
 
-## Contributing
-
-Issues and pull requests are welcome; [CONTRIBUTING.md](./CONTRIBUTING.md) covers the setup, where
-tests go, and how to add a language. Design choices and their reasons are in
-[DECISIONS.md](./DECISIONS.md). Case studies of real ports are especially welcome. Please report
-security problems privately ([SECURITY.md](./SECURITY.md)), and see the
-[code of conduct](./CODE_OF_CONDUCT.md).
+<p align="center">Sponsoring as a company, or anything else? <a href="mailto:hello@rustanything.ai">hello@rustanything.ai</a></p>
 
 ## License
 
-[MIT](./LICENSE) © [Erkam Yaman](https://github.com/erkamyaman). Ports and generated code in your repository are yours.
+Licensed under [MIT](./LICENSE-MIT). © [Erkam Yaman](https://github.com/erkamyaman). Ports and generated code in your repository are yours.
+
+Unless you explicitly state otherwise, any contribution you intentionally submit for inclusion in rust-anything is licensed under MIT, without any additional terms or conditions.
+
+## Community
+
+Questions and ideas on [Discord](https://discord.gg/FXhUEA8eBR). Bugs and requests in [issues](https://github.com/erkamyaman/rust-anything/issues); new to the repo? Start with a [good first issue](https://github.com/erkamyaman/rust-anything/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+Every contributor gets a badge and share cards in their own language: [find yours](https://github.com/erkamyaman/rust-anything/discussions/1508).

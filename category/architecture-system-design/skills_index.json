@@ -48,6 +48,14 @@
     "path": "category/architecture-system-design/academic-plotting"
   },
   {
+    "id": "acme-arch-review",
+    "name": "acme-arch-review",
+    "category": "architecture-system-design",
+    "repository": "bmad-code-org-bmad-method",
+    "description": "Reviews Acme service designs against PostgreSQL 16 RLS, Kafka transactional outbox, and EU data residency rules. Use when running Acme architecture sign-off.",
+    "path": "category/architecture-system-design/acme-arch-review"
+  },
+  {
     "id": "acquire-codebase-knowledge",
     "name": "acquire-codebase-knowledge",
     "category": "architecture-system-design",
@@ -280,6 +288,22 @@
     "path": "category/architecture-system-design/alphagenome"
   },
   {
+    "id": "alphagenome_atlas_website_links",
+    "name": "alphagenome_atlas_website_links",
+    "category": "architecture-system-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Constructs deep-links and URLs for the AlphaGenome Atlas website. Supports generating single-variant exploration links (1-based VCF-style coordinates), genomic locus views (1-based closed chr:start-end), candidate summary tables, and AlphaGenome reference vs. alternate predictions. Use when visualizing, exploring, charting, or linking genetic variants and genomic loci on the AlphaGenome Atlas, or when asked to inspect, view, or link predictions for a genomic variant. Don't use for computing raw AlphaGenome variant predictions directly without Atlas URLs (use alphagenome-single-variant-analysis or alphagenome-variant-impact-score).",
+    "path": "category/architecture-system-design/alphagenome_atlas_website_links"
+  },
+  {
+    "id": "alphagenome_variant_impact_score",
+    "name": "alphagenome_variant_impact_score",
+    "category": "architecture-system-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Score, annotate, and analyze the functional impact of genetic variants using AlphaGenome Variant Impact (AVI) scores. Query variants in chr:pos:ref>alt format, annotate VCF/tabular callsets, perform saturation mutagenesis window scans (1-based closed chr:start-end), and extract GENCODE v46 GTF gene/exon/junction coordinates all via the AlphaGenome Atlas API.",
+    "path": "category/architecture-system-design/alphagenome_variant_impact_score"
+  },
+  {
     "id": "amc-run-sample-calibration",
     "name": "amc-run-sample-calibration",
     "category": "architecture-system-design",
@@ -435,8 +459,8 @@
     "id": "architecture-advisor",
     "name": "architecture-advisor",
     "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Architecture selection advisor for .NET applications. Asks structured questions about domain complexity, team size, system lifetime, compliance, and integration needs, then recommends the best-fit architecture: Vertical Slice, Clean Architecture, DDD + Clean Architecture, or Modular Monolith. Load this skill when the user asks \"which architecture\", \"choose architecture\", \"set up project\", \"new project\", \"architecture decision\", \"restructure\", or \"how should I organize\". Always load BEFORE any architecture-specific skill.",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Architecture selection for new or restructured .NET solutions: asks about domain, team and compliance, then recommends modular slices (default), vertical slice, Clean Architecture or DDD. Use for \"which architecture\", \"new solution\", \"restructure\", \"DDD\", \"project structure\", \"tech stack\". Do NOT use for adding features to a modular-slices codebase (modular-slices), scaffolding (scaffold), or CLAUDE.md (dotnet-init).",
     "path": "category/architecture-system-design/architecture-advisor"
   },
   {
@@ -542,6 +566,14 @@
     "repository": "jimliu-baoyu-design",
     "description": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON documents under db/), written through ArtifactData under a host or `open-artifact write-db` locally, never as free-form files. Use when someone asks for a whiteboard, a brainstorm, a flowchart or architecture diagram, a retro or planning board, a mind map or a sketch they can edit, or when they send a request from a board. Not for a slide deck, a document or a pixel-exact UI design.",
     "path": "category/architecture-system-design/artifact-types-whiteboard"
+  },
+  {
+    "id": "assets-sample-skill",
+    "name": "assets-sample-skill",
+    "category": "architecture-system-design",
+    "repository": "bmad-code-org-bmad-method",
+    "description": "Writes an architecture decision record (ADR). Use when the user says \"record this decision\", \"write an ADR\" or \"we decided X, capture it\".",
+    "path": "category/architecture-system-design/assets-sample-skill"
   },
   {
     "id": "astro",
@@ -1288,6 +1320,30 @@
     "path": "category/architecture-system-design/cloud-gke-custom-golden-image-discovery"
   },
   {
+    "id": "cloud-google-cicd-pipeline-design",
+    "name": "cloud-google-cicd-pipeline-design",
+    "category": "architecture-system-design",
+    "repository": "google-skills",
+    "description": "Use this skill to design and implement a Google Cloud based CI/CD pipeline. This skill encodes best practices for pipeline design, ensuring proper pattern selection and implementation. You MUST activate this skill when tasked with building a pipeline, designing architecture on GCP, or migrating pipelines. DO NOT use for one-off direct application deployments without a CI/CD pipeline (use `google-cicd-deploy`), standalone Cloud Deploy release promotions or rollbacks on an existing pipeline (use `google-cicd-release-orchestration`), or standalone Terraform HCL authoring and state troubleshooting (use `google-cicd-terraform`).",
+    "path": "category/architecture-system-design/cloud-google-cicd-pipeline-design"
+  },
+  {
+    "id": "cloud-google-cicd-release-orchestration",
+    "name": "cloud-google-cicd-release-orchestration",
+    "category": "architecture-system-design",
+    "repository": "google-skills",
+    "description": "Use this skill when you need to design Cloud Deploy delivery pipelines or manage releases for applications deploying to Cloud Run or Google Kubernetes Engine (GKE). This skill encodes best practices for multi-environment deployment, deployment strategies (like canary), and release management (including rollbacks and automations). Always activate this skill for these tasks to ensure robust and consistent configuration. DO NOT use for single-step direct deployments to Cloud Storage, Cloud Run, or GKE without Cloud Deploy (use `google-cicd-deploy`), end-to-end CI/CD source-to-build trigger architecture design (use `google-cicd-pipeline-design`), or Terraform HCL infrastructure provisioning (use `google-cicd-terraform`).",
+    "path": "category/architecture-system-design/cloud-google-cicd-release-orchestration"
+  },
+  {
+    "id": "cloud-google-cicd-terraform",
+    "name": "cloud-google-cicd-terraform",
+    "category": "architecture-system-design",
+    "repository": "google-skills",
+    "description": "Architect, provision, and troubleshoot infrastructure on Google Cloud using Terraform. This skill ensures best practices like GCS backend usage and least-privilege IAM are followed. Enforces Google's Cloud Foundation Fabric patterns and rigorous validation protocols to ensure secure, idempotent, and scalable deployments across environments. Activate when the user requests infrastructure changes, pipeline design involving Terraform, or debugging Terraform issues. DO NOT use when deploying application code or container images directly via `gcloud` or `kubectl` without Terraform (use `google-cicd-deploy`), designing high-level CI/CD architecture before choosing an IaC tool (use `google-cicd-pipeline-design`), or managing Cloud Deploy releases and rollouts via `clouddeploy.yaml` (use `google-cicd-release-orchestration`).",
+    "path": "category/architecture-system-design/cloud-google-cicd-terraform"
+  },
+  {
     "id": "cloud-google-cloud-recipe-foundation-builder",
     "name": "cloud-google-cloud-recipe-foundation-builder",
     "category": "architecture-system-design",
@@ -1507,8 +1563,8 @@
     "id": "configuration",
     "name": "configuration",
     "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Configuration patterns for .NET 10 applications. Covers the Options pattern, IOptionsSnapshot vs IOptions, secrets management, and environment-based configuration. Load this skill when setting up application configuration, managing secrets, binding configuration sections, or when the user mentions \"configuration\", \"appsettings\", \"Options pattern\", \"IOptions\", \"IOptionsSnapshot\", \"secrets\", \"user secrets\", \"environment variables\", \"connection string\", or \"config binding\".",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Configuration for .NET 10: Options pattern, IOptions vs IOptionsSnapshot, secrets, environment-based settings. Use for \"appsettings\", \"Options pattern\", \"IOptions\", \"user secrets\", \"environment variables\", \"connection string\", \"config binding\". Do NOT use for service lifetimes (use dependency-injection), JWT or login setup (use authentication), or AOT-safe config binding (use native-aot).",
     "path": "category/architecture-system-design/configuration"
   },
   {
@@ -1918,14 +1974,6 @@
     "repository": "yaklang-hack-skills",
     "description": "DeFi attack pattern playbook. Use when analyzing flash loan attacks, price oracle manipulation, MEV sandwich attacks, governance exploits, bridge vulnerabilities, and token standard edge cases in decentralized finance protocols.",
     "path": "category/architecture-system-design/defi-attack-patterns"
-  },
-  {
-    "id": "dependency-injection",
-    "name": "dependency-injection",
-    "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Dependency injection patterns for .NET 10. Covers service lifetimes, keyed services, the decorator pattern, factory pattern, and common DI pitfalls. Load this skill when registering services, resolving lifetime issues, designing service composition, or when the user mentions \"DI\", \"dependency injection\", \"service registration\", \"AddScoped\", \"AddTransient\", \"AddSingleton\", \"keyed services\", \"decorator\", \"Scrutor\", \"IServiceCollection\", or \"captive dependency\".",
-    "path": "category/architecture-system-design/dependency-injection"
   },
   {
     "id": "deploying-software-defined-perimeter",
@@ -2347,8 +2395,8 @@
     "id": "dotnet-init",
     "name": "dotnet-init",
     "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Interactive project initialization. Detects project type, asks architecture questions, and generates a customized CLAUDE.md \u2014 no manual template copying. Use when: \"init project\", \"setup project\", \"initialize\", \"new project setup\", \"generate CLAUDE.md\", \"configure for dotnet-claude-kit\", or starting Claude Code on a fresh or existing .NET codebase.",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Set up a .NET project for the kit: detects the stack, asks architecture questions, generates CLAUDE.md and copies the kit rules into .claude/rules/.",
     "path": "category/architecture-system-design/dotnet-init"
   },
   {
@@ -2470,6 +2518,14 @@
     "repository": "samber-developer-relations-skills",
     "description": "Writes or edits a technical blog post a skeptical developer audience will believe - the right post pattern, evidence behind every claim, published trade-offs and limitations, runnable snippets, and no marketing voice. Use whenever the user wants an engineering blog post, a technical article, a \"how we built it\" or \"we rewrote it in X\" story, a debugging write-up, a public postmortem, a benchmark post, or a product post that must not read as marketing, and when they ask to review, edit, de-jargon or de-market an existing technical draft - even if they only call it \"the article\". Not a teaching tutorial - use samber/developer-relations-skills@developer-tutorial. Not release notes, a migration guide, a case study or a talk.",
     "path": "category/architecture-system-design/engineering-blog-post"
+  },
+  {
+    "id": "engineering-domain-modeling",
+    "name": "engineering-domain-modeling",
+    "category": "architecture-system-design",
+    "repository": "mattpocock-skills",
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+    "path": "category/architecture-system-design/engineering-domain-modeling"
   },
   {
     "id": "engineering-improve-codebase-architecture",
@@ -2912,6 +2968,14 @@
     "path": "category/architecture-system-design/godot-gdscript-patterns"
   },
   {
+    "id": "godot-godot-tilemap",
+    "name": "godot-godot-tilemap",
+    "category": "architecture-system-design",
+    "repository": "gamedev-skills-awesome-gamedev-agent-skills",
+    "description": "Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. Use for 2D tile levels in Godot, tiles with no collision, a click on the wrong cell or porting a deprecated TileMap. Not for Unity (`unity-tilemap-2d`), tile art (`create-game-assets`) or generation (`procedural-gen`).",
+    "path": "category/architecture-system-design/godot-godot-tilemap"
+  },
+  {
     "id": "godot-tilemap",
     "name": "godot-tilemap",
     "category": "architecture-system-design",
@@ -3240,6 +3304,14 @@
     "path": "category/architecture-system-design/huawei-cloud-kunpeng-source-code-migrate"
   },
   {
+    "id": "human_protein_atlas_database",
+    "name": "human_protein_atlas_database",
+    "category": "architecture-system-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Use when you want to retrieve semi-quantitative protein expression and spatial localisation data from the Human Protein Atlas (HPA).",
+    "path": "category/architecture-system-design/human_protein_atlas_database"
+  },
+  {
     "id": "hunt-aspnet",
     "name": "hunt-aspnet",
     "category": "architecture-system-design",
@@ -3392,14 +3464,6 @@
     "path": "category/architecture-system-design/input-systems"
   },
   {
-    "id": "instinct-system",
-    "name": "instinct-system",
-    "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Unified learning-and-memory system: confidence-scored instincts (observe-hypothesize-confirm, stored in .claude/instincts.md), user corrections captured as permanent rules in MEMORY.md, and organic discoveries logged to .claude/learning-log.md. Includes status, export, and import modes. Load this skill when you notice a recurring pattern, a user corrects your output, or you discover something non-obvious. Triggers: \"show instincts\", \"what have you learned\", \"list instincts\", \"export instincts\", \"share instincts\", \"import instincts\", \"load instincts from\", \"learn this\", \"I think they always\", \"notice a pattern\", \"instinct\", \"hypothesis\", \"confidence\", \"learn from mistakes\", \"remember this\", \"don't do that again\", \"log this\", \"document this finding\", \"gotcha\", \"what did we learn\", \"learnings\", \"discoveries\", or at session start (to load existing knowledge).",
-    "path": "category/architecture-system-design/instinct-system"
-  },
-  {
     "id": "integration-connectivity-generate",
     "name": "integration-connectivity-generate",
     "category": "architecture-system-design",
@@ -3414,6 +3478,14 @@
     "repository": "ruvnet-ruflo",
     "description": "Copy learned patterns from another local project, or browse, download and publish patterns through the IPFS pattern marketplace. Use when a new project should start with patterns an older one already learned, or when sharing patterns with a peer.",
     "path": "category/architecture-system-design/intelligence-transfer"
+  },
+  {
+    "id": "interpro_database",
+    "name": "interpro_database",
+    "category": "architecture-system-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Identify domains, families, and sites in proteins; find all proteins in a family or sharing a domain; explore species distribution for a domain; annotate genomes with protein families and GO terms. InterPro combines 14 databases (e.g., Pfam, CDD) into one searchable resource. InterPro-N significantly expands annotation and sequence coverage with deep learning. Includes domain architecture (IDA) search.",
+    "path": "category/architecture-system-design/interpro_database"
   },
   {
     "id": "ios-swift-development",
@@ -3784,14 +3856,6 @@
     "path": "category/architecture-system-design/mermaid-diagram-guide"
   },
   {
-    "id": "messaging",
-    "name": "messaging",
-    "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Asynchronous messaging patterns for .NET applications. Covers Wolverine and MassTransit, outbox pattern, saga and choreography, and broker configuration for RabbitMQ and Azure Service Bus. Load this skill when implementing event-driven communication, background processing, module-to-module messaging, or when the user mentions \"Wolverine\", \"MassTransit\", \"message bus\", \"RabbitMQ\", \"Azure Service Bus\", \"event\", \"publish\", \"consumer\", \"outbox\", \"saga\", \"integration event\", \"queue\", or \"pub/sub\".",
-    "path": "category/architecture-system-design/messaging"
-  },
-  {
     "id": "method-bmad-architecture",
     "name": "method-bmad-architecture",
     "category": "architecture-system-design",
@@ -3891,8 +3955,8 @@
     "id": "modern-csharp",
     "name": "modern-csharp",
     "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Modern C# language features for .NET 10 and C# 14. Covers primary constructors, collection expressions, the field keyword, extension members, records, pattern matching, spans, and raw string literals. Load this skill when writing any new C# code, reviewing existing code for modernization, using \"modern C#\", \"C# 14\", \"primary constructor\", \"collection expression\", \"records\", \"pattern matching\", \"span\", \"field keyword\", or \"extension members\". Always loaded as the baseline for all agents.",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Modern C# for .NET 10 and C# 14: primary constructors, collection expressions, field keyword, extension members, records, pattern matching, spans, raw string literals. Use for any new C# code, \"modern C#\", \"C# 14\", \"primary constructor\", \"collection expression\", or modernizing old code. Do NOT use for DI registration (use dependency-injection), error handling (use error-handling), or bulk cleanup (use de-sloppify).",
     "path": "category/architecture-system-design/modern-csharp"
   },
   {
@@ -3902,6 +3966,14 @@
     "repository": "antigravity-awesome-skills",
     "description": "Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterators, generators, and functional programming patterns for writing clean, effici...",
     "path": "category/architecture-system-design/modern-javascript-patterns"
+  },
+  {
+    "id": "modular-slices",
+    "name": "modular-slices",
+    "category": "architecture-system-design",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Default architecture for .NET business apps: modular monolith of vertical slices with Contracts projects, Features/<VerbPhrase>/ folders (IEndpoint + IHandler), IModule discovery, a DbContext per module. Use for \"modular monolith\", \"IModule\", \"IHandler\", \"contracts project\", \"module boundaries\", or adding a feature under src/Modules/. Do NOT use for small single-area APIs, Clean Architecture or DDD codebases (use architecture-advisor).",
+    "path": "category/architecture-system-design/modular-slices"
   },
   {
     "id": "monopoly",
@@ -4200,14 +4272,6 @@
     "path": "category/architecture-system-design/openmotion-design-remix"
   },
   {
-    "id": "openmotion-media",
-    "name": "openmotion-media",
-    "category": "architecture-system-design",
-    "repository": "nexu-io-openmotion",
-    "description": "Generate, poll and inspect individual image, video, speech or music assets through openmotion_assets_use after openmotion_media_use discovery (configured Atlas Cloud, fal.ai, WaveSpeedAI or OpenDesign Cloud BYOK providers, or a signed-in OpenDesign account), either when delegated by an OpenMotion film workflow or for a standalone asset-generation request. Native-only tasks with no new speech or music stay outside generation unless explicitly requested. Not a whole-film entry point: route original video creation to openmotion-director, template adaptation to openmotion-template-to-video, reference-video recreation to openmotion-recreate, reusable template packaging to openmotion-video-to-template, and existing-project edits or exports to openmotion-production.",
-    "path": "category/architecture-system-design/openmotion-media"
-  },
-  {
     "id": "operate-on-aws",
     "name": "operate-on-aws",
     "category": "architecture-system-design",
@@ -4358,6 +4422,14 @@
     "repository": "anthropics-claude-plugins-official",
     "description": "This skill should be used when the user asks about \"plugin settings\", \"store plugin configuration\", \"user-configurable plugin\", \".local.md files\", \"plugin state files\", \"read YAML frontmatter\", \"per-project plugin settings\", or wants to make plugin behavior configurable. Documents the .claude/plugin-name.local.md pattern for storing plugin-specific configuration with YAML frontmatter and markdown content.",
     "path": "category/architecture-system-design/plugin-settings"
+  },
+  {
+    "id": "plugins-visual-explainer",
+    "name": "plugins-visual-explainer",
+    "category": "architecture-system-design",
+    "repository": "nicobailon-visual-explainer",
+    "description": "Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, diff or plan reviews, project recaps, comparison tables, slide decks, animated explainers, narrated MP4 videos, and other visual explanations.",
+    "path": "category/architecture-system-design/plugins-visual-explainer"
   },
   {
     "id": "pod-sales",
@@ -4768,6 +4840,14 @@
     "path": "category/architecture-system-design/robius-app-architecture"
   },
   {
+    "id": "roblox-architecture",
+    "name": "roblox-architecture",
+    "category": "architecture-system-design",
+    "repository": "tabooharmony-roblox-brain",
+    "description": "Use when fixing or reviewing where Roblox code runs and loads: RunContext, script containers, startup order, require, Actors, packages, teleports.",
+    "path": "category/architecture-system-design/roblox-architecture"
+  },
+  {
     "id": "root-cause-capa",
     "name": "root-cause-capa",
     "category": "architecture-system-design",
@@ -4867,8 +4947,8 @@
     "id": "scaffold",
     "name": "scaffold",
     "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Architecture-aware feature scaffolding for .NET 10 projects. Detects the project's architecture (VSA, Clean Architecture, DDD, Modular Monolith) and generates complete feature slices with all required layers: endpoint, handler, validator, DTOs, EF configuration, and integration tests \u2014 with the completeness checklist and per-architecture code templates every generated feature must satisfy. Use when: \"scaffold\", \"create feature\", \"add feature\", \"new endpoint\", \"generate\", \"add entity\", \"scaffold a module\", \"add module\", or when customizing generation templates or defining what a complete feature slice includes.",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Architecture-aware scaffolding (/scaffold) for .NET 10: generates a Features/<VerbPhrase>/ slice (IEndpoint, IHandler, validator, integration tests) or a new module (implementation + Contracts, ModuleDbContext), matching existing conventions. Use for \"scaffold\", \"add feature\", \"new endpoint\", \"add entity\", \"new module\". Do NOT use for deciding architecture (use modular-slices or architecture-advisor) or project setup (use dotnet-init).",
     "path": "category/architecture-system-design/scaffold"
   },
   {
@@ -4902,6 +4982,22 @@
     "repository": "alirezarezvani-claude-skills",
     "description": "When the user wants to implement, audit, or validate structured data (schema markup) on their website. Use when the user mentions 'structured data,' 'schema.org,' 'JSON-LD,' 'rich results,' 'rich snippets,' 'schema markup,' 'FAQ schema,' 'Product schema,' 'HowTo schema,' or 'structured data errors in Search Console.' Also use when someone asks why their content isn't showing rich results or wants to improve AI search visibility. NOT for general SEO audits (use seo-audit) or technical SEO crawl issues (use site-architecture).",
     "path": "category/architecture-system-design/schema-markup"
+  },
+  {
+    "id": "secops-logging-best-practices",
+    "name": "secops-logging-best-practices",
+    "category": "architecture-system-design",
+    "repository": "google-skills",
+    "description": "Configures and audits practitioner event logging and priority SIEM ingestion baselines for Google SecOps (DoD/NSA/CISA Priority Logs, NSA DoW OT Zero Trust CSI_HARDENING_OT_WITH_ZT, Joint CSI 2024, CSA 250204 Network Appliances, ASD/ACSC WELF, DISA CC/CSP SRG V1R7 IL4/IL5/IL6, CISA BOD 25-01 and SCuBA). Use when configuring or auditing Windows WEF and Sysmon, WELF SACL noise pruning, Linux AuditD, Debian 12 rsyslog/systemd-journald dual emission, Bindplane OP collector sizing and routing, Kubernetes audit-policy.yaml, OT Engineering Workstations (EWS), WireGuard dump key redaction, or non-EDR network appliances and server BMCs. Don't use for SIEM storage tiering or OTTL data pipeline architecture, authoring YARA-L 2.0 detection rules (use secops-detection-engineering), proactive threat hunting (use secops-hunt), or alert triage (use secops-triage).",
+    "path": "category/architecture-system-design/secops-logging-best-practices"
+  },
+  {
+    "id": "secops-siem-data-architecture",
+    "name": "secops-siem-data-architecture",
+    "category": "architecture-system-design",
+    "repository": "google-skills",
+    "description": "Designs Google SecOps SIEM data architectures, Bindplane OP (observiq-otel-collector) Dual Replication (365-day hot search + Cloud Storage WORM), chronicle/googlecloud exporters, OTTL filter/transform and logProcessingPipelines processors, multi-tenant MSSP namespaces, storage tiering, Data Export API, BigQuery/BigLake retention, rehydration, Cloud DLP sanitization, and compliance architectures (OMB M-26-14, CISA LRA, NIST SP 800-92r1, DoW OT Zero Trust, CDM HWAM/SWAM, OMB M-25-21, DISA SRG IL4/IL5/IL6, IRS Pub 1075, CJIS, MARS-E, NERC CIP). Use when designing SIEM ingestion pipelines, OTTL processors, Data Export/BigQuery retention, or compliance logging architectures. Don't use for OS-level audit policies (use secops-logging-best-practices), YARA-L 2.0 rules (use secops-detection-engineering), threat hunting (use secops-hunt), or alert triage (use secops-triage).",
+    "path": "category/architecture-system-design/secops-siem-data-architecture"
   },
   {
     "id": "security-arsenal",
@@ -5070,6 +5166,14 @@
     "repository": "davidondrej-skills",
     "description": "Record concise ADRs that preserve the user''s decisions without conversational noise. Use for \"adr-verbatim\", \"new ADR\", \"document that as an ADR\", \"record this decision\", or supplied ADR wording.",
     "path": "category/architecture-system-design/skills-adr-verbatim"
+  },
+  {
+    "id": "skills-ads-plan",
+    "name": "skills-ads-plan",
+    "category": "architecture-system-design",
+    "repository": "agricidaniel-claude-ads",
+    "description": "Build paid-advertising strategy, media plan, channel architecture, budget cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test design, power, and readout.",
+    "path": "category/architecture-system-design/skills-ads-plan"
   },
   {
     "id": "skills-agent-advisor",
@@ -5304,12 +5408,36 @@
     "path": "category/architecture-system-design/skills-configuration"
   },
   {
+    "id": "skills-connector-googlecalendar",
+    "name": "skills-connector-googlecalendar",
+    "category": "architecture-system-design",
+    "repository": "caffeinelabs-skills",
+    "description": "MANDATORY recipe for every Caffeine build that lists upcoming events or creates events on the user's own Google Calendar. The ONLY supported path is the `googlecalendar-client` mops package (Calendar REST API v3) combined with the `google-oauth` mops package (token exchange + refresh + PKCE). Hand-rolling `ic.http_request` calls to `oauth2.googleapis.com` or `www.googleapis.com/calendar/v3` is a FORBIDDEN anti-pattern \u2014 it bypasses bearer auth, replication-cost safeguards, and the `google-oauth` library's percent-encoding and JSON parsing. Load this skill whenever the user, spec, or any prior task mentions scheduling, calendar events, appointments, meetings, \"add to calendar\", or any equivalent phrasing \u2014 and BEFORE writing any code that touches a Google endpoint.",
+    "path": "category/architecture-system-design/skills-connector-googlecalendar"
+  },
+  {
+    "id": "skills-connector-x",
+    "name": "skills-connector-x",
+    "category": "architecture-system-design",
+    "repository": "caffeinelabs-skills",
+    "description": "MANDATORY recipe for every Caffeine build that posts to or reads from X (Twitter) from a canister: tweets, replies, reposts, quote posts, timelines, mentions, search and user lookup. The supported path is the `x-client` mops package (X API v2) over outbound HTTPS, with per-user OAuth 2.0 (PKCE, no client secret). Hand-rolling `ic.http_request` calls to `api.x.com` is a FORBIDDEN anti-pattern \u2014 it bypasses bearer auth, the non-replicated-outcall safeguard, and the package's null-field JSON handling. Load this skill whenever the user, spec, or any prior task mentions X or Twitter, posting a tweet, \"tweet this\", sharing to X, X mentions, an X timeline or X search \u2014 and BEFORE writing any code that touches an X endpoint.",
+    "path": "category/architecture-system-design/skills-connector-x"
+  },
+  {
     "id": "skills-content-hash-cache-pattern",
     "name": "skills-content-hash-cache-pattern",
     "category": "architecture-system-design",
     "repository": "affaan-m-ecc",
     "description": "SHA-256\u30b3\u30f3\u30c6\u30f3\u30c4\u30cf\u30c3\u30b7\u30e5\u3092\u4f7f\u7528\u3057\u3066\u3001\u9ad8\u30b3\u30b9\u30c8\u306a\u30d5\u30a1\u30a4\u30eb\u51e6\u7406\u7d50\u679c\u3092\u30ad\u30e3\u30c3\u30b7\u30e5\u3057\u307e\u3059 \u2014 \u30d1\u30b9\u975e\u4f9d\u5b58\u3001\u81ea\u52d5\u7121\u52b9\u5316\u3001\u30b5\u30fc\u30d3\u30b9\u30ec\u30a4\u30e4\u30fc\u306e\u5206\u96e2\u3002",
     "path": "category/architecture-system-design/skills-content-hash-cache-pattern"
+  },
+  {
+    "id": "skills-convex-suggest",
+    "name": "skills-convex-suggest",
+    "category": "architecture-system-design",
+    "repository": "convex-agent-skills",
+    "description": "Suggest the matching Convex component when the user hand-rolls a pattern it already solves (crons, sharded-counter, rate-limiter, storage, search, presence, workflow, RAG, prosemirror-sync). Passive \u2014 suggest after the task, never interrupt. Never install without consent.",
+    "path": "category/architecture-system-design/skills-convex-suggest"
   },
   {
     "id": "skills-cto-advisor",
@@ -5454,6 +5582,14 @@
     "repository": "gmgnai-gmgn-skills",
     "description": "Price-action pattern reading \u2014 classifies a token's candles into a named pattern (uptrend channel, breakdown, bounce off the lows, distribution at highs, basing, wide chop, consolidation) and scores it 0-100 from six measurements you compute directly from the kline response. Every point added or deducted states its reason. Use when the user asks about K \u7ebf, K\u7ebf\u5f62\u6001, \u8d70\u52bf, \u8d8b\u52bf, \u5f62\u6001, price action, chart pattern, whether a chart looks strong or weak, is it breaking down, is it consolidating, or wants a technical read of a token's chart rather than the raw numbers.",
     "path": "category/architecture-system-design/skills-gmgn-kline-pattern"
+  },
+  {
+    "id": "skills-graphify",
+    "name": "skills-graphify",
+    "category": "architecture-system-design",
+    "repository": "graphify-labs",
+    "description": "Use for any question about a codebase, its architecture, file relationships, or project content \u2014 especially when graphify-out/ exists, where the question should be treated as a graphify query first. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+    "path": "category/architecture-system-design/skills-graphify"
   },
   {
     "id": "skills-grill-with-docs",
@@ -5744,6 +5880,14 @@
     "path": "category/architecture-system-design/skills-sprite-segment-3x3grid"
   },
   {
+    "id": "skills-stitch-loop",
+    "name": "skills-stitch-loop",
+    "category": "architecture-system-design",
+    "repository": "google-labs-code-stitch-skills",
+    "description": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern",
+    "path": "category/architecture-system-design/skills-stitch-loop"
+  },
+  {
     "id": "skills-sync-guide",
     "name": "skills-sync-guide",
     "category": "architecture-system-design",
@@ -5774,6 +5918,14 @@
     "repository": "anthropics-knowledge-work",
     "description": "Design test strategies and test plans. Trigger with \"how should we test\", \"test strategy for\", \"write tests for\", \"test plan\", \"what tests do we need\", or when the user needs help with testing approaches, coverage, or test architecture.",
     "path": "category/architecture-system-design/skills-testing-strategy"
+  },
+  {
+    "id": "skills-think",
+    "name": "skills-think",
+    "category": "architecture-system-design",
+    "repository": "agricidaniel-claude-obsidian",
+    "description": "Apply the Fable-derived 10-stage OBSERVE, OBSERVE, LISTEN, THINK, CONNECT, CONNECT, FEEL, ACCEPT, CREATE, GROW loop to consequential or ambiguous vault and knowledge-base decisions. Use only on explicit /think requests or vault decision reviews (think this through for the wiki, vault tradeoff analysis, knowledge-base assumptions), not for generic coding or repository architecture reviews. This is a reasoning review, not a deterministic vault health check or repair workflow.",
+    "path": "category/architecture-system-design/skills-think"
   },
   {
     "id": "skills-understand",
@@ -5838,6 +5990,14 @@
     "repository": "ruvnet-ruflo",
     "description": "Run the SPARC Pseudocode and Architecture phases (2 and 3) \u2014 write algorithm pseudocode, design module boundaries and API contracts, then implement",
     "path": "category/architecture-system-design/sparc-implement"
+  },
+  {
+    "id": "spec",
+    "name": "spec",
+    "category": "architecture-system-design",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Spec-then-plan workflow (/spec): turns a vague idea into an agreed spec via structured questioning, writes docs/specs/<NNN>-<slug>.md for /scaffold and /tdd, then a plan. Use for \"spec\", \"requirements\", \"PRD\", \"user stories\", \"acceptance criteria\", \"let's plan\". Do NOT use for bug fixes, tweaks, obvious single-endpoint CRUD (just build it), or choosing an architecture (use architecture-advisor).",
+    "path": "category/architecture-system-design/spec"
   },
   {
     "id": "spec-graph",
@@ -6198,14 +6358,6 @@
     "repository": "aj-geddes-useful-ai-prompts",
     "description": "Design and implement scalable test automation frameworks with Page Object Model, fixtures, and reporting. Use for test framework, page object pattern, test architecture, test organization, and automation infrastructure.",
     "path": "category/architecture-system-design/test-automation-framework"
-  },
-  {
-    "id": "testing",
-    "name": "testing",
-    "category": "architecture-system-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Testing strategy for .NET 10 applications. Covers xUnit v3, WebApplicationFactory for integration tests, Testcontainers for real database testing, Verify for snapshot testing, and the AAA pattern. Load this skill when writing tests, setting up test infrastructure, reviewing test coverage, or when the user mentions \"test\", \"xUnit\", \"WebApplicationFactory\", \"Testcontainers\", \"integration test\", \"unit test\", \"bUnit\", \"snapshot test\", \"Verify\", \"test coverage\", \"AAA pattern\", \"WireMock\", or \"FakeTimeProvider\".",
-    "path": "category/architecture-system-design/testing"
   },
   {
     "id": "testing-patterns",

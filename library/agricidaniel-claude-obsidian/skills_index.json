@@ -4,7 +4,7 @@
     "name": "autoresearch",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Run a bounded, source-grounded research loop, draft a cited dossier, and optionally propose a separately reviewed canonical vault merge. Use when the user wants autonomous or deep research that may access the public web. Triggers: /autoresearch, autoresearch, research this topic, deep dive into, investigate, find everything about, research and file, go research, build a wiki on.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/autoresearch",
     "activation_cmd": "python .agents/library/activate_skill.py activate autoresearch",
     "link_cmd": "python .agents/library/activate_skill.py link autoresearch"
@@ -14,7 +14,7 @@
     "name": "canvas",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "Create, inspect, and update Obsidian JSON Canvas boards with text, file, link, group, and edge nodes. Use for canvas status, canvas lists, visual maps, zones, spatial layouts, adding vault notes or media to a .canvas file, and requests such as create canvas, add to canvas, or put this on the canvas.",
     "path": "library/agricidaniel-claude-obsidian/skills/canvas",
     "activation_cmd": "python .agents/library/activate_skill.py activate canvas",
     "link_cmd": "python .agents/library/activate_skill.py link canvas"
@@ -23,8 +23,8 @@
     "id": "claude-obsidian",
     "name": "claude-obsidian",
     "repository": "agricidaniel-claude-obsidian",
-    "category": "general",
-    "description": "",
+    "category": "academic-writing-publishing",
+    "description": "An AI-driven system for Obsidian that automates source-grounded research, citation drafting, and the organization of a Markdown knowledge graph.",
     "path": "library/agricidaniel-claude-obsidian/skills/claude-obsidian",
     "activation_cmd": "python .agents/library/activate_skill.py activate claude-obsidian",
     "link_cmd": "python .agents/library/activate_skill.py link claude-obsidian"
@@ -34,7 +34,7 @@
     "name": "defuddle",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "Plan optional Defuddle extraction and retain already available local source files through reviewed filesystem capture. Use for defuddle, clean this URL, strip page clutter, readable Markdown from a web page, or preparing a web source for later wiki ingestion. Network extraction remains unavailable until an enforcing adapter is verified.",
     "path": "library/agricidaniel-claude-obsidian/skills/defuddle",
     "activation_cmd": "python .agents/library/activate_skill.py activate defuddle",
     "link_cmd": "python .agents/library/activate_skill.py link defuddle"
@@ -44,7 +44,7 @@
     "name": "example",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "Hermetic contract-validation fixture.",
     "path": "library/agricidaniel-claude-obsidian/skills/example",
     "activation_cmd": "python .agents/library/activate_skill.py activate example",
     "link_cmd": "python .agents/library/activate_skill.py link example"
@@ -54,7 +54,7 @@
     "name": "obsidian-bases",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "Explain, draft, and validate Obsidian Bases .base files with filters, formulas, properties, summaries, and table, card, list, or version-gated kanban views. Use for Obsidian Bases, database-like vault views, dynamic tables, reading lists, task trackers, filters, formulas, summaries, and .base file edits.",
     "path": "library/agricidaniel-claude-obsidian/skills/obsidian-bases",
     "activation_cmd": "python .agents/library/activate_skill.py activate obsidian-bases",
     "link_cmd": "python .agents/library/activate_skill.py link obsidian-bases"
@@ -64,7 +64,7 @@
     "name": "obsidian-markdown",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Explain, draft, or validate Obsidian Flavored Markdown syntax: properties, wikilinks, embeds, callouts, tags, comments, highlights, block references, math, and Mermaid. Use when the user explicitly requests Obsidian note formatting or syntax help, not for general Markdown or broad vault operations.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/obsidian-markdown",
     "activation_cmd": "python .agents/library/activate_skill.py activate obsidian-markdown",
     "link_cmd": "python .agents/library/activate_skill.py link obsidian-markdown"
@@ -74,17 +74,107 @@
     "name": "save",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Save a user-selected answer, decision, insight, or session summary into an Obsidian vault as one reviewed transaction. Use only when the user explicitly asks to preserve specific conversation content, not when they supply a file or URL to ingest. Triggers: /save, save this, save that answer, file this conversation, save this analysis, keep this insight, preserve this chat result.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/save",
     "activation_cmd": "python .agents/library/activate_skill.py activate save",
     "link_cmd": "python .agents/library/activate_skill.py link save"
+  },
+  {
+    "id": "skills-obsidian-bases",
+    "name": "skills-obsidian-bases",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "Explain, draft, and validate Obsidian Bases .base files with filters, formulas, properties, summaries, and table, card, list, or version-gated kanban views. Use for Obsidian Bases, database-like vault views, dynamic tables, reading lists, task trackers, filters, formulas, summaries, and .base file edits.",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-obsidian-bases",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-obsidian-bases",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-obsidian-bases"
+  },
+  {
+    "id": "skills-save",
+    "name": "skills-save",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Save a user-selected answer, decision, insight, or session summary into an Obsidian vault as one reviewed transaction. Use only when the user explicitly asks to preserve specific conversation content, not when they supply a file or URL to ingest. Triggers: /save, save this, save that answer, file this conversation, save this analysis, keep this insight, preserve this chat result.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-save",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-save",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-save"
+  },
+  {
+    "id": "skills-think",
+    "name": "skills-think",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Apply the Fable-derived 10-stage OBSERVE, OBSERVE, LISTEN, THINK, CONNECT, CONNECT, FEEL, ACCEPT, CREATE, GROW loop to consequential or ambiguous vault and knowledge-base decisions. Use only on explicit /think requests or vault decision reviews (think this through for the wiki, vault tradeoff analysis, knowledge-base assumptions), not for generic coding or repository architecture reviews. This is a reasoning review, not a deterministic vault health check or repair workflow.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-think",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-think",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-think"
+  },
+  {
+    "id": "skills-wiki",
+    "name": "skills-wiki",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Initialize, adopt, and route work for a separate Obsidian knowledge vault through the portable claude-obsidian core. Use for vault setup, scaffolding, workspace selection, cross-project configuration, or choosing the correct wiki sub-skill. Triggers: /wiki, set up wiki, scaffold vault, create knowledge base, adopt this vault, Obsidian vault, second brain setup, persistent wiki.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-wiki",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-wiki",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-wiki"
+  },
+  {
+    "id": "skills-wiki-cli",
+    "name": "skills-wiki-cli",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Detect and use the official Obsidian command-line interface as a read-only vault transport; use for wiki-cli, Obsidian CLI, Obsidian read, Obsidian search, vault transport, which transport, transport detection, backlinks, tags, or Obsidian command line. Route general vault Q&A to wiki-query and BM25 indexing or reranking to wiki-retrieve. Mutations always go through the claude-obsidian transaction core.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-wiki-cli",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-wiki-cli",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-wiki-cli"
+  },
+  {
+    "id": "skills-wiki-ingest",
+    "name": "skills-wiki-ingest",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Ingest supplied source material into an Obsidian vault with provenance and claim tracking: pasted text, files staged in the selected vault's inbox or .raw archive, or explicitly approved URLs. Use for a single source or bounded batch, not for saving an assistant answer. Triggers: ingest, ingest this file, ingest this URL, process this source, read and file this source, batch ingest, ingest these sources.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-wiki-ingest",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-wiki-ingest",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-wiki-ingest"
+  },
+  {
+    "id": "skills-wiki-lint",
+    "name": "skills-wiki-lint",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Run a deterministic, read-only health check on an Obsidian wiki. Use for lint, vault health check, audit wiki health, find orphans, find dead links, frontmatter audit, provenance audit, or wiki audit. Reports graph, link, frontmatter, provenance-ledger, empty-section, and stale-index findings; it does not reason broadly or repair files.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-wiki-lint",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-wiki-lint",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-wiki-lint"
+  },
+  {
+    "id": "skills-wiki-mode",
+    "name": "skills-wiki-mode",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Read or configure the vault filing methodology and suggest destinations for planned knowledge creation under Generic, LYT, PARA, or Zettelkasten. Use for wiki mode, methodology mode, what is my vault mode, set vault mode, switch to PARA, use LYT, Zettelkasten setup, change mode, configure mode, or methodology routing. This skill does not save content or migrate notes.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-wiki-mode",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-wiki-mode",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-wiki-mode"
+  },
+  {
+    "id": "skills-wiki-retrieve",
+    "name": "skills-wiki-retrieve",
+    "repository": "agricidaniel-claude-obsidian",
+    "category": "general",
+    "description": "\"Build, benchmark, diagnose, and query a vault-local contextual BM25 retrieval index with optional multilingual Nomic cosine reranking; use for retrieve index setup, hybrid retrieval, BM25, rerank, contextual prefixing, retrieval benchmarks, or chunk-search diagnostics. Route general vault Q&A to wiki-query and Obsidian CLI transport checks to wiki-cli. Derived caches stay under .vault-meta, remote egress requires explicit consent, and unavailable reranking falls back deterministically.\"",
+    "path": "library/agricidaniel-claude-obsidian/skills/skills-wiki-retrieve",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-wiki-retrieve",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-wiki-retrieve"
   },
   {
     "id": "think",
     "name": "think",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "Apply the Fable-derived 10-stage OBSERVE, OBSERVE, LISTEN, THINK, CONNECT, CONNECT, FEEL, ACCEPT, CREATE, GROW loop to consequential or ambiguous reasoning and decisions. Use for think this through, deep think, architecture review, postmortem, tradeoff analysis, or challenges to assumptions. This is a reasoning review, not a deterministic vault health check or repair workflow.",
     "path": "library/agricidaniel-claude-obsidian/skills/think",
     "activation_cmd": "python .agents/library/activate_skill.py activate think",
     "link_cmd": "python .agents/library/activate_skill.py link think"
@@ -94,7 +184,7 @@
     "name": "wiki",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Initialize, adopt, and route work for a separate Obsidian knowledge vault through the portable claude-obsidian core. Use for vault setup, scaffolding, workspace selection, cross-project configuration, or choosing the correct wiki sub-skill. Triggers: /wiki, set up wiki, scaffold vault, create knowledge base, adopt this vault, Obsidian vault, second brain setup, persistent wiki.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki",
     "link_cmd": "python .agents/library/activate_skill.py link wiki"
@@ -104,7 +194,7 @@
     "name": "wiki-cli",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Detect and use the official Obsidian command-line interface for read-only vault access; use for wiki-cli, Obsidian CLI, Obsidian read, Obsidian search, vault transport, which transport, transport detection, backlinks, tags, or Obsidian command line. Mutations always go through the claude-obsidian transaction core.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-cli",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-cli",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-cli"
@@ -114,7 +204,7 @@
     "name": "wiki-fold",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Create a bounded, extractive, structurally idempotent rollup of recent Obsidian wiki log entries, with dry-run preview by default and one optional transaction apply. Use for manual log compression without modifying child pages. Triggers: fold the log, run a fold, run wiki-fold, log rollup, roll up log entries, commit the fold.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-fold",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-fold",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-fold"
@@ -124,7 +214,7 @@
     "name": "wiki-ingest",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Ingest supplied source material into an Obsidian vault with provenance and claim tracking: pasted text, files staged in the selected vault's inbox or .raw archive, or explicitly approved URLs. Use for a single source or bounded batch, not for saving an assistant answer. Triggers: ingest, ingest this file, ingest this URL, process this source, read and file this source, batch ingest, ingest these sources.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-ingest",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-ingest",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-ingest"
@@ -134,7 +224,7 @@
     "name": "wiki-lint",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Run a deterministic, read-only health check on an Obsidian wiki. Use for lint, vault health check, audit wiki health, find orphans, find dead links, frontmatter audit, provenance audit, or wiki audit. Reports graph, link, frontmatter, provenance-ledger, empty-section, and stale-index findings; it does not reason broadly or repair files.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-lint",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-lint",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-lint"
@@ -144,7 +234,7 @@
     "name": "wiki-mode",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Read or configure the vault filing methodology and suggest destinations for planned knowledge creation under Generic, LYT, PARA, or Zettelkasten. Use for wiki mode, methodology mode, what is my vault mode, set vault mode, switch to PARA, use LYT, Zettelkasten setup, change mode, configure mode, or methodology routing. This skill does not save content or migrate notes.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-mode",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-mode",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-mode"
@@ -154,7 +244,7 @@
     "name": "wiki-query",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Answer an explicitly vault-scoped question from an Obsidian wiki without changing it. Use when the user selects the vault as the evidence source: query the wiki, query quick, query deep, explain from the wiki, summarize the vault, find in wiki, search the wiki, or based on the wiki. Do not route ordinary general-knowledge questions here.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-query",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-query",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-query"
@@ -164,7 +254,7 @@
     "name": "wiki-retrieve",
     "repository": "agricidaniel-claude-obsidian",
     "category": "general",
-    "description": "",
+    "description": "\"Build and query a vault-local contextual BM25 retrieval index with optional multilingual Nomic cosine reranking; use for retrieve, hybrid retrieval, BM25, rerank, contextual retrieval, chunk search, vault search, semantic search, find relevant passages, or retrieval diagnostics. Derived caches stay under .vault-meta, remote egress requires explicit consent, and unavailable reranking falls back deterministically.\"",
     "path": "library/agricidaniel-claude-obsidian/skills/wiki-retrieve",
     "activation_cmd": "python .agents/library/activate_skill.py activate wiki-retrieve",
     "link_cmd": "python .agents/library/activate_skill.py link wiki-retrieve"

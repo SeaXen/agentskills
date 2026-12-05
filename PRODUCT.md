@@ -18,7 +18,7 @@ Zero-runtime external dependencies. Pure vanilla HTML5, custom design tokens in 
 
 ## Product Purpose
 
-The Antigravity Agent Skills Vault and companion web app Skill.Sea provide an ultra-fast, zero-dependency directory, leaderboard, and 1-click activation suite for curated AI Agent Skills. It indexes 31,880 skills discovered across 506 open GitHub repositories and organizes them into 38 distinct engineering disciplines. Success means zero-friction discovery and instant, offline-capable workspace activation with zero token bloat.
+The Antigravity Agent Skills Vault and companion web app Skill.Sea provide an ultra-fast, zero-dependency directory, leaderboard, and 1-click activation suite for curated AI Agent Skills. It indexes 32,563 skills discovered across 518 open GitHub repositories and organizes them into 38 distinct engineering disciplines. Success means zero-friction discovery and instant, offline-capable workspace activation with zero token bloat.
 
 ## Positioning
 
@@ -40,14 +40,14 @@ Unlike bloated registries or monolithic skill packs that force thousands of inst
 
 - **Confirmed Functionality**:
   - Full-text instant search across names, descriptions, categories, and command snippets with keyboard shortcut (`/`).
-  - Edge-to-edge telemetry metrics cards showing real-time synchronized counts (31,880 Skills, 38 Categories, 506 Repositories, 132 Hot-Set).
+  - Edge-to-edge telemetry metrics cards showing real-time synchronized counts (32,563 Skills, 38 Categories, 518 Repositories, 132 Hot-Set).
   - Horizontal scrolling category rail with colored badges and item counts.
   - 1-Click install mode switcher supporting:
     1. Universal NPX (`npx skills add <url>`)
     2. Local CLI & Symlink activation (`python .agents/library/activate_skill.py activate <name>`)
     3. My Repo Vault installation (`git clone https://github.com/SeaXen/agentskills.git .agents`)
   - Detail slide-over drawer showing full markdown documentation, parameter lists, example prompts, and source repository links.
-  - Tab navigation across Skill Hub, Hot-Set, 38 Categories, 507 Git Repositories, and Install Guide.
+  - Tab navigation across Skill Hub, Hot-Set, 38 Categories, 519 Git Repositories, and Install Guide.
   - Automated ecosystem synchronization with skills.sh (100K+ install repos) and skillleaderboard.com.
 - **Constraints**:
   - Absolute zero external runtime JavaScript or CSS dependencies (no React, no Vue, no Tailwind, no external CDN trackers). Only Tabler icons are pulled via CDN with local SVG fallbacks.
@@ -62,10 +62,10 @@ Unlike bloated registries or monolithic skill packs that force thousands of inst
 
 ## Evidence on Hand
 
-- **Master Catalog Data**: `Skill.Sea/data/catalog.json` (33.61 MB, 25,372 validated items).
+- **Master Catalog Data**: `Skill.Sea/data/catalog.json` (34.40 MB, 25,926 validated items).
 - **Taxonomy Categories**: `Skill.Sea/data/categories.json` (38 domain definitions).
-- **Origin Repositories**: `Skill.Sea/data/repositories.json` (2.83 MB, 507 indexed repositories).
-- **Telemetry Statistics**: `Skill.Sea/data/stats.json` (31,880 skills, 38 categories, 506 repos, 132 hot-set).
+- **Origin Repositories**: `Skill.Sea/data/repositories.json` (2.89 MB, 519 indexed repositories).
+- **Telemetry Statistics**: `Skill.Sea/data/stats.json` (32,563 skills, 38 categories, 518 repos, 132 hot-set).
 - **Cloudflare R2 Bucket**: `skill-sea-vault` with active Wrangler OAuth configuration.
 - **Physical Skill Files**: Canonical source directories under `.agents/skills/` and `.agents/library/`.
 

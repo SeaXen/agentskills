@@ -1,7 +1,7 @@
 # 🎙️ Audio, Voice Cloning & Sound Design
 
 > **Category**: `audio-voice-sound`  
-> **Total Curated Skills**: 254 skills  
+> **Total Curated Skills**: 260 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -83,6 +83,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`conversational-ux`](../../library/owl-listener-designer-skills/skills/conversational-ux) | ⚪ Reserve | `owl-listener-designer-skills` | Design voice and conversational interfaces — dialog flows, error recovery, and persona. Use whe... |
 | [`copywriting-prose-creator`](../../library/samber-cc-skills/skills/copywriting-prose-creator) | ⚪ Reserve | `samber-cc-skills` | Codifies how a person or brand writes — lexicon, syntax, rhythm, structure, signature moves — i... |
 | [`copywriting-tone-of-voice-creator`](../../library/samber-cc-skills/skills/copywriting-tone-of-voice-creator) | ⚪ Reserve | `samber-cc-skills` | Builds a brand tone of voice guide (TONE.md) — voice attributes with do's/don'ts, NN/g position... |
+| [`core-tools-bmad-ingest`](../../library/bmad-code-org-bmad-method/skills/core-tools-bmad-ingest) | ⚪ Reserve | `bmad-code-org-bmad-method` | Turns a transcript, thread, voice memo or long document into a cited note agents can act on. Us... |
 | [`council`](../../library/affaan-m-ecc/skills/council) | ⚪ Reserve | `affaan-m-ecc` | Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when m... |
 | [`craft-game-floors`](../../library/unity-technologies-skills/skills/craft-game-floors) | ⚪ Reserve | `unity-technologies-skills` | Makes a Unity game look and feel finished: art style, lighting, juice, sound, menus, saves and ... |
 | [`customer-communications-skills-amazon-ses`](../../library/aws-agent-toolkit-for-aws/skills/customer-communications-skills-amazon-ses) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Guides domain-based email sending setup with Amazon SES, including the recommended default setu... |
@@ -115,6 +116,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`gemma-tuner-multimodal`](../../library/reason-machines-trending-skills/skills/gemma-tuner-multimodal) | ⚪ Reserve | `reason-machines-trending-skills` | Fine-tune Gemma 4 and 3n models with audio, images, and text on Apple Silicon using PyTorch and... |
 | [`genre-creator`](../../library/bitwize-music-studio-claude-ai-music-skills/skills/genre-creator) | ⚪ Reserve | `bitwize-music-studio-claude-ai-music-skills` | Create new genre documentation files for the bitwize-music genre library. Use when the user wan... |
 | [`godot-audio`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-audio) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute,... |
+| [`godot-godot-audio`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-godot-audio) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute,... |
 | [`grow-pipeline`](../../library/anthropics-knowledge-work/skills/grow-pipeline) | ⚪ Reserve | `anthropics-knowledge-work` | Fills the funnel end to end without the owner babysitting it — reads the market and the competi... |
 | [`guideline-generation`](../../library/anthropics-knowledge-work/skills/guideline-generation) | ⚪ Reserve | `anthropics-knowledge-work` | This skill generates, creates, or builds brand voice guidelines from source materials. It shoul... |
 | [`huawei-cloud-vod-collector`](../../library/huaweicloud-huaweicloud-skills/skills/huawei-cloud-vod-collector) | ⚪ Reserve | `huaweicloud-huaweicloud-skills` | Invoke this skill to capture poor experiences and distill them into high-value requirements (Vo... |
@@ -182,6 +184,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`references-byted-mediakit-audiogen`](../../library/yikart-aitoearn/skills/references-byted-mediakit-audiogen) | ⚪ Reserve | `yikart-aitoearn` | Generate audio with Seed Audio through MediaKit MCP. Use for speech, narration, character dialo... |
 | [`renhua`](../../library/sickn33-agentic-awesome-skills/skills/renhua) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use fo... |
 | [`review-reputation`](../../library/anthropics-knowledge-work/skills/review-reputation) | ⚪ Reserve | `anthropics-knowledge-work` | Watches what customers are saying in public and in private, then does something about it. Aggre... |
+| [`roblox-audio`](../../library/tabooharmony-roblox-brain/skills/roblox-audio) | ⚪ Reserve | `tabooharmony-roblox-brain` | Use when adding, fixing or reviewing Roblox audio: AudioPlayer/Wire graphs, legacy Sound, uploa... |
 | [`route-audio-to-mixer-groups`](../../library/unity-technologies-skills/skills/route-audio-to-mixer-groups) | ⚪ Reserve | `unity-technologies-skills` | Routes Audio Sources into existing Audio Mixer Groups, classifying each source by what it plays... |
 | [`runapi-cli`](../../library/sickn33-agentic-awesome-skills/skills/runapi-cli) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. |
 | [`sag`](../../library/openclaw-openclaw/skills/sag) | ⚪ Reserve | `openclaw-openclaw` | ElevenLabs text-to-speech with mac-style say UX. |
@@ -205,6 +208,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`sherpa-onnx-tts`](../../library/openclaw-openclaw/skills/sherpa-onnx-tts) | ⚪ Reserve | `openclaw-openclaw` | Local text-to-speech via sherpa-onnx (offline, no cloud) |
 | [`skills-add-dictation`](../../library/cursor-plugins/skills/skills-add-dictation) | ⚪ Reserve | `cursor-plugins` | Use when the user runs /add-dictation or wants speech turned into text with Grok speech-to-text... |
 | [`skills-add-read-aloud`](../../library/cursor-plugins/skills/skills-add-read-aloud) | ⚪ Reserve | `cursor-plugins` | Use when the user runs /add-read-aloud or wants the app to speak text with Grok text-to-speech:... |
+| [`skills-ads-dna`](../../library/agricidaniel-claude-ads/skills/skills-ads-dna) | ⚪ Reserve | `agricidaniel-claude-ads` | Extract a public-safe brand and offer profile from an authorized website. Triggers on: brand DN... |
 | [`skills-audio-setup-mixers`](../../library/unity-technologies-skills/skills/skills-audio-setup-mixers) | ⚪ Reserve | `unity-technologies-skills` | Routes Audio Sources into existing Audio Mixer Groups, classifying each source by what it plays... |
 | [`skills-avoid-ai-writing`](../../library/conorbronsdon-avoid-ai-writing/skills/skills-avoid-ai-writing) | ⚪ Reserve | `conorbronsdon-avoid-ai-writing` | Audit and rewrite content to remove AI writing patterns ("AI-isms"). Use this skill when asked ... |
 | [`skills-behuman`](../../library/alirezarezvani-claude-skills/skills/skills-behuman) | ⚪ Reserve | `alirezarezvani-claude-skills` | Reply like a real person, direct and warm, without lists or hedging. Use whenever the user says... |
@@ -223,6 +227,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-guideline-generation`](../../library/anthropics-knowledge-work/skills/skills-guideline-generation) | ⚪ Reserve | `anthropics-knowledge-work` | This skill generates, creates, or builds brand voice guidelines from source materials. It shoul... |
 | [`skills-inbox-manager`](../../library/anthropics-knowledge-work/skills/skills-inbox-manager) | ⚪ Reserve | `anthropics-knowledge-work` | Turns a full inbox into a short, ranked list of what actually needs the owner. Reads the mail, ... |
 | [`skills-influencer-marketing`](../../library/coreyhaines31-marketingskills/skills/skills-influencer-marketing) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit... |
+| [`skills-linkedin-comment-drafter`](../../library/sergebulaev-linkedin-skills/skills/skills-linkedin-comment-drafter) | ⚪ Reserve | `sergebulaev-linkedin-skills` | Draft a LinkedIn comment on someone else's post from its URL, or reshare (repost) it to your fe... |
+| [`skills-linkedin-humanizer`](../../library/sergebulaev-linkedin-skills/skills/skills-linkedin-humanizer) | ⚪ Reserve | `sergebulaev-linkedin-skills` | Remove AI tells from LinkedIn posts/comments: AI vocab density, reveal bridges, staccato, stack... |
 | [`skills-marketing-context`](../../library/alirezarezvani-claude-skills/skills/skills-marketing-context) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use at the start of any marketing project, or when ICP, positioning or brand voice are missing,... |
 | [`skills-melonjs-audio`](../../library/melonjs-melonjs/skills/skills-melonjs-audio) | ⚪ Reserve | `melonjs-melonjs` | Use this skill for sound and music in melonJS — loading audio, playing effects, background trac... |
 | [`skills-optimize-audio`](../../library/unity-technologies-skills/skills/skills-optimize-audio) | ⚪ Reserve | `unity-technologies-skills` | Optimizes audio memory, CPU cost, and playback quality through import settings and mixer config... |

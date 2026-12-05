@@ -210,6 +210,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link figma-use-slides"
   },
   {
+    "id": "figma-weave-workflows",
+    "name": "figma-weave-workflows",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "\"Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carries the DAG, handle-typing, node-choice and wiring rules those tools assume. NOT for running a built workflow, or for answering questions about what those tools do (weave_run_tool, weave_run_model, weave_list_tools).\"",
+    "path": "library/figma-mcp-server-guide/skills/figma-weave-workflows",
+    "activation_cmd": "python .agents/library/activate_skill.py activate figma-weave-workflows",
+    "link_cmd": "python .agents/library/activate_skill.py link figma-weave-workflows"
+  },
+  {
     "id": "generate-project-plan",
     "name": "generate-project-plan",
     "repository": "figma-mcp-server-guide",
@@ -230,6 +240,26 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-figma-3d-transforms"
   },
   {
+    "id": "skills-figma-code-workflows",
+    "name": "skills-figma-code-workflows",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews. Requires a specified Figma output, by type or intent, or a destination Figma file link/key. Running, clicking through, or interacting with the imported app in Figma specifies runnable code; Figma Code/Make names alone do not specify an output. Excludes Gallery publishing/sharing, new code components, local builds, and vague \u201cmake a code project\u201d requests.",
+    "path": "library/figma-mcp-server-guide/skills/skills-figma-code-workflows",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figma-code-workflows",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figma-code-workflows"
+  },
+  {
+    "id": "skills-figma-design-to-code",
+    "name": "skills-figma-design-to-code",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "\"**MANDATORY prerequisite** \u2014 you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, build, port, or code up a Figma design as code. Example prompts (not exhaustive) are 'implement this Figma design', 'build this screen from Figma', 'turn this Figma into code', 'design to code'. This skill provides critical instructions and steps to the agent on how to correctly implement Figma designs in code and must NOT be skipped.\"",
+    "path": "library/figma-mcp-server-guide/skills/skills-figma-design-to-code",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figma-design-to-code",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figma-design-to-code"
+  },
+  {
     "id": "skills-figma-generate-design",
     "name": "skills-figma-generate-design",
     "repository": "figma-mcp-server-guide",
@@ -238,6 +268,16 @@
     "path": "library/figma-mcp-server-guide/skills/skills-figma-generate-design",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-figma-generate-design",
     "link_cmd": "python .agents/library/activate_skill.py link skills-figma-generate-design"
+  },
+  {
+    "id": "skills-figma-generate-library",
+    "name": "skills-figma-generate-library",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "\"Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and variable bindings, set up theming (light/dark modes), document foundations, or reconcile gaps between code and Figma. Also use when the user asks to create or generate any component in Figma \u2014 even a single one \u2014 since components require proper variable foundations, variant states, and design token bindings to be production-quality. This skill teaches WHAT to build and in WHAT ORDER \u2014 it complements the `figma-use` skill which teaches HOW to call the Plugin API. Both skills should be loaded together.\"",
+    "path": "library/figma-mcp-server-guide/skills/skills-figma-generate-library",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figma-generate-library",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figma-generate-library"
   },
   {
     "id": "skills-figma-generative-plugins",
@@ -290,6 +330,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-figma-use"
   },
   {
+    "id": "skills-figma-use-figjam",
+    "name": "skills-figma-use-figjam",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "\"Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and adding, replacing, or generating images and vectors. Load it alongside `figma-use` when calling `use_figma` in FigJam.\"",
+    "path": "library/figma-mcp-server-guide/skills/skills-figma-use-figjam",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figma-use-figjam",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figma-use-figjam"
+  },
+  {
     "id": "skills-figma-use-motion",
     "name": "skills-figma-use-motion",
     "repository": "figma-mcp-server-guide",
@@ -318,6 +368,26 @@
     "path": "library/figma-mcp-server-guide/skills/skills-figquery-figma-3d-transforms",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-figquery-figma-3d-transforms",
     "link_cmd": "python .agents/library/activate_skill.py link skills-figquery-figma-3d-transforms"
+  },
+  {
+    "id": "skills-figquery-figma-code-workflows",
+    "name": "skills-figquery-figma-code-workflows",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews. Requires a specified Figma output, by type or intent, or a destination Figma file link/key. Running, clicking through, or interacting with the imported app in Figma specifies runnable code; Figma Code/Make names alone do not specify an output. Excludes Gallery publishing/sharing, new code components, local builds, and vague \u201cmake a code project\u201d requests.",
+    "path": "library/figma-mcp-server-guide/skills/skills-figquery-figma-code-workflows",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figquery-figma-code-workflows",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figquery-figma-code-workflows"
+  },
+  {
+    "id": "skills-figquery-figma-design-to-code",
+    "name": "skills-figquery-figma-design-to-code",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "\"**MANDATORY prerequisite** \u2014 you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, build, port, or code up a Figma design as code. Example prompts (not exhaustive) are 'implement this Figma design', 'build this screen from Figma', 'turn this Figma into code', 'design to code'. This skill provides critical instructions and steps to the agent on how to correctly implement Figma designs in code and must NOT be skipped.\"",
+    "path": "library/figma-mcp-server-guide/skills/skills-figquery-figma-design-to-code",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figquery-figma-design-to-code",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figquery-figma-design-to-code"
   },
   {
     "id": "skills-figquery-figma-generate-design",
@@ -388,6 +458,16 @@
     "path": "library/figma-mcp-server-guide/skills/skills-figquery-figma-use",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-figquery-figma-use",
     "link_cmd": "python .agents/library/activate_skill.py link skills-figquery-figma-use"
+  },
+  {
+    "id": "skills-figquery-figma-use-figjam",
+    "name": "skills-figquery-figma-use-figjam",
+    "repository": "figma-mcp-server-guide",
+    "category": "general",
+    "description": "\"Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and adding, replacing, or generating images and vectors. Load it alongside `figma-use` when calling `use_figma` in FigJam.\"",
+    "path": "library/figma-mcp-server-guide/skills/skills-figquery-figma-use-figjam",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-figquery-figma-use-figjam",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-figquery-figma-use-figjam"
   },
   {
     "id": "skills-figquery-figma-use-motion",

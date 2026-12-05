@@ -1,7 +1,7 @@
 # 📱 Mobile Development (iOS, Android, React Native)
 
 > **Category**: `mobile-ios-android`  
-> **Total Curated Skills**: 339 skills  
+> **Total Curated Skills**: 353 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -116,9 +116,11 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`device-performance-split`](../../library/irinabuht12-oss-marketing-skills/skills/device-performance-split) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Analyzes how your campaigns perform across mobile, desktop, and tablet. Identifies where device... |
 | [`devtools-android-cli`](../../library/android-skills/skills/devtools-android-cli) | ⚪ Reserve | `android-skills` | Provides instructions for installing and using the `android` CLI. The |
 | [`diagnose-android-overheating`](../../library/sickn33-agentic-awesome-skills/skills/diagnose-android-overheating) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat,... |
+| [`digital-credentials-credential-issuer`](../../library/android-skills/skills/digital-credentials-credential-issuer) | ⚪ Reserve | `android-skills` | Issue digital credentials to user holder wallets from an Android issuer |
 | [`display-glasses-with-jetpack-compose-glimmer`](../../library/android-skills/skills/display-glasses-with-jetpack-compose-glimmer) | ⚪ Reserve | `android-skills` | Provides guidelines for developing projected Android XR apps for display |
 | [`eas-observe`](../../library/expo-skills/skills/eas-observe) | ⚪ Reserve | `expo-skills` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsR... |
 | [`eas-update`](../../library/expo-skills/skills/eas-update) | ⚪ Reserve | `expo-skills` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates an... |
+| [`ebitengine-ebitengine-game`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/ebitengine-ebitengine-game) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, p... |
 | [`ebitengine-game`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/ebitengine-game) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, p... |
 | [`email-design`](../../library/101-skills-superpowers/skills/email-design) | ⚪ Reserve | `101-skills-superpowers` | Email marketing design with layout patterns, subject line formulas, and deliverability rules. C... |
 | [`examples-gamified-app`](../../library/feimacode-open-design-agent-kit/skills/examples-gamified-app) | ⚪ Reserve | `feimacode-open-design-agent-kit` | A multi-frame gamified mobile-app prototype — three phone frames on a dark showcase stage. Fram... |
@@ -192,6 +194,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`limrun-detox-testing`](../../library/limrun-inc-skills/skills/limrun-detox-testing) | ⚪ Reserve | `limrun-inc-skills` | Configure, run, or debug Detox on Limrun iOS simulators. Use when attaching the Limrun Detox ru... |
 | [`limrun-expo-development`](../../library/limrun-inc-skills/skills/limrun-expo-development) | ⚪ Reserve | `limrun-inc-skills` | Prepare and run Expo / React Native apps on Limrun with Expo dev-client iteration. Use when the... |
 | [`limrun-ios-simulator`](../../library/limrun-inc-skills/skills/limrun-ios-simulator) | ⚪ Reserve | `limrun-inc-skills` | Drive an app running on a Limrun cloud iOS simulator: launch, tap, type, read the accessibility... |
+| [`limrun-play-console`](../../library/limrun-inc-skills/skills/limrun-play-console) | ⚪ Reserve | `limrun-inc-skills` | Manage Google Play Console publishing with lim android play: check saved credentials, sign in t... |
 | [`limrun-xcode-bazel`](../../library/limrun-inc-skills/skills/limrun-xcode-bazel) | ⚪ Reserve | `limrun-inc-skills` | Legacy: build a Bazel iOS app with `lim xcode rbe` on a dedicated Xcode sandbox and install it ... |
 | [`liquid-glass-design`](../../library/affaan-m-ecc/skills/liquid-glass-design) | ⚪ Reserve | `affaan-m-ecc` | iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interacti... |
 | [`litert-litert-runtime`](../../library/android-skills/skills/litert-litert-runtime) | ⚪ Reserve | `android-skills` | Configures and implements LiteRT (.tflite) on-device inference on Android |
@@ -267,6 +270,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`scenario-unity-vfx`](../../library/scenario-labs-skills/skills/scenario-unity-vfx) | ⚪ Reserve | `scenario-labs-skills` | Use when making or fixing real-time VFX in Unity 6.3: explosions, fireballs, projectiles with m... |
 | [`scenario-unity-web`](../../library/scenario-labs-skills/skills/scenario-unity-web) | ⚪ Reserve | `scenario-labs-skills` | Use when a Unity 6.3 game must run in a browser: 'export to WebGL', Web build settings or Build... |
 | [`scenario-video-ads`](../../library/scenario-labs-skills/skills/scenario-video-ads) | ⚪ Reserve | `scenario-labs-skills` | Use when producing a video ad with Scenario from a product shot or brand assets: a mobile 9:16 ... |
+| [`seeker-connect`](../../library/solana-mobile-solana-mobile-skills/skills/seeker-connect) | ⚪ Reserve | `solana-mobile-solana-mobile-skills` | Connect a web, React Native, or Kotlin dapp to the Seeker device's built-in wallet with Seeker ... |
+| [`seeker-domains`](../../library/solana-mobile-solana-mobile-skills/skills/seeker-domains) | ⚪ Reserve | `solana-mobile-solana-mobile-skills` | Resolve and display .skr domain names in Solana mobile apps, in both directions between names a... |
 | [`sentry-cocoa-sdk`](../../library/getsentry-sentry-for-ai/skills/sentry-cocoa-sdk) | ⚪ Reserve | `getsentry-sentry-for-ai` | Full Sentry SDK setup for Apple platforms (iOS, macOS, tvOS, watchOS, visionOS). Use when asked... |
 | [`sentry-react-native-sdk`](../../library/getsentry-sentry-for-ai/skills/sentry-react-native-sdk) | ⚪ Reserve | `getsentry-sentry-for-ai` | Full Sentry SDK setup for React Native and Expo. Use when asked to "add Sentry to React Native"... |
 | [`serve-sim-apple-simulator`](../../library/reason-machines-trending-skills/skills/serve-sim-apple-simulator) | ⚪ Reserve | `reason-machines-trending-skills` | Host Apple iOS Simulators in the browser with MJPEG streaming, touch/gesture control, and AI ag... |
@@ -276,6 +281,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`shopify-theme-optimization`](../../library/nexscope-ai-ecommerce-skills/skills/shopify-theme-optimization) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | Theme speed and UX optimization — Core Web Vitals, Liquid code, image loading, mobile responsiv... |
 | [`skills`](../../library/android-skills/skills/skills) | ⚪ Reserve | `android-skills` | Migrates Android projects to Android Gradle Plugin 9 and updates the AGP DSL. |
 | [`skills-accessibility`](../../library/affaan-m-ecc/skills/skills-accessibility) | ⚪ Reserve | `affaan-m-ecc` | WCAG 2.2 レベル AA 標準を用いてインクルーシブなデジタルプロダクトを設計・実装・監査します。Web 用のセマンティック ARIA および Web・ネイティブプラットフォーム（iO... |
+| [`skills-ads-landing`](../../library/agricidaniel-claude-ads/skills/skills-ads-landing) | ⚪ Reserve | `agricidaniel-claude-ads` | Audit paid-ad landing pages for message match, mobile UX, forms, tracking, and conversion frict... |
+| [`skills-ads-snapchat`](../../library/agricidaniel-claude-ads/skills/skills-ads-snapchat) | ⚪ Reserve | `agricidaniel-claude-ads` | Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog formats, mobile crea... |
+| [`skills-anti-ui-slop`](../../library/uizze-uizze/skills/skills-anti-ui-slop) | ⚪ Reserve | `uizze-uizze` | Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to b... |
 | [`skills-antislop-layoutmobile`](../../library/miqdadbadjuber-anti-slop/skills/skills-antislop-layoutmobile) | ⚪ Reserve | `miqdadbadjuber-anti-slop` | Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to des... |
 | [`skills-app-store-optimization`](../../library/alirezarezvani-claude-skills/skills/skills-app-store-optimization) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for any App Store or Google Play listing, keyword, ranking or review question, before writi... |
 | [`skills-apple-hig-expert`](../../library/alirezarezvani-claude-skills/skills/skills-apple-hig-expert) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interf... |
@@ -288,6 +296,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-dart-flutter-patterns`](../../library/affaan-m-ecc/skills/skills-dart-flutter-patterns) | ⚪ Reserve | `affaan-m-ecc` | 本番環境対応のDartおよびFlutterパターンは、null安全性、不変状態、非同期構成、ウィジェットアーキテクチャ、人気のある状態管理フレームワーク（BLoC、Riverpod、Prov... |
 | [`skills-dart-setup-ffi-assets`](../../library/dart-lang-skills/skills/skills-dart-setup-ffi-assets) | ⚪ Reserve | `dart-lang-skills` | Guides agents in compiling and packaging C/C++ source code into dynamic or static libraries (Co... |
 | [`skills-dart-use-ffigen`](../../library/dart-lang-skills/skills/skills-dart-use-ffigen) | ⚪ Reserve | `dart-lang-skills` | Guide agents to use `package:ffigen` to automatically generate FFI bindings instead of writing ... |
+| [`skills-device-performance-split`](../../library/irinabuht12-oss-marketing-skills/skills/skills-device-performance-split) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Compares mobile, desktop and tablet performance per campaign on Google Ads and Meta from device... |
 | [`skills-eas-observe`](../../library/expo-skills/skills/skills-eas-observe) | ⚪ Reserve | `expo-skills` | Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsR... |
 | [`skills-eas-update`](../../library/expo-skills/skills/skills-eas-update) | ⚪ Reserve | `expo-skills` | Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates an... |
 | [`skills-expo-app-clip`](../../library/expo-skills/skills/skills-expo-app-clip) | ⚪ Reserve | `expo-skills` | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app... |
@@ -310,8 +319,10 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-kotlin-exposed-patterns`](../../library/affaan-m-ecc/skills/skills-kotlin-exposed-patterns) | ⚪ Reserve | `affaan-m-ecc` | JetBrains Exposed ORM パターン（DSL クエリ、DAO パターン、トランザクション、HikariCP 接続プーリング、Flyway マイグレーション、リポジトリパターン... |
 | [`skills-kotlin-ktor-patterns`](../../library/affaan-m-ecc/skills/skills-kotlin-ktor-patterns) | ⚪ Reserve | `affaan-m-ecc` | Ktor サーバーパターン（ルーティング DSL、プラグイン、認証、Koin DI、kotlinx.serialization、WebSocket、testApplication テストを含... |
 | [`skills-kotlin-patterns`](../../library/affaan-m-ecc/skills/skills-kotlin-patterns) | ⚪ Reserve | `affaan-m-ecc` | Patrones idiomáticos de Kotlin, buenas prácticas y convenciones para construir aplicaciones Kot... |
+| [`skills-limrun-detox-testing`](../../library/limrun-inc-skills/skills/skills-limrun-detox-testing) | ⚪ Reserve | `limrun-inc-skills` | Configure, run, or debug Detox on Limrun iOS simulators. Use when attaching the Limrun Detox ru... |
 | [`skills-limrun-expo-development`](../../library/limrun-inc-skills/skills/skills-limrun-expo-development) | ⚪ Reserve | `limrun-inc-skills` | Prepare and run Expo / React Native apps on Limrun with Expo dev-client iteration. Use when the... |
 | [`skills-limrun-ios-simulator`](../../library/limrun-inc-skills/skills/skills-limrun-ios-simulator) | ⚪ Reserve | `limrun-inc-skills` | Drive an app running on a Limrun cloud iOS simulator: launch, tap, type, read the accessibility... |
+| [`skills-limrun-xcode-bazel`](../../library/limrun-inc-skills/skills/skills-limrun-xcode-bazel) | ⚪ Reserve | `limrun-inc-skills` | Legacy: build a Bazel iOS app with `lim xcode rbe` on a dedicated Xcode sandbox and install it ... |
 | [`skills-melonjs-input`](../../library/melonjs-melonjs/skills/skills-melonjs-input) | ⚪ Reserve | `melonjs-melonjs` | Use this skill for keyboard, pointer, mouse, touch and gamepad input in melonJS. Covers the bin... |
 | [`skills-open-design-site-audit`](../../library/feimacode-open-design-agent-kit/skills/skills-open-design-site-audit) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Audit a live website with Open Design's own checks — contrast, tap targets, phone layout, large... |
 | [`skills-paywalls`](../../library/coreyhaines31-marketingskills/skills/skills-paywalls) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or h... |
@@ -321,6 +332,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-swift-protocol-di-testing`](../../library/affaan-m-ecc/skills/skills-swift-protocol-di-testing) | ⚪ Reserve | `affaan-m-ecc` | テスト可能なSwiftコードのためのプロトコルベースの依存性注入——焦点を絞ったプロトコルとSwift Testingを使用してファイルシステム、ネットワーク、外部APIをモックする。 |
 | [`skills-sxo`](../../library/nowork-studio-notfair-plugin/skills/skills-sxo) | ⚪ Reserve | `nowork-studio-notfair-plugin` | Search Experience Optimization (SXO), the bridge between SEO and UX/CRO. Audits the journey fro... |
 | [`skills-virtual-agent`](../../library/anthropics-knowledge-work/skills/skills-virtual-agent) | ⚪ Reserve | `anthropics-knowledge-work` | Reference skill for Zoom Virtual Agent. Use after routing to a virtual-agent workflow when impl... |
+| [`solana-mobile`](../../library/solana-mobile-solana-mobile-skills/skills/solana-mobile) | ⚪ Reserve | `solana-mobile-solana-mobile-skills` | Scaffold, configure, and troubleshoot Solana Mobile apps for Android using the solana-mobile CL... |
+| [`solana-mobile-publishing`](../../library/solana-mobile-solana-mobile-skills/skills/solana-mobile-publishing) | ⚪ Reserve | `solana-mobile-solana-mobile-skills` | Build, sign, and publish an Android APK to the Solana dApp Store with the dapp-store CLI. Use w... |
+| [`solana-mobile-wallet`](../../library/solana-mobile-solana-mobile-skills/skills/solana-mobile-wallet) | ⚪ Reserve | `solana-mobile-solana-mobile-skills` | Connect Solana wallets and sign or send transactions in React Native Expo apps using Mobile Wal... |
 | [`speech-recognition`](../../library/dpearson2699-swift-ios-skills/skills/speech-recognition) | ⚪ Reserve | `dpearson2699-swift-ios-skills` | Transcribe speech to text using Apple's Speech framework. Use when implementing live microphone... |
 | [`stitch-ui-design`](../../library/antigravity-awesome-skills/skills/stitch-ui-design) | ⚪ Reserve | `antigravity-awesome-skills` | Expert guide for creating effective prompts for Google Stitch AI UI design tool. Use when user ... |
 | [`swift`](../../library/mindrally-skills/skills/swift) | ⚪ Reserve | `mindrally-skills` | Expert in Swift and SwiftUI development for iOS, macOS, and Apple platforms |

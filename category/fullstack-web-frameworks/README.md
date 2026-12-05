@@ -1,7 +1,7 @@
 # 🌐 Fullstack Web Frameworks & Apps
 
 > **Category**: `fullstack-web-frameworks`  
-> **Total Curated Skills**: 66 skills  
+> **Total Curated Skills**: 70 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -32,6 +32,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`higgsfield-websites`](../../library/higgsfield-ai-skills/skills/higgsfield-websites) | ⚪ Reserve | `higgsfield-ai-skills` | Build, edit, and deploy full-stack websites, apps and games via the Higgsfield CLI (`higgsfield... |
 | [`hunt-nextjs`](../../library/elementalsouls-claude-bughunter/skills/hunt-nextjs) | ⚪ Reserve | `elementalsouls-claude-bughunter` | Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware... |
 | [`image-editing`](../../library/101-skills-superpowers/skills/image-editing) | ⚪ Reserve | `101-skills-superpowers` | Edit existing images with Bria, Reve and Phota via inference.sh CLI. Apps: Bria Eraser, Bria Ge... |
+| [`image-image-editing`](../../library/101-skills-superpowers/skills/image-image-editing) | ⚪ Reserve | `101-skills-superpowers` | Edit existing images with Bria, Reve and Phota via inference.sh CLI. Apps: Bria Eraser, Bria Ge... |
 | [`ink-app-builder`](../../library/android-skills/skills/ink-app-builder) | ⚪ Reserve | `android-skills` | Adds inking and freehand drawing capabilities to an Android app using |
 | [`ink-ink-app-builder`](../../library/android-skills/skills/ink-ink-app-builder) | ⚪ Reserve | `android-skills` | Adds inking and freehand drawing capabilities to an Android app using |
 | [`material-ui-nextjs`](../../library/mui-material-ui/skills/material-ui-nextjs) | ⚪ Reserve | `mui-material-ui` | Integrates Material UI with Next.js App and Pages routers using @mui/material-nextjs, Emotion c... |
@@ -53,7 +54,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`nextjs-server-action-recon`](../../library/seaxen-skills-backup/skills/nextjs-server-action-recon) | ⚪ Reserve | `seaxen-skills-backup` | Extract Next.js action IDs; replay proxied web trackers. |
 | [`nextjs-server-action-scraping`](../../library/seaxen-skills-backup/skills/nextjs-server-action-scraping) | ⚪ Reserve | `seaxen-skills-backup` | Script Next.js Server Action POST calls with no public API. |
 | [`nextjs-supabase-auth`](../../library/antigravity-awesome-skills/skills/nextjs-supabase-auth) | ⚪ Reserve | `antigravity-awesome-skills` | Expert integration of Supabase Auth with Next.js App Router Use when: supabase auth next, authe... |
-| [`openmotion-game`](../../library/nexu-io-openmotion/skills/openmotion-game) | ⚪ Reserve | `nexu-io-openmotion` | Build, remix, validate and locally publish playable browser games through the OpenMotion game t... |
+| [`opendesign`](../../library/nexu-io-opengame/skills/opendesign) | ⚪ Reserve | `nexu-io-opengame` | Unified OpenDesign creative workspace across 4 studios via the 15-tool opendesign_* MCP kernel:... |
+| [`opengame`](../../library/nexu-io-opengame/skills/opengame) | ⚪ Reserve | `nexu-io-opengame` | Build, remix, validate, playtest, and publish playable 2D, 3D, and 9:16 browser games with Open... |
+| [`openmotion-game`](../../library/nexu-io-opengame/skills/openmotion-game) | ⚪ Reserve | `nexu-io-opengame` | Find/preview game assets and build, remix, validate, and publish single-player browser games vi... |
 | [`pixelfx`](../../library/patch-gg-pixelfx/skills/pixelfx) | ⚪ Reserve | `patch-gg-pixelfx` | Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 re... |
 | [`react-native-patterns`](../../library/affaan-m-ecc/skills/react-native-patterns) | ⚪ Reserve | `affaan-m-ecc` | React Native and Expo app patterns — Expo Router navigation, state separation (server/client/ro... |
 | [`react-router-v7`](../../library/mindrally-skills/skills/react-router-v7) | ⚪ Reserve | `mindrally-skills` | React Router v7 framework mode conventions for route modules, data loaders, actions, and progre... |
@@ -73,6 +76,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-nextjs-developer`](../../library/jeffallan-claude-skills/skills/skills-nextjs-developer) | ⚪ Reserve | `jeffallan-claude-skills` | Use when building Next.js 14+ applications with App Router, server components, or server action... |
 | [`skills-nextjs-turbopack`](../../library/affaan-m-ecc/skills/skills-nextjs-turbopack) | ⚪ Reserve | `affaan-m-ecc` | Next.js 16+ y Turbopack — bundling incremental, caché en sistema de archivos, velocidad de desa... |
 | [`skills-pixelfx`](../../library/patch-gg-pixelfx/skills/skills-pixelfx) | ⚪ Reserve | `patch-gg-pixelfx` | Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 re... |
+| [`skills-react-vite-dashboard`](../../library/google-labs-code-stitch-skills/skills/skills-react-vite-dashboard) | ⚪ Reserve | `google-labs-code-stitch-skills` | Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible ... |
 | [`skills-remix`](../../library/builderio-skills/skills/skills-remix) | ⚪ Reserve | `builderio-skills` | Rebuild website effects in your repo or Design with exact behavior and original code. Use when ... |
 | [`sora`](../../library/davila7-claude-code-templates/skills/sora) | ⚪ Reserve | `davila7-claude-code-templates` | Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via Open... |
 | [`tanstack-query`](../../library/mindrally-skills/skills/tanstack-query) | ⚪ Reserve | `mindrally-skills` | Best practices for TanStack Query v5 (React Query) server state management, including query key... |

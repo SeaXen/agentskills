@@ -500,6 +500,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link no-comments"
   },
   {
+    "id": "no-prose",
+    "name": "no-prose",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "\"Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.\"",
+    "path": "library/cursor-plugins/skills/no-prose",
+    "activation_cmd": "python .agents/library/activate_skill.py activate no-prose",
+    "link_cmd": "python .agents/library/activate_skill.py link no-prose"
+  },
+  {
     "id": "orchestrate",
     "name": "orchestrate",
     "repository": "cursor-plugins",
@@ -840,6 +850,76 @@
     "link_cmd": "python .agents/library/activate_skill.py link recall"
   },
   {
+    "id": "recheck-config",
+    "name": "recheck-config",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "Use when you create or tune the recheck block and recheck/* presets in redocly.yaml for a project \u2014 choose presets, set severities from measured counts, add exceptions, adopt a baseline, and validate the result.",
+    "path": "library/cursor-plugins/skills/recheck-config",
+    "activation_cmd": "python .agents/library/activate_skill.py activate recheck-config",
+    "link_cmd": "python .agents/library/activate_skill.py link recheck-config"
+  },
+  {
+    "id": "recheck-lint",
+    "name": "recheck-lint",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "Use when you write or edit Markdown in a project whose redocly.yaml has a recheck block or a recheck/* preset in extends \u2014 run redocly recheck on the touched files before you commit them or hand them over, and fix what it finds.",
+    "path": "library/cursor-plugins/skills/recheck-lint",
+    "activation_cmd": "python .agents/library/activate_skill.py activate recheck-lint",
+    "link_cmd": "python .agents/library/activate_skill.py link recheck-lint"
+  },
+  {
+    "id": "redocly",
+    "name": "redocly",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": ">-",
+    "path": "library/cursor-plugins/skills/redocly",
+    "activation_cmd": "python .agents/library/activate_skill.py activate redocly",
+    "link_cmd": "python .agents/library/activate_skill.py link redocly"
+  },
+  {
+    "id": "redocly-api-docs",
+    "name": "redocly-api-docs",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": ">-",
+    "path": "library/cursor-plugins/skills/redocly-api-docs",
+    "activation_cmd": "python .agents/library/activate_skill.py activate redocly-api-docs",
+    "link_cmd": "python .agents/library/activate_skill.py link redocly-api-docs"
+  },
+  {
+    "id": "redocly-authoring",
+    "name": "redocly-authoring",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": ">-",
+    "path": "library/cursor-plugins/skills/redocly-authoring",
+    "activation_cmd": "python .agents/library/activate_skill.py activate redocly-authoring",
+    "link_cmd": "python .agents/library/activate_skill.py link redocly-authoring"
+  },
+  {
+    "id": "redocly-cli",
+    "name": "redocly-cli",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "Redocly CLI for OpenAPI, AsyncAPI, Arazzo, and Overlay descriptions, and for Markdown docs. Use when the user wants to lint, bundle, split, or join an API description, apply decorators or overlays, build or preview API docs, lint Markdown or prose with recheck, test a live API with respect or Arazzo, capture traffic or check drift, get stats or a score, generate a TypeScript client, document an MCP server in an OpenAPI description, push to the Redocly platform, clone a Redocly-hosted project and open its pull requests, or find the node type a rule or plugin should target.",
+    "path": "library/cursor-plugins/skills/redocly-cli",
+    "activation_cmd": "python .agents/library/activate_skill.py activate redocly-cli",
+    "link_cmd": "python .agents/library/activate_skill.py link redocly-cli"
+  },
+  {
+    "id": "redocly-lint-rules",
+    "name": "redocly-lint-rules",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "Implement a Redocly CLI lint rule in a user's redocly.yaml or custom plugin for an OpenAPI, AsyncAPI, or Arazzo description. Use when the user wants a convention enforced, asks for a configurable rule or a plugin rule, debugs a rule that never reports or gives false positives, or migrates rules from another linter such as Spectral.",
+    "path": "library/cursor-plugins/skills/redocly-lint-rules",
+    "activation_cmd": "python .agents/library/activate_skill.py activate redocly-lint-rules",
+    "link_cmd": "python .agents/library/activate_skill.py link redocly-lint-rules"
+  },
+  {
     "id": "reflect",
     "name": "reflect",
     "repository": "cursor-plugins",
@@ -908,6 +988,16 @@
     "path": "library/cursor-plugins/skills/run-smoke-tests",
     "activation_cmd": "python .agents/library/activate_skill.py activate run-smoke-tests",
     "link_cmd": "python .agents/library/activate_skill.py link run-smoke-tests"
+  },
+  {
+    "id": "safe-transactions",
+    "name": "safe-transactions",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "Prepare a Morpho transaction (vault deposit, withdraw or redeem, market supply, borrow, repay, collateral, refinance, claim rewards) with the morpho_prepare_* tools. Use whenever the user asks to deposit into or exit a vault, lend, borrow, repay, move collateral, refinance or claim rewards on Morpho.",
+    "path": "library/cursor-plugins/skills/safe-transactions",
+    "activation_cmd": "python .agents/library/activate_skill.py activate safe-transactions",
+    "link_cmd": "python .agents/library/activate_skill.py link safe-transactions"
   },
   {
     "id": "setup-benny",
@@ -1448,6 +1538,16 @@
     "path": "library/cursor-plugins/skills/skills-no-comments",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-no-comments",
     "link_cmd": "python .agents/library/activate_skill.py link skills-no-comments"
+  },
+  {
+    "id": "skills-no-prose",
+    "name": "skills-no-prose",
+    "repository": "cursor-plugins",
+    "category": "general",
+    "description": "\"Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.\"",
+    "path": "library/cursor-plugins/skills/skills-no-prose",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-no-prose",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-no-prose"
   },
   {
     "id": "skills-orchestrate",

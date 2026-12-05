@@ -1,7 +1,7 @@
 # 🚀 Productivity, Slack, Notion & Linear
 
 > **Category**: `productivity-workspace-tools`  
-> **Total Curated Skills**: 355 skills  
+> **Total Curated Skills**: 361 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -205,6 +205,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`notion-meeting-prep`](../../library/makenotion-notion-cookbook/skills/notion-meeting-prep) | ⚪ Reserve | `makenotion-notion-cookbook` | Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and rele... |
 | [`notion-organize-my-semester`](../../library/makenotion-notion-cookbook/skills/notion-organize-my-semester) | ⚪ Reserve | `makenotion-notion-cookbook` | Organize a semester in Notion from course notes, syllabi, assignments, and chat context. Use wh... |
 | [`notion-plan-marketing-campaigns`](../../library/makenotion-notion-cookbook/skills/notion-plan-marketing-campaigns) | ⚪ Reserve | `makenotion-notion-cookbook` | Organize campaign briefs, content ideas, and production work in Notion. Use when planning a mar... |
+| [`notion-planner`](../../library/makenotion-notion-cookbook/skills/notion-planner) | ⚪ Reserve | `makenotion-notion-cookbook` | Guides people from a multi-step goal to a working Notion plan, recommending a setup and buildin... |
 | [`notion-research-documentation`](../../library/composio-community-awesome-codex-skills/skills/notion-research-documentation) | ⚪ Reserve | `composio-community-awesome-codex-skills` | Research across Notion and synthesize into structured documentation; use when gathering info fr... |
 | [`notion-set-up-my-project`](../../library/makenotion-notion-cookbook/skills/notion-set-up-my-project) | ⚪ Reserve | `makenotion-notion-cookbook` | Create a useful initial Notion project home with tasks, docs, and meeting notes, then work with... |
 | [`notion-setup`](../../library/makenotion-notion-cookbook/skills/notion-setup) | ⚪ Reserve | `makenotion-notion-cookbook` | A guided setup flow to get the most out of Notion that is recommended for all users who install... |
@@ -222,6 +223,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`persona-exec-assistant`](../../library/googleworkspace-cli/skills/persona-exec-assistant) | ⚪ Reserve | `googleworkspace-cli` | Manage an executive's schedule, inbox, and communications. |
 | [`persona-project-manager`](../../library/googleworkspace-cli/skills/persona-project-manager) | ⚪ Reserve | `googleworkspace-cli` | Coordinate projects — track tasks, schedule meetings, and share docs. |
 | [`phantom-ai-coworker`](../../library/reason-machines-trending-skills/skills/phantom-ai-coworker) | ⚪ Reserve | `reason-machines-trending-skills` | AI co-worker agent with its own computer, persistent memory, self-evolution, MCP server, and Sl... |
+| [`plan-and-track-work`](../../library/makenotion-notion-cookbook/skills/plan-and-track-work) | ⚪ Reserve | `makenotion-notion-cookbook` | Guides people from a multi-step goal to a working Notion plan, recommending a setup and buildin... |
 | [`plan-marketing-campaigns`](../../library/makenotion-notion-cookbook/skills/plan-marketing-campaigns) | ⚪ Reserve | `makenotion-notion-cookbook` | Organize campaign briefs, content ideas, and production work in Notion. Use when planning a mar... |
 | [`process-letter`](../../library/anthropics-financial-services/skills/process-letter) | ⚪ Reserve | `anthropics-financial-services` | Draft process letters and bid instructions for sell-side M&A processes. Covers initial indicati... |
 | [`professional-communication`](../../library/davila7-claude-code-templates/skills/professional-communication) | ⚪ Reserve | `davila7-claude-code-templates` | Guide technical communication for software developers. Covers email structure, team messaging e... |
@@ -275,11 +277,14 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-build-agent`](../../library/anthropics-knowledge-work/skills/skills-build-agent) | ⚪ Reserve | `anthropics-knowledge-work` | Turns a task the owner keeps doing by hand into a named, reusable skill they can trigger by nam... |
 | [`skills-channel-publish`](../../library/yikart-aitoearn/skills/skills-channel-publish) | ⚪ Reserve | `yikart-aitoearn` | Publish content to the user's bound Channel Accounts, schedule or change Publish At, cancel an ... |
 | [`skills-chief-of-staff`](../../library/alirezarezvani-claude-skills/skills/skills-chief-of-staff) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when a founder question needs routing to the right C-suite advisor, or a cross-functional d... |
+| [`skills-client-report-narratives`](../../library/irinabuht12-oss-marketing-skills/skills/skills-client-report-narratives) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Writes the client-facing summary paragraph for a Google Ads and Meta report from the period's r... |
 | [`skills-close-management`](../../library/anthropics-knowledge-work/skills/skills-close-management) | ⚪ Reserve | `anthropics-knowledge-work` | Manage the month-end close process with task sequencing, dependencies, and status tracking. Use... |
 | [`skills-community-marketing`](../../library/coreyhaines31-marketingskills/skills/skills-community-marketing) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants to build or grow an online community, or asks whether a community is worth ... |
 | [`skills-confluence-expert`](../../library/alirezarezvani-claude-skills/skills/skills-confluence-expert) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when building or restructuring a Confluence space: page hierarchy, permissions, templates, ... |
 | [`skills-custom-blocks`](../../library/makenotion-notion-cookbook/skills/skills-custom-blocks) | ⚪ Reserve | `makenotion-notion-cookbook` | Build interactive browser custom blocks declared by a Notion App. |
+| [`skills-day-hour-performance-breakdown`](../../library/irinabuht12-oss-marketing-skills/skills/skills-day-hour-performance-breakdown) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Finds the days of week and hours of day where Google Ads and Meta convert well or badly, from d... |
 | [`skills-decision-logger`](../../library/alirezarezvani-claude-skills/skills/skills-decision-logger) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when logging a decision after a board meeting, reviewing past decisions or checking overdue... |
+| [`skills-devrel-content-calendar`](../../library/samber-developer-relations-skills/skills/skills-devrel-content-calendar) | ⚪ Reserve | `samber-developer-relations-skills` | Plans a quarter of developer-relations content as a dated slot plan with named owners and revie... |
 | [`skills-dossier`](../../library/alirezarezvani-claude-skills/skills/skills-dossier) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for diligence or meeting prep on a specific company, person or organization ('prep me for a... |
 | [`skills-education-cloud-academic-calendar-generate`](../../library/forcedotcom-sf-skills/skills/skills-education-cloud-academic-calendar-generate) | ⚪ Reserve | `forcedotcom-sf-skills` | Use this skill to set up, create, or generate an academic calendar for Education Cloud orgs. Cr... |
 | [`skills-exec-briefing-memo`](../../library/feimacode-open-design-agent-kit/skills/skills-exec-briefing-memo) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Decision needed + recommendation + evidence + tradeoffs, 把复杂材料压成可拍板的一页 |
@@ -323,6 +328,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-triage-issue-reports`](../../library/backnotprop-pstack/skills/skills-triage-issue-reports) | ⚪ Reserve | `backnotprop-pstack` | Triage Slack issue reports with one thread-only verdict, evidence review, cause-aware routing, ... |
 | [`skills-wecomcli-calendar`](../../library/wecomteam-wecom-cli/skills/skills-wecomcli-calendar) | ⚪ Reserve | `wecomteam-wecom-cli` | 企业微信日程管理。当用户需要预约日程、预订会议室、查看/更新/取消日程或查忙闲时触发。本技能负责『日程』——即不含在线会议链接的安排（也涵盖纯线下面对面碰头）；若用户要的是『在线会议』（含会... |
 | [`skills-wecomcli-meeting`](../../library/wecomteam-wecom-cli/skills/skills-wecomcli-meeting) | ⚪ Reserve | `wecomteam-wecom-cli` | 企业微信会议管理。本技能负责『在线会议』——即含在线会议链接（含会议号/入会链接、可远程或视频参会）的会议的创建、查询、搜索、获取详情（含会议信息、纪要、待办）、查询会议转写原文（逐字发言记... |
+| [`skills-weekly-account-summary`](../../library/irinabuht12-oss-marketing-skills/skills/skills-weekly-account-summary) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Writes the internal Monday briefing for the people running Google Ads and Meta accounts, from l... |
 | [`skills-weekly-prep-brief`](../../library/anthropics-knowledge-work/skills/skills-weekly-prep-brief) | ⚪ Reserve | `anthropics-knowledge-work` | Generate a comprehensive weekly briefing for all external calls in the next 7 days. Triggers on... |
 | [`skills-wiki-narrate`](../../library/ar9av-obsidian-wiki/skills/skills-wiki-narrate) | ⚪ Reserve | `ar9av-obsidian-wiki` | Turn a wiki topic into a cited Markdown briefing, plain-language explanation, or progressive le... |
 | [`skills-workflow`](../../library/makenotion-notion-cookbook/skills/skills-workflow) | ⚪ Reserve | `makenotion-notion-cookbook` | Build or review Notion App workflows for typed triggers, durable replay-safe steps, and idempot... |

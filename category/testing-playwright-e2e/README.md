@@ -1,7 +1,7 @@
 # 🎭 Playwright & Browser Automation
 
 > **Category**: `testing-playwright-e2e`  
-> **Total Curated Skills**: 200 skills  
+> **Total Curated Skills**: 208 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -84,6 +84,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`ghidra-reverse`](../../library/sickn33-agentic-awesome-skills/skills/ghidra-reverse) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, s... |
 | [`go-playwright`](../../library/antigravity-awesome-skills/skills/go-playwright) | ⚪ Reserve | `antigravity-awesome-skills` | Expert capability for robust, stealthy, and efficient browser automation using Playwright Go. |
 | [`godot-3d-essentials`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-3d-essentials) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), Stan... |
+| [`godot-godot-3d-essentials`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-godot-3d-essentials) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), Stan... |
+| [`godot-godot-multiplayer`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-godot-multiplayer) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner an... |
+| [`godot-godot-shaders`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-godot-shaders) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, buil... |
 | [`godot-multiplayer`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-multiplayer) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner an... |
 | [`godot-shaders`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-shaders) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, buil... |
 | [`godot-testing`](../../library/affaan-m-ecc/skills/godot-testing) | ⚪ Reserve | `affaan-m-ecc` | Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT sui... |
@@ -108,6 +111,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`linkedin-jobs-search`](../../library/browser-act-skills/skills/linkedin-jobs-search) | ⚪ Reserve | `browser-act-skills` | Search LinkedIn job listings and extract full job details. Supports filtering by work type (rem... |
 | [`llm-public-opinion-analytics-assistant`](../../library/reason-machines-data-skills/skills/llm-public-opinion-analytics-assistant) | ⚪ Reserve | `reason-machines-data-skills` | Multi-platform hot search crawler and LLM-powered public opinion analysis system with clusterin... |
 | [`mashup-mods`](../../library/rehan-remade-universal-modder/skills/mashup-mods) | ⚪ Reserve | `rehan-remade-universal-modder` | Build cross-game mashups and total conversions, the "Minecraft inside Elden Ring" or "skateboar... |
+| [`method-bmad-retrospective`](../../library/bmad-code-org-bmad-method/skills/method-bmad-retrospective) | ⚪ Reserve | `bmad-code-org-bmad-method` | Review a finished epic folder in the ticket tree against the evidence it left behind — the epic... |
 | [`migrate`](../../library/alirezarezvani-claude-skills/skills/migrate) | ⚪ Reserve | `alirezarezvani-claude-skills` | Migrate from Cypress or Selenium to Playwright. Use when user mentions "cypress", "selenium", "... |
 | [`momentic-mobile-test`](../../library/momentic-ai-skills/skills/momentic-mobile-test) | ⚪ Reserve | `momentic-ai-skills` | Create, run, and maintain Momentic mobile E2E tests and modules for Android and iOS. Use Moment... |
 | [`momentic-test`](../../library/momentic-ai-skills/skills/momentic-test) | ⚪ Reserve | `momentic-ai-skills` | Create, run, and maintain Momentic browser E2E tests and modules stored as *.test.yaml and *.mo... |
@@ -115,6 +119,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`om-integration-tests`](../../library/open-mercato-skills/skills/om-integration-tests) | ⚪ Reserve | `open-mercato-skills` | Run and create integration/E2E tests by exploring the live app with the configured browser prov... |
 | [`open-source`](../../library/browser-use-skills/skills/open-source) | ⚪ Reserve | `browser-use-skills` | Documentation reference for writing Python code using the browser-use open-source library. Use ... |
 | [`opengame-agentic-game-creation`](../../library/reason-machines-trending-skills/skills/opengame-agentic-game-creation) | ⚪ Reserve | `reason-machines-trending-skills` | OpenGame is an open-source agentic framework for end-to-end web game creation from a single tex... |
+| [`other-engines-pygame-core`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines-pygame-core) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw... |
 | [`playwright-automation`](../../library/majiayu000-spellbook/skills/playwright-automation) | ⚪ Reserve | `majiayu000-spellbook` | Browser automation and testing with Playwright. Use when testing web applications, automating b... |
 | [`playwright-automation-fill-in-form`](../../library/github-awesome-copilot/skills/playwright-automation-fill-in-form) | ⚪ Reserve | `github-awesome-copilot` | Automate filling in a form using Playwright MCP |
 | [`playwright-cli`](../../skills/playwright-cli) | 🟢 Active | `active` | Automate browser interactions, test web pages and work with Playwright tests. |
@@ -157,6 +162,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-browserstack`](../../library/alirezarezvani-claude-skills/skills/skills-browserstack) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when running Playwright tests on BrowserStack or across a browser matrix ('browserstack', '... |
 | [`skills-clerk-testing`](../../library/clerk-skills/skills/skills-clerk-testing) | ⚪ Reserve | `clerk-skills` | E2E testing for Clerk apps. Use with Playwright or Cypress for auth flow |
 | [`skills-cloud`](../../library/browser-use-skills/skills/skills-cloud) | ⚪ Reserve | `browser-use-skills` | Documentation reference for using Browser Use Cloud — the hosted API and SDK for browser automa... |
+| [`skills-e2e-seo-assistant`](../../library/irinabuht12-oss-marketing-skills/skills/skills-e2e-seo-assistant) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Runs a full SEO pass on one site from Search Console, a crawl export |
 | [`skills-fix`](../../library/alirezarezvani-claude-skills/skills/skills-fix) | ⚪ Reserve | `alirezarezvani-claude-skills` | Diagnose and fix a failing or flaky Playwright test. Use whenever a test fails, passes only som... |
 | [`skills-migrate`](../../library/alirezarezvani-claude-skills/skills/skills-migrate) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests',... |
 | [`skills-momentic-mobile-test`](../../library/momentic-ai-skills/skills/skills-momentic-mobile-test) | ⚪ Reserve | `momentic-ai-skills` | Create, run, and maintain Momentic mobile E2E tests and modules for Android and iOS. |
@@ -173,6 +179,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-report`](../../library/alirezarezvani-claude-skills/skills/skills-report) | ⚪ Reserve | `alirezarezvani-claude-skills` | Summarize Playwright results. Use whenever the user asks how tests went, for a test report or s... |
 | [`skills-run-smoke-tests`](../../library/cursor-plugins/skills/skills-run-smoke-tests) | ⚪ Reserve | `cursor-plugins` | Run Playwright smoke tests, debug failures, and verify fixes |
 | [`skills-seo-geo`](../../library/agricidaniel-claude-seo/skills/skills-seo-geo) | ⚪ Reserve | `agricidaniel-claude-seo` | Audit and improve content for AI Overviews and answer engines, including citability, entity cla... |
+| [`skills-seo-shopify`](../../library/agricidaniel-claude-seo/skills/skills-seo-shopify) | ⚪ Reserve | `agricidaniel-claude-seo` | Uncapped, sitemap-complete crawl of a Shopify storefront using the merchant's Crawler Access si... |
 | [`skills-service-de-channel-routing-configure`](../../library/forcedotcom-sf-skills/skills/skills-service-de-channel-routing-configure) | ⚪ Reserve | `forcedotcom-sf-skills` | Configure routing on a newly-inserted Enhanced `MessagingChannel` so activation will accept it.... |
 | [`skills-service-de-headless-channel-configure`](../../library/forcedotcom-sf-skills/skills/skills-service-de-headless-channel-configure) | ⚪ Reserve | `forcedotcom-sf-skills` | Top-level orchestrator: given a messaging channel type and its inputs, produces an activated En... |
 | [`skills-tdd-workflow`](../../library/affaan-m-ecc/skills/skills-tdd-workflow) | ⚪ Reserve | `affaan-m-ecc` | Usar este skill al escribir nuevas funcionalidades, corregir bugs o refactorizar código. Aplica... |
@@ -200,6 +207,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`ui-demo`](../../library/affaan-m-ecc/skills/ui-demo) | ⚪ Reserve | `affaan-m-ecc` | Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkt... |
 | [`ui-screenshots`](../../library/github-awesome-copilot/skills/ui-screenshots) | ⚪ Reserve | `github-awesome-copilot` | Capture screenshots of web apps during development using Playwright and PIL. Supports full-page... |
 | [`unity-build-pipeline`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-build-pipeline) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with ... |
+| [`unity-unity-build-pipeline`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-unity-build-pipeline) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with ... |
 | [`video-platforms-tiktok-hashtag-videos`](../../library/browser-act-skills/skills/video-platforms-tiktok-hashtag-videos) | ⚪ Reserve | `browser-act-skills` | TikTok hashtag video scraper: input a hashtag name → output paginated video list with full meta... |
 | [`video-platforms-tiktok-profile-videos`](../../library/browser-act-skills/skills/video-platforms-tiktok-profile-videos) | ⚪ Reserve | `browser-act-skills` | TikTok user profile video scraper: input a TikTok username → output the user's profile info plu... |
 | [`video-platforms-tiktok-search-videos`](../../library/browser-act-skills/skills/video-platforms-tiktok-search-videos) | ⚪ Reserve | `browser-act-skills` | TikTok keyword search video scraper: input search keyword → output paginated video list with fu... |

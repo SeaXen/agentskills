@@ -21,13 +21,14 @@
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/VWKggJfHFR)
 
 <a href="https://trendshift.io/repositories/137042?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-137042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/137042/daily?language=JavaScript" alt="Trendshift Daily Trending" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/137042?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-137042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/137042/weekly?language=JavaScript" alt="miqdadbadjuber%2Fanti-slop | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/137042?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-137042" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/137042/monthly?language=JavaScript" alt="Trendshift Monthly Trending" width="250" height="55"/></a>
 
 </div>
 
 ---
 
-**antislop** is a rulebook an AI coding agent reads every session. It stops generic UI, text, and AI-shaped code, and it is a filter, not a style guide: no colors, fonts, or layouts prescribed, direction stays yours. Inside are 40 rules in three tiers, a Liveliness Toolkit, a mandatory PASS/FAIL report, and six skills that load only when a task needs them. It cannot invent direction, so DESIGN.md supplies that, and antislop never beautifies on its own.
+**antislop** is a rulebook an AI coding agent reads when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. It stops generic UI, text, and AI-shaped code, and it is a filter, not a style guide: no colors, fonts, or layouts prescribed, direction stays yours. Inside are 40 rules in three tiers, a Liveliness Toolkit, a mandatory PASS/FAIL report, and seven skills that load only when a task needs them. It cannot invent direction, so DESIGN.md supplies that, and antislop never beautifies on its own.
 
 ## Before and after
 
@@ -48,6 +49,11 @@ The two partial states are worth seeing, because each one shows why the other ha
 |:--|:--|
 | <a href="assets/compare/ui/w-antislop.webp"><img src="assets/compare/ui/w-antislop.webp" alt="Partial result: antislop with no design direction, a plain dark layout with the invented numbers removed" width="100%"></a> | <a href="assets/compare/ui/w-design.webp"><img src="assets/compare/ui/w-design.webp" alt="Partial result: DESIGN.md with no filter, a photographic hero with stat cards still reading 10,000% ROI Synergy Multiplier" width="100%"></a> |
 | The slop is gone, but so is the direction. That is why antislop needs a `DESIGN.md`. | The direction is there, but honestly it is still far from good: the slop still shows. |
+
+<br>
+
+<details>
+<summary>Click here for the other before and after examples</summary>
 
 ### Copywriting
 
@@ -73,7 +79,7 @@ With /antislop-code. One file, run twice.
 
 <a href="assets/compare/code/before-after.png"><img src="assets/compare/code/before-after.png" alt="Side by side: before, Python with box-drawing section banners, emoji, and a comment restating every constant; after, the same code with the banners and emoji gone and one comment left where it says something" width="100%"></a>
 
-Every image here opens full size if you click it.
+</details>
 
 ## Install
 
@@ -194,7 +200,7 @@ pi install git:github.com/miqdadbadjuber/anti-slop
 
 antislop ships no Qwen extension manifest, so Qwen Code uses the installer or the skills directory. The installer writes `.qwen/skills/` in a project and the shared `~/.agents/skills/` for a global install, and its session pointer goes into `QWEN.md`, which Qwen loads beside `AGENTS.md`.
 
-Qwen reads the `allowedTools` frontmatter field and ignores an `allowed-tools` field written for another agent, so the shipped field stays inert there. The skills are plain prose and need no adaptation.
+Qwen reads the `allowedTools` frontmatter field and ignores an `allowed-tools` field written for another agent, so the shipped field stays inert there. The markdown skills need no adaptation, and the local Python helpers in `antislop-human` and `antislop-pixel` run as ordinary scripts.
 
 ### The single file
 
@@ -208,18 +214,19 @@ curl -o antislop.md https://raw.githubusercontent.com/miqdadbadjuber/anti-slop/m
 
 | Skill | Covers | Pick it for |
 |-------|--------|-------------|
-| antislop | The core filter: rules, tiers, the Delivery Gate, liveliness | Everything. Always loaded |
+| antislop | The core filter: rules, tiers, the Delivery Gate, liveliness | Everything on UI, copy, and code comments |
 | antislop-ui | Layout, color, components, decoration, motion, structure, performance | UI and visual work |
 | antislop-copywriting | Headlines, CTAs, tone, fake stats, anti-AI writing, markdown hygiene | Copy and text |
 | antislop-human | Contrast, keyboard, focus, states, interaction affordances | Accessibility |
 | antislop-layoutmobile | Reflow across screen widths, breakpoints, grids, overflow, tap targets | Responsive work |
 | antislop-code | AI-slop comments: which to remove, which to keep | Comment cleanup |
+| antislop-pixel | Reference measurement: screenshot, link, or recording into HTML and CSS, or a measured `design.md` | Pixel clones and design specs |
 
 Install one, several, or the core alone.
 
 ## Usage modes
 
-antislop runs one of two ways, and by default the agent asks which at the start of every session.
+antislop runs one of two ways, and by default the agent asks which on the first UI, web, or copy task in a session.
 
 - **During** guides the work while it is built, and closes with the Delivery Gate report.
 - **After** audits work that already exists: a numbered findings list, you approve what to fix, then a follow-up report.
@@ -255,10 +262,11 @@ A folder that goes deeper into one concern, holding a `SKILL.md` with its rules.
 
 ## Roadmap
 
-**v3.2.32** adds Qwen Code to the installer:
+**v4.0.2** keeps antislop on UI work and joins it with `antislop-pixel`:
 
-- **Shared folder.** Qwen Code reads `.agents/skills` at both scopes, the folder Antigravity, Copilot, Kimi Code, Amp, DeepSeek Harness, Muse Code, and Kilo Code already share.
-- **A folder of its own.** Qwen Code reads `.qwen/skills/` in a project, and its session pointer goes into `QWEN.md`, which it loads beside `AGENTS.md`.
+- **Scoped core.** The rules load for UI, web pages, and user-facing copy only. Backend, data, infrastructure, and test-only tasks stay untouched, and the mode question appears on the first UI task of a session instead of every session.
+- **Direction first.** `antislop-ui` asks once for a `DESIGN.md` or a reference. If the user provides one and agrees, `antislop-pixel` builds a new page or section, or extracts a `design.md` for a redesign. If the user declines, the result stays a draft without direction under R-37.
+- **URL renders.** `render.py` now accepts `http(s)` and `file://` URLs as given, while local paths and query strings still resolve on disk.
 
 Every earlier release, and what comes next, is in [ROADMAP.md](ROADMAP.md).
 

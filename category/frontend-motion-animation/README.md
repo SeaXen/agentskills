@@ -1,7 +1,7 @@
 # ✨ UI Motion, Animations & Polish
 
 > **Category**: `frontend-motion-animation`  
-> **Total Curated Skills**: 424 skills  
+> **Total Curated Skills**: 432 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -109,6 +109,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`developer-first-gtm`](../../library/samber-developer-relations-skills/skills/developer-first-gtm) | ⚪ Reserve | `samber-developer-relations-skills` | Designs the go-to-market motion for a developer-facing product - bottom-up self-serve adoption,... |
 | [`devrel-competitor-analysis`](../../library/samber-developer-relations-skills/skills/devrel-competitor-analysis) | ⚪ Reserve | `samber-developer-relations-skills` | Benchmarks a competitor's developer relations motion from publicly observable signals - documen... |
 | [`directing-stickman-videos`](../../library/kaomei-stickman-video-director/skills/directing-stickman-videos) | ⚪ Reserve | `kaomei-stickman-video-director` | Turn topics, requirements, articles or scripts into stickman videos. Director mode creates appr... |
+| [`disciplines-create-game-assets`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines-create-game-assets) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel ar... |
 | [`dx-devops-request-status`](../../library/forcedotcom-sf-skills/skills/dx-devops-request-status) | ⚪ Reserve | `forcedotcom-sf-skills` | Use this skill to poll the status of an asynchronous DevOps Center request — a promotion or dep... |
 | [`edit-video`](../../library/nateherkai-herk-edit-kit/skills/edit-video) | ⚪ Reserve | `nateherkai-herk-edit-kit` | Edit a raw talking-head video through transcription, silence trimming, mistake review, visual s... |
 | [`editing-videos`](../../library/yikart-aitoearn/skills/editing-videos) | ⚪ Reserve | `yikart-aitoearn` | Video editing using Volcengine Track structure. Supports cutting, trimming, adding text, sticke... |
@@ -150,6 +151,8 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`godot-2d-movement`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-2d-movement) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction m... |
 | [`godot-animation`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-animation) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and c... |
 | [`godot-export`](../../library/arjun988-blender-skills/skills/godot-export) | ⚪ Reserve | `arjun988-blender-skills` | Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips,... |
+| [`godot-godot-2d-movement`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-godot-2d-movement) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction m... |
+| [`godot-godot-animation`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/godot-godot-animation) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and c... |
 | [`gooey-blob-system`](../../library/mengto-skills/skills/gooey-blob-system) | ⚪ Reserve | `mengto-skills` | Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid fo... |
 | [`gpt-taste`](../../library/sickn33-agentic-awesome-skills/skills/gpt-taste) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typog... |
 | [`gpt-tasteskill`](../../library/feimacode-open-design-agent-kit/skills/gpt-tasteskill) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layo... |
@@ -270,6 +273,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`retopology`](../../library/arjun988-blender-skills/skills/retopology) | ⚪ Reserve | `arjun988-blender-skills` | Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loop... |
 | [`review-animations`](../../library/emilkowalski-skills/skills/review-animations) | ⚪ Reserve | `emilkowalski-skills` | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design ... |
 | [`rigging`](../../library/arjun988-blender-skills/skills/rigging) | ⚪ Reserve | `arjun988-blender-skills` | Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical r... |
+| [`roblox-animation-vfx`](../../library/tabooharmony-roblox-brain/skills/roblox-animation-vfx) | ⚪ Reserve | `tabooharmony-roblox-brain` | Use when building, fixing or reviewing Roblox animation playback and effects: Animator, priorit... |
 | [`runway`](../../library/101-skills-superpowers/skills/runway) | ⚪ Reserve | `101-skills-superpowers` | Generate and transform video and images with Runway models via inference.sh CLI. Models: Gen-4.... |
 | [`sales-kickoff`](../../library/mbfinotti-sales-skills/skills/sales-kickoff) | ⚪ Reserve | `mbfinotti-sales-skills` | Before starting any sales project, and before answering a sales request that spans more than on... |
 | [`sales-motion`](../../library/mbfinotti-sales-skills/skills/sales-motion) | ⚪ Reserve | `mbfinotti-sales-skills` | Chooses and designs the company-level sales motion at VP Sales / CRO altitude - product-led gro... |
@@ -375,6 +379,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-popups`](../../library/coreyhaines31-marketingskills/skills/skills-popups) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, o... |
 | [`skills-prototype`](../../library/emilkowalski-skills/skills/skills-prototype) | ⚪ Reserve | `emilkowalski-skills` | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visua... |
 | [`skills-react-native-expert`](../../library/jeffallan-claude-skills/skills/skills-react-native-expert) | ⚪ Reserve | `jeffallan-claude-skills` | Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Im... |
+| [`skills-remotion`](../../library/google-labs-code-stitch-skills/skills/skills-remotion) | ⚪ Reserve | `google-labs-code-stitch-skills` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zoomin... |
 | [`skills-remotion-maps`](../../library/remotion-dev-skills/skills/skills-remotion-maps) | ⚪ Reserve | `remotion-dev-skills` | Remotion Map animation knowledge |
 | [`skills-remotion-markup`](../../library/remotion-dev-skills/skills/skills-remotion-markup) | ⚪ Reserve | `remotion-dev-skills` | Content, animation and effects best practices |
 | [`skills-remove-animations`](../../library/emilkowalski-skills/skills/skills-remove-animations) | ⚪ Reserve | `emilkowalski-skills` | Find the animations an interface doesn't need and remove them — motion on keyboard actions, hig... |
@@ -417,6 +422,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`ui-toolkit-web`](../../library/zoom-ui-toolkit-web/skills/ui-toolkit-web) | ⚪ Reserve | `zoom-ui-toolkit-web` | Reference skill for Zoom Video SDK UI Toolkit. Use after routing to a web video workflow when y... |
 | [`ui-ux-pro-max`](../../skills/ui-ux-pro-max) | 🟢 Active | `active` | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designin... |
 | [`unity-animation`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-animation) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend tr... |
+| [`unity-unity-animation`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unity-unity-animation) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend tr... |
 | [`vercel-react-view-transitions`](../../library/sickn33-agentic-awesome-skills/skills/vercel-react-view-transitions) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Guide React and Next.js view transitions, shared element animations, route transitions, transit... |
 | [`vibeship-spawner`](../../library/vibeforge1111-vibeship-spawner-skills/skills/vibeship-spawner) | ⚪ Reserve | `vibeforge1111-vibeship-spawner-skills` | Specialist Spawner Skills: 3D web experience, scroll experience, Plaid fintech, etc. |
 | [`video-ai-video-generation`](../../library/101-skills-superpowers/skills/video-ai-video-generation) | ⚪ Reserve | `101-skills-superpowers` | Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models v... |
@@ -429,8 +435,10 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`video-storyboard-creation`](../../library/101-skills-superpowers/skills/video-storyboard-creation) | ⚪ Reserve | `101-skills-superpowers` | Film and video storyboarding with shot vocabulary, continuity rules, and panel layout. Covers s... |
 | [`video-storytelling`](../../library/nateherkai-herk-edit-kit/skills/video-storytelling) | ⚪ Reserve | `nateherkai-herk-edit-kit` | Design and build the visual layer of a long-form talking-head video as one persistent world the... |
 | [`video-to-superprompt`](../../library/mengto-skills/skills/video-to-superprompt) | ⚪ Reserve | `mengto-skills` | Turn a reference video into a super detailed recreation or inspiration prompt. Use when the use... |
+| [`video-video-enhancement`](../../library/101-skills-superpowers/skills/video-video-enhancement) | ⚪ Reserve | `101-skills-superpowers` | Upscale, restore, denoise, interpolate and edit existing videos via inference.sh CLI. Models: T... |
 | [`video2dsprite`](../../library/0x0funky-agent-sprite-forge/skills/video2dsprite) | ⚪ Reserve | `0x0funky-agent-sprite-forge` | Turn one approved master still into a character's whole animated sprite set - one image-to-vide... |
 | [`wan-2-7`](../../library/gencraft-labs-skills/skills/wan-2-7) | ⚪ Reserve | `gencraft-labs-skills` | Generate text-to-video with Wan 2.7 (Wan-AI's flagship motion model) on RunComfy. Documents Wan... |
+| [`web-engines-phaser-core`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines-phaser-core) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the l... |
 | [`web-prototype-taste-editorial`](../../library/feimacode-open-design-agent-kit/skills/web-prototype-taste-editorial) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Editorial-minimalist web prototype. Warm monochrome canvas, serif display + grotesque body, 1px... |
 | [`web-prototype-taste-soft`](../../library/feimacode-open-design-agent-kit/skills/web-prototype-taste-soft) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Apple-tier soft web prototype. Silver/cream canvas, double-bezel cards, button-in-button CTAs, ... |
 | [`webgl-depth-gallery`](../../library/feimacode-open-design-agent-kit/skills/webgl-depth-gallery) | ⚪ Reserve | `feimacode-open-design-agent-kit` | A scroll-reactive 3D image gallery in Three.js: Z-stacked images crossfade over per-image mood ... |

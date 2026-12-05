@@ -224,6 +224,14 @@
     "path": "category/devops-docker-cicd/artifact-management"
   },
   {
+    "id": "aspire",
+    "name": "aspire",
+    "category": "devops-docker-cicd",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Aspire (17.x, requires .NET 10) orchestration: AppHost, service defaults, resource configuration, service discovery, dashboard. Use for \"Aspire\", \"AppHost\", \"service defaults\", \"service discovery\", \"AddDotnetProject\", \"AddProject\", \"WithReference\", \"aspire run\". Do NOT use for Dockerfiles or container images (use docker), CI/CD pipelines (use ci-cd), or OpenTelemetry SDK setup (use opentelemetry).",
+    "path": "category/devops-docker-cicd/aspire"
+  },
+  {
     "id": "aspire-deployment",
     "name": "aspire-deployment",
     "category": "devops-docker-cicd",
@@ -848,6 +856,30 @@
     "path": "category/devops-docker-cicd/cloud-cloud-run-basics"
   },
   {
+    "id": "cloud-compute-host-events-troubleshooting",
+    "name": "cloud-compute-host-events-troubleshooting",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Investigates, diagnoses, and mitigates Google Compute Engine virtual machine (VM) host events, including planned infrastructure maintenance (migrateOnHostMaintenance, terminateOnHostMaintenance), physical host hardware errors (hostError), guest OS terminations (guestTerminate), and Spot or Preemptible VM preemptions (compute.instances.preempted) using shutdown-script metadata. Use ONLY when an existing Compute Engine VM unexpectedly reboots, stops, crashes, is preempted, or becomes unresponsive due to physical host maintenance, hardware errors, or Local SSD recovery. DO NOT read or use for creating new standalone VMs, Managed Instance Group (MIG) autoscaler scale-out or scale-in failures, Google Kubernetes Engine (GKE) clusters, application OOM debugging, or VPC firewall issues.",
+    "path": "category/devops-docker-cicd/cloud-compute-host-events-troubleshooting"
+  },
+  {
+    "id": "cloud-compute-mig-autoscaling-troubleshooting",
+    "name": "cloud-compute-mig-autoscaling-troubleshooting",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Diagnoses and resolves Google Compute Engine Managed Instance Group (MIG) autoscaling failures, scale-out blocks, and scale-in stalls. Use ONLY when a Compute Engine MIG fails to add or remove VM instances during load changes, hits quota or zonal stockout limits, reaches maxNumReplicas (CAPPED_AT_MAX_NUM_REPLICAS), conflicts with HTTP(S) load balancer maxRate settings, fails to scale in to zero instances, or fails to read Cloud Monitoring scaling metrics. DO NOT read or use for Google Kubernetes Engine (GKE) Horizontal Pod Autoscaler (HPA), GKE Cluster Autoscaler, standalone single-VM creation, or single-VM host maintenance reboots.",
+    "path": "category/devops-docker-cicd/cloud-compute-mig-autoscaling-troubleshooting"
+  },
+  {
+    "id": "cloud-compute-vm-creation",
+    "name": "cloud-compute-vm-creation",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Guides the planning, configuration, and provisioning of standalone Google Compute Engine virtual machines (VMs) and bare metal (-metal) instances using gcloud CLI commands or direct MCP tool execution. Use ONLY when the user wants to create, configure, or provision a new standalone Compute Engine VM or bare metal instance from conversational intents (hardware sizing, region selection, OS image, networking, security defaults). DO NOT read or use for Google Kubernetes Engine (GKE) Autopilot or Standard clusters, Kubernetes node pools or Pods, container orchestration, managing existing VMs, Managed Instance Groups (MIGs), or Instance Templates.",
+    "path": "category/devops-docker-cicd/cloud-compute-vm-creation"
+  },
+  {
     "id": "cloud-devops",
     "name": "cloud-devops",
     "category": "devops-docker-cicd",
@@ -904,6 +936,22 @@
     "path": "category/devops-docker-cicd/cloud-gke-platform-security"
   },
   {
+    "id": "cloud-gke-statefulset-without-probes",
+    "name": "cloud-gke-statefulset-without-probes",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Audits, detects, and proposes fixes for GKE StatefulSets that are protected by a PodDisruptionBudget (PDB) but lack container readiness probes (GKE insight subtype PDB_STATEFULSET_WITHOUT_PROBES), causing replacement Pods to be counted as healthy before they are ready during voluntary disruptions. Use when asked to check, audit, or propose fixes for the PDB_STATEFULSET_WITHOUT_PROBES condition, missing readinessProbe configurations on PDB-protected GKE StatefulSets, or premature eviction of StatefulSet replicas during node pool upgrades or drains despite having a PDB. Don't use for StatefulSets missing a PDB (PDB_UNPROTECTED_STATEFULSET), PDBs that allow zero disruptions (PDB_UNPERMISSIVE), general probe and PDB setup unrelated to this condition (use gke-reliability), Pods stuck in Pending (use gke-workload-troubleshooting), ComputeClass configuration (use gke-compute-classes), manifest generation (use gke-manifest-generation), or cluster upgrade planning (use gke-upgrades).",
+    "path": "category/devops-docker-cicd/cloud-gke-statefulset-without-probes"
+  },
+  {
+    "id": "cloud-gke-unprotected-statefulset",
+    "name": "cloud-gke-unprotected-statefulset",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Audits, detects, and proposes fixes for GKE StatefulSets that lack a matching PodDisruptionBudget (PDB) to prevent simultaneous Pod evictions during voluntary node drains (GKE insight subtype PDB_UNPROTECTED_STATEFULSET). Use when investigating the PDB_UNPROTECTED_STATEFULSET insight, checking whether GKE StatefulSets have a matching PDB, or proposing fixes for selector mismatches where an existing PDB does not match the StatefulSet's .spec.selector. Don't use for existing PDBs that allow zero disruptions or block node drains (PDB_UNPERMISSIVE), general probe and PDB setup unrelated to this insight (use gke-reliability), upgrade planning (use gke-upgrades), Pods stuck in Pending (use gke-workload-troubleshooting), node autoscaling or capacity stockouts (use gke-cluster-autoscaler), ComputeClass configuration (use gke-compute-classes), or general Kubernetes manifest generation (use gke-manifest-generation).",
+    "path": "category/devops-docker-cicd/cloud-gke-unprotected-statefulset"
+  },
+  {
     "id": "cloud-gke-upgrades",
     "name": "cloud-gke-upgrades",
     "category": "devops-docker-cicd",
@@ -926,6 +974,14 @@
     "repository": "google-skills",
     "description": "Diagnoses GKE workload failures (CrashLoopBackOff, OOMKilled, ImagePullBackOff, Pending, etc.) via logs and events. Use when pods fail to start or crash repeatedly. Don't use for GKE cluster infrastructure provisioning, node pool creation, or non-Kubernetes Google Cloud services.",
     "path": "category/devops-docker-cicd/cloud-gke-workload-troubleshooting"
+  },
+  {
+    "id": "cloud-google-cicd-deploy",
+    "name": "cloud-google-cicd-deploy",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Use this skill when requested to deploy an application to Google Cloud (GCS, Cloud Run, GKE) or when analyzing an application to determine the best deployment target. **Why**: This skill enforces mandatory security protocols, specifically secret scanning, and guides the selection of the optimal deployment workflow, preventing security risks and inefficient resource use. Activation ensures compliance with these standards and best practices. DO NOT use when designing multi-stage CI/CD pipeline architectures (use `google-cicd-pipeline-design`), managing Cloud Deploy multi-environment release progressions or canary rollouts (use `google-cicd-release-orchestration`), or provisioning infrastructure with Terraform HCL (use `google-cicd-terraform`).",
+    "path": "category/devops-docker-cicd/cloud-google-cicd-deploy"
   },
   {
     "id": "cloud-google-cloud-slo-alert-configuration",
@@ -974,6 +1030,14 @@
     "repository": "google-skills",
     "description": "Generates Terraform HCL configurations for Cloud Monitoring notification channels (`google_monitoring_notification_channel`) and adds notification channels to alerting policies (`google_monitoring_alert_policy`) in Google Cloud projects. Use when creating or configuring email, SMS, Slack, PagerDuty, Pub/Sub, or webhook notification channels, verifying Pub/Sub topic compatibility (including cross-project topics, message storage policies, and in-transit enforcement) and publishing permissions for the Cloud Monitoring Service Agent, or adding notification channels to existing alert policies. Don't use for authoring or editing alerting policy conditions, selecting metric descriptors, or writing PromQL or Monitoring Filter queries.",
     "path": "category/devops-docker-cicd/cloud-monitoring-notification-channels-configuration"
+  },
+  {
+    "id": "cloud-pathways-workload",
+    "name": "cloud-pathways-workload",
+    "category": "devops-docker-cicd",
+    "repository": "google-skills",
+    "description": "Debugs failed, crashing or hung Pathways on Cloud workloads (JAX training or inference on Cloud TPU in GKE, run as a JobSet, PathwaysJob or LeaderWorkerSet). Reads Cloud Logging for every Pathways container (user workload, IFRT proxy, pathways-rm, pathways-worker, colocated Python sidecar), node kernel logs and GKE events, then reports the earliest real error, the root cause and a fix. Use when a Pathways workload fails to start, crashes, restarts or stops making progress, or shows errors such as IFRT proxy connection failures, DEADLINE_EXCEEDED lost connection to peer, host OOM kills, ImagePullBackOff, or JAX and Pathways version mismatches. Don't use for GKE workloads that don't use Pathways, or for creating clusters or deploying new Pathways workloads.",
+    "path": "category/devops-docker-cicd/cloud-pathways-workload"
   },
   {
     "id": "cloud-run-alert-configuration",
@@ -1611,8 +1675,8 @@
     "id": "docker",
     "name": "docker",
     "category": "devops-docker-cicd",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Docker containerization for .NET 10 applications. Covers multi-stage builds, .NET container images, non-root user configuration, health checks, and .dockerignore. Load this skill when containerizing an application with a Dockerfile, optimizing image size, setting up Docker Compose for local development, or when the user mentions \"Docker\", \"Dockerfile\", \"container\", \"docker-compose\", \"image\", \"multi-stage\", \"non-root\", \".dockerignore\", or \"container health check\". For Dockerfile-less SDK publishing (`dotnet publish /t:PublishContainer`), load the container-publish skill instead.",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Containerizing .NET 10 apps: multi-stage Dockerfile or Dockerfile-less SDK publish (`dotnet publish /t:PublishContainer`), non-root and chiseled images, layer caching, Compose, multi-arch. Use for \"Docker\", \"Dockerfile\", \"docker-compose\", \"multi-stage\", \"PublishContainer\", \"chiseled\", \"container image\". Do NOT use for CI pipeline YAML (use ci-cd) or Aspire AppHost orchestration (use aspire).",
     "path": "category/devops-docker-cicd/docker"
   },
   {
@@ -2920,6 +2984,14 @@
     "path": "category/devops-docker-cicd/jotai"
   },
   {
+    "id": "k8s-investigation",
+    "name": "k8s-investigation",
+    "category": "devops-docker-cicd",
+    "repository": "elastic-agent-skills",
+    "description": "Investigate Kubernetes workload, node, and control-plane issues using OTel telemetry (EDOT). Use when diagnosing pod failures (CrashLoopBackOff, OOMKilled, Error), node pressure, resource exhaustion, image pull failures, admission rejections, autoscaling anomalies, or correlating K8s state with application signals. OTel ingest path only \u2014 the legacy ECS Kubernetes integration shape is out of scope.",
+    "path": "category/devops-docker-cicd/k8s-investigation"
+  },
+  {
     "id": "k8s-manifest-generator",
     "name": "k8s-manifest-generator",
     "category": "devops-docker-cicd",
@@ -2934,6 +3006,14 @@
     "repository": "antigravity-awesome-skills",
     "description": "Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing network isolation, or ...",
     "path": "category/devops-docker-cicd/k8s-security-policies"
+  },
+  {
+    "id": "kibana-alerting-rules",
+    "name": "kibana-alerting-rules",
+    "category": "devops-docker-cicd",
+    "repository": "elastic-agent-skills",
+    "description": "Create and manage Kibana alerting rules and the action policies that notify on their alerts, for both Universal Alerting and classic alerting. Use when the user wants to be alerted or notified about conditions in their data, change where or how often alerts notify (including snoozing notifications), edit, enable, disable, or delete existing rules or action policies, or list existing alerting, including managing rules with Terraform. Not for Security detection rules.",
+    "path": "category/devops-docker-cicd/kibana-alerting-rules"
   },
   {
     "id": "knap",
@@ -3078,6 +3158,14 @@
     "repository": "owl-listener-designer-skills",
     "description": "Apply the Law of Common Region \u2014 a shared container, background, or border groups elements regardless of spacing. Use when grouping must survive a tight layout. For grouping by spacing alone, use `law-of-proximity`.",
     "path": "category/devops-docker-cicd/law-of-common-region"
+  },
+  {
+    "id": "legacy-scan",
+    "name": "legacy-scan",
+    "category": "devops-docker-cicd",
+    "repository": "bmad-code-org-bmad-method",
+    "description": "Scans container images and SBOMs for vulnerabilities.",
+    "path": "category/devops-docker-cicd/legacy-scan"
   },
   {
     "id": "life-sciences-fieldsalesrep-coordinate",
@@ -3326,6 +3414,14 @@
     "repository": "github-awesome-copilot",
     "description": "Microsoft Store Developer CLI (msstore) for publishing Windows applications to the Microsoft Store. Use when asked to configure Store credentials, list Store apps, check submission status, publish submissions, manage package flights, set up CI/CD for Store publishing, or integrate with Partner Center. Supports Windows App SDK/WinUI, UWP, .NET MAUI, Flutter, Electron, React Native, and PWA applications.",
     "path": "category/devops-docker-cicd/msstore-cli"
+  },
+  {
+    "id": "native-aot",
+    "name": "native-aot",
+    "category": "devops-docker-cicd",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Native AOT, trimming and single-file publishing for .NET 10: PublishAot, IsAotCompatible, source-generated JSON/regex/logging, fixing IL2xxx/IL3xxx warnings. Use for \"Native AOT\", \"PublishAot\", \"trimming\", \"single-file\", \"IL2026\", \"IL3050\", \"JsonSerializerContext\". Do NOT use for container images (use docker), CLI app structure (use console-cli), or general configuration binding (use configuration).",
+    "path": "category/devops-docker-cicd/native-aot"
   },
   {
     "id": "nemo-mbridge-multi-node-slurm",
@@ -4288,6 +4384,14 @@
     "path": "category/devops-docker-cicd/skill-data-protected-vercel-deployments"
   },
   {
+    "id": "skills-ads-generate",
+    "name": "skills-ads-generate",
+    "category": "devops-docker-cicd",
+    "repository": "agricidaniel-claude-ads",
+    "description": "Render paid-ad image files from an approved creative brief via a configured provider; writes no copy or concepts. Triggers on: generate ad images, create ad creatives, make ad images, generate visuals, campaign visuals.",
+    "path": "category/devops-docker-cicd/skills-ads-generate"
+  },
+  {
     "id": "skills-agent-browser",
     "name": "skills-agent-browser",
     "category": "devops-docker-cicd",
@@ -4358,6 +4462,14 @@
     "repository": "microsoft-azure-skills",
     "description": "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity permissions, and prerequisites before deploying. WHEN: validate my app, check deployment readiness, run preflight checks, verify configuration, check if ready to deploy, validate azure.yaml, validate Bicep, test before deploying, troubleshoot deployment errors, validate Azure Functions, validate function app, validate serverless deployment, verify RBAC roles, check role assignments, review managed identity permissions, what-if analysis, validate Container Apps deployment.",
     "path": "category/devops-docker-cicd/skills-azure-validate"
+  },
+  {
+    "id": "skills-blender-pipeline-automation",
+    "name": "skills-blender-pipeline-automation",
+    "category": "devops-docker-cicd",
+    "repository": "el4cteo-blender-skills",
+    "description": "Automate Blender 5.3 at scale - headless CLI flags, batch convert/inventory/run-any-skill-script over folders of .blend/.fbx/.glb/.obj/.usd, sharding, bpy pip module, library linking, path management, render-farm and CI patterns. Use for batch jobs, format conversion, library maintenance and pipeline tooling.",
+    "path": "category/devops-docker-cicd/skills-blender-pipeline-automation"
   },
   {
     "id": "skills-browser-record",
@@ -4720,6 +4832,14 @@
     "path": "category/devops-docker-cicd/skills-mirrord-temporal"
   },
   {
+    "id": "skills-native-aot",
+    "name": "skills-native-aot",
+    "category": "devops-docker-cicd",
+    "repository": "codewithmukesh-dotnet-claude-kit",
+    "description": "Native AOT, trimming and single-file publishing for .NET 10: PublishAot, IsAotCompatible, source-generated JSON/regex/logging, fixing IL2xxx/IL3xxx warnings. Use for \"Native AOT\", \"PublishAot\", \"trimming\", \"single-file\", \"IL2026\", \"IL3050\", \"JsonSerializerContext\". Do NOT use for container images (use docker), CLI app structure (use console-cli), or general configuration binding (use configuration).",
+    "path": "category/devops-docker-cicd/skills-native-aot"
+  },
+  {
     "id": "skills-next",
     "name": "skills-next",
     "category": "devops-docker-cicd",
@@ -4862,6 +4982,14 @@
     "repository": "alirezarezvani-claude-skills",
     "description": "Use before deploying or going live ('am I ready to ship', 'can I deploy', 'preflight check'). Scans the codebase with ship_gate_scanner.py across security, database, deploy, AI, dependencies and observability, and blocks on critical items.",
     "path": "category/devops-docker-cicd/skills-ship-gate"
+  },
+  {
+    "id": "skills-shipping-and-launch",
+    "name": "skills-shipping-and-launch",
+    "category": "devops-docker-cicd",
+    "repository": "addyosmani-agent-skills",
+    "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
+    "path": "category/devops-docker-cicd/skills-shipping-and-launch"
   },
   {
     "id": "skills-tao-launch-workflow",

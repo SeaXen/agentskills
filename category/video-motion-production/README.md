@@ -1,7 +1,7 @@
 # 🎬 Video Creation & Generative Motion
 
 > **Category**: `video-motion-production`  
-> **Total Curated Skills**: 362 skills  
+> **Total Curated Skills**: 367 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -175,13 +175,13 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`od-video-video-hyperframes`](../../library/feimacode-open-design-agent-kit/skills/od-video-video-hyperframes) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Hyperframes Video (Open Design) — use only when the user explicitly runs this skill |
 | [`open-design-social-post`](../../library/feimacode-open-design-agent-kit/skills/open-design-social-post) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Design a social media post (X, Instagram, LinkedIn, Xiaohongshu, Stories/Reels, YouTube thumbna... |
 | [`opencli-reader`](../../library/himself65-finance-skills/skills/opencli-reader) | ⚪ Reserve | `himself65-finance-skills` | Generic read-only fallback for sources opencli supports but no dedicated skill covers: finance ... |
-| [`openmotion`](../../library/nexu-io-openmotion/skills/openmotion) | ⚪ Reserve | `nexu-io-openmotion` | Create and edit videos with OpenMotion, recreate a reference video, or adapt an editable templa... |
 | [`openmotion-ad-script`](../../library/nexu-io-openmotion/skills/openmotion-ad-script) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Write a short product video script that plays like content rather than an ad: one ... |
 | [`openmotion-before-after`](../../library/nexu-io-openmotion/skills/openmotion-before-after) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a before-and-after product video: show the problem, the product being used, t... |
 | [`openmotion-bilingual-captions`](../../library/nexu-io-openmotion/skills/openmotion-bilingual-captions) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Add two-line bilingual captions to a talking video: the spoken line on top, its tr... |
 | [`openmotion-content-cover`](../../library/nexu-io-openmotion/skills/openmotion-content-cover) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Read a video or article, pull its strongest line, and lay out a set of cover optio... |
 | [`openmotion-electric-impact-type`](../../library/nexu-io-openmotion/skills/openmotion-electric-impact-type) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Add electric big-number graphics to a presenter video: deep navy backdrop, giant c... |
 | [`openmotion-highlighter-notes`](../../library/nexu-io-openmotion/skills/openmotion-highlighter-notes) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Add calm highlighter-note graphics to a presenter video: off-white paper cards, ch... |
+| [`openmotion-media`](../../library/nexu-io-opengame/skills/openmotion-media) | ⚪ Reserve | `nexu-io-opengame` | Discover and run atomic media capabilities (remove-background, relight, image-blend, camera-con... |
 | [`openmotion-monochrome-magazine`](../../library/nexu-io-openmotion/skills/openmotion-monochrome-magazine) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Package a presenter video as a black-and-white magazine spread: alternating black ... |
 | [`openmotion-orange-unfiltered`](../../library/nexu-io-openmotion/skills/openmotion-orange-unfiltered) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Stamp grainy orange keywords straight onto a presenter video: heavy uppercase word... |
 | [`openmotion-paper-collage-explainer`](../../library/nexu-io-openmotion/skills/openmotion-paper-collage-explainer) | ⚪ Reserve | `nexu-io-openmotion` | OpenMotion — Make a narrated explainer or story ad from large paper-cutout collage scenes assem... |
@@ -258,11 +258,15 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`show-and-tell-video-slate`](../../library/ericosiu-ai-marketing-skills/skills/show-and-tell-video-slate) | ⚪ Reserve | `ericosiu-ai-marketing-skills` | Turn authorized current builds, workflows, dashboards, analytics, and completed work into proof... |
 | [`skills-3d-object`](../../library/feimacode-open-design-agent-kit/skills/skills-3d-object) | ⚪ Reserve | `feimacode-open-design-agent-kit` | A product or object in 3D — built from shapes, extruded from a logo, or loaded from your own .g... |
 | [`skills-3d-scene`](../../library/feimacode-open-design-agent-kit/skills/skills-3d-scene) | ⚪ Reserve | `feimacode-open-design-agent-kit` | A small 3D world: several objects in a setting (a diorama, a room, a courtyard, a tabletop, a l... |
+| [`skills-ads-create`](../../library/agricidaniel-claude-ads/skills/skills-ads-create) | ⚪ Reserve | `agricidaniel-claude-ads` | Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image fil... |
+| [`skills-ads-creative`](../../library/agricidaniel-claude-ads/skills/skills-ads-creative) | ⚪ Reserve | `agricidaniel-claude-ads` | Audit paid-ad copy, images, video hooks, creative diversity, format coverage, message match, an... |
+| [`skills-ads-youtube`](../../library/agricidaniel-claude-ads/skills/skills-ads-youtube) | ⚪ Reserve | `agricidaniel-claude-ads` | Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV campaigns, video creative,... |
 | [`skills-brag`](../../library/latent-spaces-brag/skills/skills-brag) | ⚪ Reserve | `latent-spaces-brag` | Turn the current project website into a short, polished, shareable launch video using Hyperfram... |
 | [`skills-byted-basic-working-principles`](../../library/yikart-aitoearn/skills/skills-byted-basic-working-principles) | ⚪ Reserve | `yikart-aitoearn` | Read before starting or continuing a video creation or editing task: reviewing source material,... |
 | [`skills-byted-mediakit-asr`](../../library/yikart-aitoearn/skills/skills-byted-mediakit-asr) | ⚪ Reserve | `yikart-aitoearn` | Extract speech subtitles from videos via MediaKit MCP. Only for full transcripts, use voice sep... |
 | [`skills-byted-mediakit-cloudedit-planner`](../../library/yikart-aitoearn/skills/skills-byted-mediakit-cloudedit-planner) | ⚪ Reserve | `yikart-aitoearn` | Turn editing intent and video, audio, or image sources into an evidence-backed, executable Clou... |
 | [`skills-byted-mediakit-media-understand`](../../library/yikart-aitoearn/skills/skills-byted-mediakit-media-understand) | ⚪ Reserve | `yikart-aitoearn` | Understand videos, audio and images with MediaKit MCP tools. Use for media summaries, visual ev... |
+| [`skills-content-repurposer`](../../library/irinabuht12-oss-marketing-skills/skills/skills-content-repurposer) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Turns one long piece (article, webinar transcript, report, podcast transcript) into a fixed set... |
 | [`skills-dbs-video-extract`](../../library/dontbesilent2025-dbskill/skills/skills-dbs-video-extract) | ⚪ Reserve | `dontbesilent2025-dbskill` | 从抖音、小红书、微信视频号等平台链接或分享文案查询作品／账号数据并提取语音文字稿，按作者和标题归档为 Markdown。用户要求解析平台视频或取得数据、文字稿时使用；需配置 TikHub 与... |
 | [`skills-experience-search-coordinate`](../../library/forcedotcom-sf-skills/skills/skills-experience-search-coordinate) | ⚪ Reserve | `forcedotcom-sf-skills` | Searches for and retrieves existing content and media (articles, blogs, news, FAQs, events, pro... |
 | [`skills-frame-flowchart-sticky`](../../library/feimacode-open-design-agent-kit/skills/skills-frame-flowchart-sticky) | ⚪ Reserve | `feimacode-open-design-agent-kit` | SVG curve connectors, sticky-note nodes, and cursor interaction with a whiteboard-brainstorm fe... |
@@ -273,6 +277,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`skills-image`](../../library/coreyhaines31-marketingskills/skills/skills-image) | ⚪ Reserve | `coreyhaines31-marketingskills` | When the user wants to create, generate, edit, or optimize marketing images, or asks which appr... |
 | [`skills-ketchup-video`](../../library/cursor-plugins/skills/skills-ketchup-video) | ⚪ Reserve | `cursor-plugins` | Catch the user up like /ketchup, with a short subtitled video of slides for what happened and t... |
 | [`skills-linkedin-content`](../../library/alirezarezvani-claude-skills/skills/skills-linkedin-content) | ⚪ Reserve | `alirezarezvani-claude-skills` | Write, edit or review a LinkedIn post: story, how-to, carousel, video script or poll. Use whene... |
+| [`skills-linkedin-repurposer`](../../library/sergebulaev-linkedin-skills/skills/skills-linkedin-repurposer) | ⚪ Reserve | `sergebulaev-linkedin-skills` | Repurpose existing content into a native LinkedIn post. Take a tweet, thread, YouTube video, bl... |
 | [`skills-manim-video`](../../library/affaan-m-ecc/skills/skills-manim-video) | ⚪ Reserve | `affaan-m-ecc` | 日本語翻訳：このファイルは manim-video 用の日本語翻訳が必要です |
 | [`skills-notebooklm`](../../library/alirezarezvani-claude-skills/skills/skills-notebooklm) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use for anything in Google NotebookLM: querying notebooks, adding sources, generating Audio or ... |
 | [`skills-open-design-social-post`](../../library/feimacode-open-design-agent-kit/skills/skills-open-design-social-post) | ⚪ Reserve | `feimacode-open-design-agent-kit` | Design a social media post (X, Instagram, LinkedIn, Xiaohongshu, Stories/Reels, YouTube thumbna... |

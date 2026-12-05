@@ -20,6 +20,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link limrun-android-emulator"
   },
   {
+    "id": "limrun-app-store-connect",
+    "name": "limrun-app-store-connect",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"Manage Apple Developer and App Store Connect accounts with lim ios apple: check saved credentials, sign in, manage bundle IDs, capabilities, certificates, provisioning profiles, API keys and app records, and set up App Store uploads. Use for Apple store login, signing credentials or App Store Connect resources, not simulator account login or ordinary lim login.\"",
+    "path": "library/limrun-inc-skills/skills/limrun-app-store-connect",
+    "activation_cmd": "python .agents/library/activate_skill.py activate limrun-app-store-connect",
+    "link_cmd": "python .agents/library/activate_skill.py link limrun-app-store-connect"
+  },
+  {
     "id": "limrun-bazel",
     "name": "limrun-bazel",
     "repository": "limrun-inc-skills",
@@ -70,6 +80,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link limrun-ios-simulator"
   },
   {
+    "id": "limrun-macos",
+    "name": "limrun-macos",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"Create and drive Limrun macOS instances (full macOS virtual machines in the cloud) with `lim macos` or the SDKs: run shell commands, sync folders and push or pull files, open SSH, list, launch and stop apps, read app logs, check app CPU and memory, screenshot, click, type and scroll on the desktop, record the screen or speaker, forward ports into the VM, reach local services through a tunnel, trust a CA, keep the disk between instances with snapshots, and show or embed the desktop in a browser. Use when the user wants a cloud Mac, a macOS VM or desktop, to run something on a remote Mac, test a Mac app's UI, or embed a macOS desktop stream in their own web app. To build an iOS or Mac app, use limrun-xcode (it installs Mac builds on an attached macOS instance); to run an iOS app, use limrun-ios-simulator.\"",
+    "path": "library/limrun-inc-skills/skills/limrun-macos",
+    "activation_cmd": "python .agents/library/activate_skill.py activate limrun-macos",
+    "link_cmd": "python .agents/library/activate_skill.py link limrun-macos"
+  },
+  {
     "id": "limrun-maestro-testing",
     "name": "limrun-maestro-testing",
     "repository": "limrun-inc-skills",
@@ -78,6 +98,16 @@
     "path": "library/limrun-inc-skills/skills/limrun-maestro-testing",
     "activation_cmd": "python .agents/library/activate_skill.py activate limrun-maestro-testing",
     "link_cmd": "python .agents/library/activate_skill.py link limrun-maestro-testing"
+  },
+  {
+    "id": "limrun-play-console",
+    "name": "limrun-play-console",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"Manage Google Play Console publishing with lim android play: check saved credentials, sign in to Google Play, manage upload keys and Play App Signing, and publish existing AABs. Use for Google Play login, Play publishing credentials, upload keys or publishing an asset, not emulator Google account login or ordinary lim login.\"",
+    "path": "library/limrun-inc-skills/skills/limrun-play-console",
+    "activation_cmd": "python .agents/library/activate_skill.py activate limrun-play-console",
+    "link_cmd": "python .agents/library/activate_skill.py link limrun-play-console"
   },
   {
     "id": "limrun-xcode",
@@ -100,6 +130,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link limrun-xcode-bazel"
   },
   {
+    "id": "skills-limrun-access-tokens",
+    "name": "skills-limrun-access-tokens",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"Create and revoke Limrun access tokens through the CLI or TypeScript SDK. Use when delegating temporary instance control, interactive streaming, asset access, device installation, or service access, or choosing permissions and token lifetimes.\"",
+    "path": "library/limrun-inc-skills/skills/skills-limrun-access-tokens",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-access-tokens",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-access-tokens"
+  },
+  {
     "id": "skills-limrun-android-emulator",
     "name": "skills-limrun-android-emulator",
     "repository": "limrun-inc-skills",
@@ -108,6 +148,26 @@
     "path": "library/limrun-inc-skills/skills/skills-limrun-android-emulator",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-android-emulator",
     "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-android-emulator"
+  },
+  {
+    "id": "skills-limrun-bazel",
+    "name": "skills-limrun-bazel",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"The default way to build any Bazel workspace on Limrun: build its iOS and Android targets on Limrun's shared build plane with `lim bazel setup` and `bazel build --config=limrun`, from any environment (Linux, Windows, macOS, VM, container, CI), with one remote cache shared across the organization. Use when the project is a Bazel workspace (MODULE.bazel) with rules_apple or rules_android and the user wants to build it remotely, run the built app on a Limrun simulator or emulator, set up Bazel remote execution in CI, or fix a `--config=limrun` build that fails on authentication, workers, or missing MODULE.bazel lines. limrun-xcode-bazel covers only the legacy `lim xcode rbe` flow; use it only when the workspace already runs on `lim xcode rbe` or the user asks for it. For non-Bazel Android builds, use limrun-gradle.\"",
+    "path": "library/limrun-inc-skills/skills/skills-limrun-bazel",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-bazel",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-bazel"
+  },
+  {
+    "id": "skills-limrun-detox-testing",
+    "name": "skills-limrun-detox-testing",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "Configure, run, or debug Detox on Limrun iOS simulators. Use when attaching the Limrun Detox runtime to an app, wiring Detox mediator connectivity, or validating app/tester connections over destination tunnels.",
+    "path": "library/limrun-inc-skills/skills/skills-limrun-detox-testing",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-detox-testing",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-detox-testing"
   },
   {
     "id": "skills-limrun-expo-development",
@@ -140,6 +200,16 @@
     "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-ios-simulator"
   },
   {
+    "id": "skills-limrun-maestro-testing",
+    "name": "skills-limrun-maestro-testing",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"Run Maestro YAML flows against a Limrun cloud iOS simulator with `lim ios maestro`, from any environment (Linux, Windows, macOS, VM, container). Use when the user wants to run, write, or debug Maestro flows or `maestro test` on iOS, migrate an existing Maestro suite to remote simulators, or asks for UI testing with Maestro. iOS simulators only today. For Detox suites use limrun-detox-testing; for driving the simulator without a test framework use limrun-ios-simulator.\"",
+    "path": "library/limrun-inc-skills/skills/skills-limrun-maestro-testing",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-maestro-testing",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-maestro-testing"
+  },
+  {
     "id": "skills-limrun-xcode",
     "name": "skills-limrun-xcode",
     "repository": "limrun-inc-skills",
@@ -148,5 +218,15 @@
     "path": "library/limrun-inc-skills/skills/skills-limrun-xcode",
     "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-xcode",
     "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-xcode"
+  },
+  {
+    "id": "skills-limrun-xcode-bazel",
+    "name": "skills-limrun-xcode-bazel",
+    "repository": "limrun-inc-skills",
+    "category": "general",
+    "description": "\"Legacy: build a Bazel iOS app with `lim xcode rbe` on a dedicated Xcode sandbox and install it on a remote iOS simulator attached to that sandbox. Use only when the workspace already runs on `lim xcode rbe` (its `.limrun/` came from `lim xcode rbe`) or the user explicitly asks for it, or when a `lim xcode rbe` build, upload, or install misbehaves. For every other Bazel build, including new workspaces, iOS or Android, and running the app on a simulator, use limrun-bazel. To tap, type, screenshot, or otherwise interact with the running app, use limrun-ios-simulator.\"",
+    "path": "library/limrun-inc-skills/skills/skills-limrun-xcode-bazel",
+    "activation_cmd": "python .agents/library/activate_skill.py activate skills-limrun-xcode-bazel",
+    "link_cmd": "python .agents/library/activate_skill.py link skills-limrun-xcode-bazel"
   }
 ]

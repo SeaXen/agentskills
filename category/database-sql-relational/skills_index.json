@@ -936,6 +936,30 @@
     "path": "category/database-sql-relational/cloud-spanner-basics"
   },
   {
+    "id": "cloud-spanner-graph-query-tuning",
+    "name": "cloud-spanner-graph-query-tuning",
+    "category": "database-sql-relational",
+    "repository": "google-skills",
+    "description": "Tunes and troubleshoots Spanner Graph on Google Cloud ISO GQL queries and execution plans. Use when optimizing slow Spanner Graph GQL queries, diagnosing distributed cross apply versus hash join execution operators and index seek prefixes, eliminating multi-arm star query Cartesian products with chained query aggregation, bounding super-node fan-out, decorrelating slow subqueries or optional matches, optimizing deep quantified variable-length paths, or applying join method, index, and path factorization query hints. Don't use for relational-to-property-graph schema mapping over existing relational tables (use spanner-relational-to-graph) or physical schema, table, and interleaving design (use spanner-graph-schema-best-practices).",
+    "path": "category/database-sql-relational/cloud-spanner-graph-query-tuning"
+  },
+  {
+    "id": "cloud-spanner-graph-schema-best-practices",
+    "name": "cloud-spanner-graph-schema-best-practices",
+    "category": "database-sql-relational",
+    "repository": "google-skills",
+    "description": "Designs, reviews, and optimizes physical table schemas, indexes, and graph topologies for Spanner Graph on Google Cloud. Use when creating a new Spanner Graph schema, selecting node and edge primary key types, optimizing forward, reverse, or per-node Top-K edge traversals, designing interleaved node or edge tables and covering indexes, configuring cascading deletes and row deletion policies (TTL), evaluating schematized versus schemaless dynamic label graphs, or folding 1:1 and N:1 edges into node tables. Don't use for tuning GQL query syntax or execution plans without schema changes (use spanner-graph-query-tuning), or when creating a zero-change graph overlay on existing relational tables (use spanner-relational-to-graph).",
+    "path": "category/database-sql-relational/cloud-spanner-graph-schema-best-practices"
+  },
+  {
+    "id": "cloud-spanner-relational-to-graph",
+    "name": "cloud-spanner-relational-to-graph",
+    "category": "database-sql-relational",
+    "repository": "google-skills",
+    "description": "Analyzes existing Spanner relational schemas on Google Cloud (DDL, foreign keys, interleaved tables, and junction tables) and generates `CREATE PROPERTY GRAPH` DDL statements (`NODE TABLES`, `EDGE TABLES`) without modifying underlying relational tables. Use when mapping existing Spanner tables to a Spanner Graph, identifying node and edge candidates from relational tables, creating SQL bridge views for implicit `ARRAY`/`JSON` or type-mismatched relationships, mapping polymorphic or self-referential tables, or troubleshooting `CREATE PROPERTY GRAPH` DDL compiler errors. Don't use for greenfield physical table design (use spanner-graph-schema-best-practices) or tuning slow ISO GQL queries (use spanner-graph-query-tuning).",
+    "path": "category/database-sql-relational/cloud-spanner-relational-to-graph"
+  },
+  {
     "id": "cloud-sql-basics",
     "name": "cloud-sql-basics",
     "category": "database-sql-relational",
@@ -1102,6 +1126,14 @@
     "repository": "reason-machines-data-skills",
     "description": "End-to-end Python and MySQL data engineering pipeline with OOP analytics library for cryptocurrency price data",
     "path": "category/database-sql-relational/crypto-etl-analytics-core"
+  },
+  {
+    "id": "csp-investigation",
+    "name": "csp-investigation",
+    "category": "database-sql-relational",
+    "repository": "elastic-agent-skills",
+    "description": "Investigate cloud-provider (CSP) service issues \u2014 AWS today (the reasoning applies to any AWS service; schema and failure signatures are deepest for RDS, Lambda, SQS, ALB, EC2), and in future GCP and Azure \u2014 using OTel-schema cloud metrics in Elastic. Use when diagnosing cloud-resource problems, whether alert-triggered or ad hoc: database connection/CPU/memory pressure, function error rates and throttling, queue backlog and consumer lag, load-balancer 5xx, instance saturation. Correlates the resource under investigation against its own baseline, classifies the failure mode, and rules out co-occurring but unrelated conditions.",
+    "path": "category/database-sql-relational/csp-investigation"
   },
   {
     "id": "d1-drizzle-schema",
@@ -1456,14 +1488,6 @@
     "path": "category/database-sql-relational/ecommerce-seo"
   },
   {
-    "id": "ef-core",
-    "name": "ef-core",
-    "category": "database-sql-relational",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Entity Framework Core patterns for .NET 10. Covers DbContext configuration, migrations workflow, interceptors, compiled queries, ExecuteUpdateAsync, ExecuteDeleteAsync, value converters, and query optimization. Load this skill when working with databases, writing queries, managing schema changes, or when the user mentions \"EF Core\", \"Entity Framework\", \"DbContext\", \"migration\", \"LINQ query\", \"database\", \"SQL\", \"N+1\", \"Include\", \"split query\", \"value converter\", \"interceptor\", or \"compiled query\".",
-    "path": "category/database-sql-relational/ef-core"
-  },
-  {
     "id": "elasticsearch-best-practices",
     "name": "elasticsearch-best-practices",
     "category": "database-sql-relational",
@@ -1752,6 +1776,14 @@
     "path": "category/database-sql-relational/google-analytics-automation"
   },
   {
+    "id": "google-cloud-solution-graph-ml",
+    "name": "google-cloud-solution-graph-ml",
+    "category": "database-sql-relational",
+    "repository": "google-skills",
+    "description": "Orchestrates end-to-end Graph Machine Learning (GNN) solutions on Google Cloud, integrating Knowledge Catalog discovery (Dataplex, Collibra), BigQuery and Spanner Property Graph staging and readiness auditing, Distributed Graph Flow (dgf) pipeline synthesis, and Colab Enterprise training. Use when evaluating graph vs. tabular ML, staging enterprise sources (Drive, SharePoint, Salesforce, CSVs) into graphs, mapping ontologies and auditing foreign-key joins, super-hubs, or feature leakage, designing temporal splits and DGF GNN models, running multi-hop sampling on Dataflow or high-memory VMs, generating Colab Enterprise notebooks, or diagnosing GNN lift and Vizier tuning. Don't use for standalone Spanner Graph schema design, relational-to-graph migration, or GQL query tuning without ML (use spanner-graph-schema-best-practices, spanner-relational-to-graph, or spanner-graph-query-tuning), or non-graph tabular BigQuery ML (use bigquery-ai-ml).",
+    "path": "category/database-sql-relational/google-cloud-solution-graph-ml"
+  },
+  {
     "id": "google-cloud-solution-hybrid-search-alloydb",
     "name": "google-cloud-solution-hybrid-search-alloydb",
     "category": "database-sql-relational",
@@ -1766,6 +1798,14 @@
     "repository": "google-skills",
     "description": "Discovers requirements, and generates architectural, design, and deployment guidance for a retrieval-augmented generation (RAG)-capable enterprise search system in Google Cloud. Use when users need a vector-enabled SQL database as the store and index for the embedding vectors, an open model and open-source inferencing framework, and Kubernetes containers to host all the application components. DON'T use this skill for fully-managed RAG, or SaaS search services, or when a non-SQL vector database is required.",
     "path": "category/database-sql-relational/google-cloud-solution-rag-enterprise-search-gke-sqldb"
+  },
+  {
+    "id": "google-cloud-solution-telco-dtwin-readiness",
+    "name": "google-cloud-solution-telco-dtwin-readiness",
+    "category": "database-sql-relational",
+    "repository": "google-skills",
+    "description": "Conducts Initial Discovery, SDO Domain Alignment (ITU-T Y.3090, TM Forum IG1488 / IG1218 / IG1280, 3GPP TS 28.541 / 28.658 / 28.552, O-RAN, IETF RFC 8345 / 9552, OpenConfig, ITU-T G.8275.1), and 7-Pillar Upstream Data Readiness Assessments across Greenfield, Brownfield Raw, and Brownfield Curated Google Cloud telco estates. Use when exploring digital twin capabilities, classifying a CSP Network Digital Twin scope, mapping multi-vendor RAN/Transport/Optical/5GC/OSS systems, prescribing upstream data acquisition Bills of Materials, auditing BigQuery/GCS schemas for cross-domain stitchability (Bridges 1-4), writing in-situ SQL remedies, or enforcing FCC CPNI / GDPR privacy gates. Don't use for generating premature Spanner Graph or BigQuery Graph CREATE PROPERTY GRAPH DDL, authoring Dataflow streaming pipelines, or building GraphFlow (dgf) GNN models.",
+    "path": "category/database-sql-relational/google-cloud-solution-telco-dtwin-readiness"
   },
   {
     "id": "google-cloud-storage-basics",
@@ -1912,6 +1952,14 @@
     "path": "category/database-sql-relational/huawei-cloud-gaussdb-instance-management"
   },
   {
+    "id": "huawei-cloud-gaussdb-manage",
+    "name": "huawei-cloud-gaussdb-manage",
+    "category": "database-sql-relational",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Manage the Huawei Cloud GaussDB (openGauss) control plane through the huaweicloud-gaussdb MCP connection provided by mcp_huaweicloud_gaussdb 0.1.1. Inspect and provision instances, compare configurations and pre-purchase quotes, manage backups and parameters, diagnose slow SQL and CES metrics, track tasks, and handle yearly or monthly orders with explicit approval. Use when the request specifies MCP or the huaweicloud-gaussdb connection. Triggers include \"GaussDB MCP\", \"GaussDB MCP \u521b\u5efa\u5b9e\u4f8b\", \"\u7528 MCP \u67e5 GaussDB \u5907\u4efd\", \"\u7528 MCP \u5206\u6790 GaussDB \u6162 SQL\", and \"\u7528 MCP \u67e5 GaussDB \u8ba2\u5355\". Excludes GaussDB for MySQL, DRS, direct KooCLI administration, Terraform provisioning, and database SQL execution.",
+    "path": "category/database-sql-relational/huawei-cloud-gaussdb-manage"
+  },
+  {
     "id": "huawei-cloud-icp-rule-consult",
     "name": "huawei-cloud-icp-rule-consult",
     "category": "database-sql-relational",
@@ -1990,6 +2038,38 @@
     "repository": "huaweicloud-huaweicloud-skills",
     "description": "Huawei Cloud RDS for MySQL risk reduction skill that converts a single instance to a primary/standby (HA) instance via the hcloud CLI. Use this skill when the user wants to convert a Huawei Cloud RDS for MySQL single instance to a primary/standby (HA) instance, upgrade database high availability, or eliminate single-point-of-failure risk. Trigger: User mentions \"\u5355\u673a\u8f6c\u4e3b\u5907\", \"\u9ad8\u53ef\u7528\u5347\u7ea7\", \"single to HA\", \"convert to primary/standby",
     "path": "category/database-sql-relational/huawei-cloud-rds-mysql-replica-promotion"
+  },
+  {
+    "id": "huawei-cloud-rds-pg-ops",
+    "name": "huawei-cloud-rds-pg-ops",
+    "category": "database-sql-relational",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "\u534e\u4e3a\u4e91 RDS for PostgreSQL \u5b9e\u4f8b\u8fd0\u7ef4\u6280\u80fd\uff1a\u751f\u547d\u5468\u671f\uff08\u521b\u5efa/\u91cd\u542f/\u505c\u673a\uff09\u3001\u5907\u4efd\u3001\u5e93\u8d26\u53f7\u3001\u53d8\u914d\u6269\u5bb9\u3001\u7f51\u7edc\u4e0e\u5b89\u5168\u7ec4\u3001\u76d1\u63a7\u544a\u8b66\u3001\u65e5\u5fd7\u3001\u53c2\u6570\u3001\u63d2\u4ef6\u2014\u2014\u7ecf mcp-huaweicloud-rds-pg MCP \u670d\u52a1\u5668\uff0875 \u5de5\u5177\uff09\u6267\u884c\u3002Use this skill when the user wants to provision or manage Huawei Cloud RDS for PostgreSQL instances: create instances, reset admin password, reboot/stop instances; check status/flavors; backup policy/manual backups; create databases/schemas/users, grant privileges; resize flavor/extend volume/single-to-HA; metrics/alarm rules; slow SQL/error log troubleshooting; parameter tuning; extension install (pgvector). Not for: SQL authoring best practices, Supabase app development, instance/backup deletion or restore, and instance writes on AI-application-bound instances (Supabase/GraphRAG/ContextBase \u2014 auto-blocked; route to app plane; reads remain available).",
+    "path": "category/database-sql-relational/huawei-cloud-rds-pg-ops"
+  },
+  {
+    "id": "huawei-cloud-rds-supabase",
+    "name": "huawei-cloud-rds-supabase",
+    "category": "database-sql-relational",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "\u534e\u4e3a\u4e91 RDS Supabase \u6570\u636e\u9762\u7ba1\u7406\u6280\u80fd\uff1a\u7ecf mcp_huaweicloud_rds_supabase MCP \u670d\u52a1\u5668\u64cd\u4f5c\u8fd0\u884c\u5728 RDS PostgreSQL \u4e4b\u4e0a\u7684\u5168\u6258\u7ba1 Supabase \u5e73\u53f0\u3002\u5f53\u7528\u6237\u9700\u8981\u90e8\u7f72 init.sql \u540e\u7aef\u8fc1\u79fb\uff08\u5efa\u8868\u3001GRANT\u3001RLS\u3001\u51fd\u6570\uff09\u3001\u67e5\u8be2\u6570\u636e\u5e93\u7ed3\u6784\u4e0e\u6570\u636e\u3001\u7ba1\u7406\u767b\u5f55\u7528\u6237\u3001\u914d\u7f6e\u5b58\u50a8\u3001\u6838\u67e5 RLS \u4e0e\u5b89\u5168\u5efa\u8bae\uff08advisors\uff09\u3001\u6392\u67e5\u8fde\u63a5\u4e0e\u6267\u884c\u8ba1\u5212\u3001\u6216\u6ce8\u518c\u672c MCP \u670d\u52a1\u5668\u65f6\u4f7f\u7528\u3002\u89e6\u53d1\u8bcd\uff1ainit.sql \u8fc1\u79fb\u3001\u6267\u884c SQL\u3001\u53ea\u8bfb\u67e5\u8be2\u3001\u884c\u7ea7\u5b89\u5168\u3001\u5b89\u5168\u5efa\u8bae\u3001\u767b\u5f55\u7528\u6237\u7ba1\u7406\u3001\u5b58\u50a8\u914d\u7f6e\u3001SQL \u6392\u67e5\u3001MCP \u670d\u52a1\u5668\u6ce8\u518c\u3002English triggers: run init.sql migration, execute_sql deployment, read_only query, manage auth users, rls advisors security check, storage config, troubleshoot slow queries, install supabase mcp server.",
+    "path": "category/database-sql-relational/huawei-cloud-rds-supabase"
+  },
+  {
+    "id": "huawei-cloud-rds-supabase-best-practices",
+    "name": "huawei-cloud-rds-supabase-best-practices",
+    "category": "database-sql-relational",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Postgres best-practice rule library (35 rules, Incorrect/Correct SQL + quantified impact) for the Supabase stack on Huawei Cloud RDS. Pure knowledge \u2014 no MCP, no CLI, no credentials. Use when writing or changing anything stored in this database: tables, column types, indexes, RLS policies, triggers, functions, primary keys, UUIDs, bulk loads, migrations \u2014 even single-column changes and single queries. Use when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, lock waits, deadlocks, bloat, N+1, OFFSET deep pagination, upsert races, JSONB or full-text search. Deployment-specific: request.jwt.claims identity (no auth.uid()), RDS parameter templates (no ALTER SYSTEM), PostgREST exposure, pg_cron jobs. Not for: MCP server setup, instance operations, cloud provisioning. Triggers include: postgres schema design, create table column types, rls policy, index optimization, slow query explain analyze, connection pooling, lock wait bloat, uuid primary key, tenant isolation.",
+    "path": "category/database-sql-relational/huawei-cloud-rds-supabase-best-practices"
+  },
+  {
+    "id": "huawei-cloud-rds-supabase-usage",
+    "name": "huawei-cloud-rds-supabase-usage",
+    "category": "database-sql-relational",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Application development and troubleshooting on the fully managed Supabase platform over Huawei Cloud RDS PostgreSQL (Kong, PostgREST, GoTrue, Storage, Realtime, pgvector). The data plane runs on the mcp_huaweicloud_rds_supabase MCP server with optional two-layer read-only controls. Covers supabase-js and @supabase/ssr client integration (Next.js, React, SvelteKit, etc.), authentication/session troubleshooting (login, JWT, cookies, getSession, getUser), RLS and permission errors, schema changes and init.sql deployment, slow queries, connection pools, prepared statements, Storage/Realtime failures, pgvector search, and server compute and scheduled jobs (FunctionGraph, pg_cron). Use when the user develops or debugs applications on this platform. Triggers include \"supabase-js\", \"42501 permission denied\", \"schema cache\", \"RLS policy error\", \"PostgREST timeout\", \"pgvector search\", \"empty results\", \"invisible table\". Not for: MCP server installation, cloud resource provisioning, or SQL/schema quality rule libraries.",
+    "path": "category/database-sql-relational/huawei-cloud-rds-supabase-usage"
   },
   {
     "id": "huawei-cloud-sms-host-migrator",
@@ -3592,6 +3672,14 @@
     "path": "category/database-sql-relational/skills-competitor-pages"
   },
   {
+    "id": "skills-convex-design",
+    "name": "skills-convex-design",
+    "category": "database-sql-relational",
+    "repository": "convex-agent-skills",
+    "description": "Design and build reactive, type-safe, production-grade backends on Convex. Covers schema, queries/mutations/actions, indexes, auth, file storage, scheduling, real-time multiplayer, mobile backends, and LLM/agent workflows on Convex's one-platform stack.",
+    "path": "category/database-sql-relational/skills-convex-design"
+  },
+  {
     "id": "skills-database-designer",
     "name": "skills-database-designer",
     "category": "database-sql-relational",
@@ -4574,6 +4662,14 @@
     "repository": "gencraft-labs-skills",
     "description": "Build video clips from reference images, reference videos, and reference audio with Wan-AI Wan 3.0 Prime Reference to Video on RunComfy. Up to 10 reference images, 5 reference videos and 5 reference audio clips are bound to a prompt that names them as \"Image 1\", \"Video 1\", \"Audio 1\", giving character, product and scene consistency across a 2-30 second shot at 480p, 720p or 1080p with a synchronized audio track. Documents the full input schema, the counted-second pricing model (reference videos are billed as duration, images and audio are not), and when to route to Wan 3.0 Prime text-to-video / image-to-video, Wan 2.7 or Seedance 2.0 Pro instead. Calls `runcomfy run wan-ai/wan-3.0-prime/reference-to-video` through the local RunComfy CLI. Triggers on \"wan 3 prime reference to video\", \"wan 3.0 prime\", \"wan3 prime\", \"reference to video\", \"ref2v\", \"keep the same character across shots\", \"video from reference images\", or any explicit ask to generate video from references with this model.",
     "path": "category/database-sql-relational/wan-3-0-prime-reference-to-video"
+  },
+  {
+    "id": "web-engines-pixijs-rendering",
+    "name": "web-engines-pixijs-rendering",
+    "category": "database-sql-relational",
+    "repository": "gamedev-skills-awesome-gamedev-agent-skills",
+    "description": "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`).",
+    "path": "category/database-sql-relational/web-engines-pixijs-rendering"
   },
   {
     "id": "web3-data",

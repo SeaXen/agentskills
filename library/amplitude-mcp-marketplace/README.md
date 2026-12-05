@@ -173,6 +173,7 @@ plugins/
       analyze-experiment/
       analyze-feedback/
       compare-user-journeys/
+      copy-tracking-plan-to-projects/
       create-chart/
       create-dashboard/
       daily-brief/
@@ -193,6 +194,9 @@ plugins/
       tracking-plan-audit/
       use-mcp-analytics/
       weekly-brief/
+  amplitude-experimental/
+    skills/
+      event-description-generator/
 ```
 
 ---

@@ -1,7 +1,7 @@
 # ☁️ Cloudflare Workers, Pages & Edge
 
 > **Category**: `cloudflare-edge`  
-> **Total Curated Skills**: 168 skills  
+> **Total Curated Skills**: 174 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -20,6 +20,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | Skill Name | Status | Origin Repository | Description |
 | :--- | :---: | :--- | :--- |
 | [`agents-sdk`](../../library/cloudflare-skills/skills/agents-sdk) | ⚪ Reserve | `cloudflare-skills` | Build, debug, or review Cloudflare Agents SDK applications using the agents package. |
+| [`artifacts`](../../library/cloudflare-skills/skills/artifacts) | ⚪ Reserve | `cloudflare-skills` | Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, ... |
 | [`asd-ste100`](../../library/danyuchn-asd-ste100-skill/skills/asd-ste100) | ⚪ Reserve | `danyuchn-asd-ste100-skill` | Use when English text must be parsed without a human to resolve ambiguity — tool descriptions, ... |
 | [`atmosphere-background`](../../library/mengto-skills/skills/atmosphere-background) | ⚪ Reserve | `mengto-skills` | Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, a... |
 | [`aws-cloudformation-cloudfront`](../../library/giuseppe-trisciuoglio-developer-kit/skills/aws-cloudformation-cloudfront) | ⚪ Reserve | `giuseppe-trisciuoglio-developer-kit` | Provides AWS CloudFormation patterns for CloudFront distributions, origins (ALB, S3, Lambda@Edg... |
@@ -68,6 +69,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`demo-video`](../../library/alirezarezvani-claude-skills/skills/demo-video) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when the user asks to create a demo video, product walkthrough, feature showcase, animated ... |
 | [`deploying-cloudflare-access-for-zero-trust`](../../library/mukul975-anthropic-cybersecurity-skills/skills/deploying-cloudflare-access-for-zero-trust) | ⚪ Reserve | `mukul975-anthropic-cybersecurity-skills` | Deploys Cloudflare Access with Cloudflare Tunnel for zero trust access to self-hosted apps, con... |
 | [`devil`](../../library/davila7-claude-code-templates/skills/devil) | ⚪ Reserve | `davila7-claude-code-templates` | Reviews a product document (PRD, spec, design brief) BEFORE implementation to surface holes — u... |
+| [`disciplines-camera-systems`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines-camera-systems) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow ... |
 | [`distributed-kv-caching`](../../library/aws-agent-toolkit-for-aws/skills/distributed-kv-caching) | ⚪ Reserve | `aws-agent-toolkit-for-aws` | Sets up a shared L2 KV cache for self-hosted LLM inference on Amazon ElastiCache for Valkey, so... |
 | [`domain-iot`](../../library/actionbook-rust-skills/skills/domain-iot) | ⚪ Reserve | `actionbook-rust-skills` | Use when building IoT apps. Keywords: IoT, Internet of Things, sensor, MQTT, device, edge compu... |
 | [`durable-objects`](../../library/cloudflare-skills/skills/durable-objects) | ⚪ Reserve | `cloudflare-skills` | Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. |
@@ -88,6 +90,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`evaluate-narrative-drift-monitor`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/evaluate-narrative-drift-monitor) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "check if our surfaces have drifted from the canon", "watch for compe... |
 | [`file-uploads`](../../library/antigravity-awesome-skills/skills/file-uploads) | ⚪ Reserve | `antigravity-awesome-skills` | Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, mu... |
 | [`find-exposed-servers`](../../library/useosint-skills/skills/find-exposed-servers) | ⚪ Reserve | `useosint-skills` | Find internet-exposed hosts, ports, services and devices using third-party internet-scan data i... |
+| [`flagship`](../../library/cloudflare-skills/skills/flagship) | ⚪ Reserve | `cloudflare-skills` | Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeat... |
 | [`frameworks-on-cloudflare`](../../library/cloudflare-skills/skills/frameworks-on-cloudflare) | ⚪ Reserve | `cloudflare-skills` | Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framewo... |
 | [`frontend-data-contracts`](../../library/sickn33-agentic-awesome-skills/skills/frontend-data-contracts) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | A portable, framework-agnostic discipline for type safety at the network edge of any React or R... |
 | [`gateway-workers`](../../library/cloudflare-skills/skills/gateway-workers) | ⚪ Reserve | `cloudflare-skills` | Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP polici... |
@@ -148,8 +151,10 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`sentry-cloudflare-sdk`](../../library/getsentry-sentry-for-ai/skills/sentry-cloudflare-sdk) | ⚪ Reserve | `getsentry-sentry-for-ai` | Full Sentry SDK setup for Cloudflare Workers and Pages. Use when asked to "add Sentry to Cloudf... |
 | [`sentry-instrument`](../../library/getsentry-sentry-for-ai/skills/sentry-instrument) | ⚪ Reserve | `getsentry-sentry-for-ai` | Instrument an application with Sentry — detect the platform, install and initialize the SDK if ... |
 | [`signal-postmortem`](../../library/tradermonty-claude-trading-skills/skills/signal-postmortem) | ⚪ Reserve | `tradermonty-claude-trading-skills` | Record and analyze post-trade outcomes for signals generated by edge pipeline and other skills.... |
+| [`skills-ads-audit`](../../library/agricidaniel-claude-ads/skills/skills-ads-audit) | ⚪ Reserve | `agricidaniel-claude-ads` | Run a complete multi-platform paid advertising account audit with deterministic diagnostics, pl... |
 | [`skills-basin`](../../library/cloudflare-skills/skills/skills-basin) | ⚪ Reserve | `cloudflare-skills` | Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog... |
 | [`skills-build-parallelism`](../../library/dotnet-skills/skills/skills-build-parallelism) | ⚪ Reserve | `dotnet-skills` | Analyze MSBuild scheduling across at least two distinct projects in a solution/filter/Build.pro... |
+| [`skills-cf-cli`](../../library/cloudflare-skills/skills/skills-cf-cli) | ⚪ Reserve | `cloudflare-skills` | Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for... |
 | [`skills-cloudflare`](../../library/cloudflare-skills/skills/skills-cloudflare) | ⚪ Reserve | `cloudflare-skills` | Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and sec... |
 | [`skills-cloudflare-one`](../../library/cloudflare-skills/skills/skills-cloudflare-one) | ⚪ Reserve | `cloudflare-skills` | Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use ... |
 | [`skills-code-review`](../../library/anthropics-knowledge-work/skills/skills-code-review) | ⚪ Reserve | `anthropics-knowledge-work` | Review code changes for security, performance, and correctness. Trigger with a PR URL or diff, ... |
@@ -176,6 +181,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`typing-exclusion-worker`](../../library/getsentry-skills/skills/typing-exclusion-worker) | ⚪ Reserve | `getsentry-skills` | Python typing exclusion worker: remove assigned mypy exclusion modules in small scoped batches,... |
 | [`unit-testing-test-generate`](../../library/antigravity-awesome-skills/skills/unit-testing-test-generate) | ⚪ Reserve | `antigravity-awesome-skills` | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge ... |
 | [`unreal-niagara`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal-niagara) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or ... |
+| [`unreal-unreal-niagara`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal-unreal-niagara) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or ... |
 | [`vercel-deployments`](../../library/sickn33-agentic-awesome-skills/skills/vercel-deployments) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Deploy frontend and full-stack apps on Vercel with previews, edge functions, |
 | [`vercel-development`](../../library/mindrally-skills/skills/vercel-development) | ⚪ Reserve | `mindrally-skills` | Vercel and Next.js deployment best practices including server components, edge functions, AI SD... |
 | [`vercel-xhttp-relay`](../../library/reason-machines-trending-skills/skills/vercel-xhttp-relay) | ⚪ Reserve | `reason-machines-trending-skills` | Deploy an XHTTP relay on Vercel Edge Functions to proxy Xray/V2Ray traffic and hide your origin... |

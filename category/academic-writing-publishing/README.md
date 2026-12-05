@@ -1,7 +1,7 @@
 # 📚 Academic Writing, Research & Literature
 
 > **Category**: `academic-writing-publishing`  
-> **Total Curated Skills**: 314 skills  
+> **Total Curated Skills**: 317 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -149,6 +149,9 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`literature-note`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/literature-note) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Creates a structured annotation note in references/ with sections for research question, data, ... |
 | [`literature-review`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/literature-review) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Build or audit a literature review: evidence map, gaps, synthesis plan. |
 | [`literature-review-writing`](../../library/brycewang-stanford-auto-empirical-research-skills/skills/literature-review-writing) | ⚪ Reserve | `brycewang-stanford-auto-empirical-research-skills` | Structure and write comprehensive literature reviews for any field |
+| [`literature_search_biorxiv`](../../library/google-deepmind-science-skills/skills/literature_search_biorxiv) | ⚪ Reserve | `google-deepmind-science-skills` | Browse and filter life sciences, biology, and medical preprints from bioRxiv and medRxiv. Suppo... |
+| [`literature_search_europepmc`](../../library/google-deepmind-science-skills/skills/literature_search_europepmc) | ⚪ Reserve | `google-deepmind-science-skills` | Search Europe PMC for scientific literature and download open-access full texts and PDFs. Retri... |
+| [`literature_search_openalex`](../../library/google-deepmind-science-skills/skills/literature_search_openalex) | ⚪ Reserve | `google-deepmind-science-skills` | Query the OpenAlex scholarly database for research papers, authors, institutions, topics, sourc... |
 | [`litreview`](../../library/alirezarezvani-claude-skills/skills/litreview) | ⚪ Reserve | `alirezarezvani-claude-skills` | Searches academic literature through free, keyless PubMed and OpenAlex APIs, optionally augment... |
 | [`ljg-qa`](../../library/lijigang-ljg-skills/skills/ljg-qa) | ⚪ Reserve | `lijigang-ljg-skills` | 信息提问机。给一篇文章/论文/书，把核心观点抽成 Q-A 对——Question 切要害，不教科书；Answer 简洁清晰，有形式化收口，逻辑链完整。读者顺 Q 链走过，每个 A 砸下一枚钉... |
 | [`local-citation-finder`](../../library/sickn33-agentic-awesome-skills/skills/local-citation-finder) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Local Citation Finder. Use when working with business category and service location. |

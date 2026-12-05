@@ -1,7 +1,7 @@
 # 🧮 Algorithms, Logic & Math
 
 > **Category**: `algorithms-logic`  
-> **Total Curated Skills**: 279 skills  
+> **Total Curated Skills**: 288 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -19,6 +19,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 
 | Skill Name | Status | Origin Repository | Description |
 | :--- | :---: | :--- | :--- |
+| [`.temp_upstream_clones-sergebulaev-linkedin-skills`](../../library/sergebulaev-linkedin-skills/skills/.temp_upstream_clones-sergebulaev-linkedin-skills) | ⚪ Reserve | `sergebulaev-linkedin-skills` | Plan, draft, audit, and publish LinkedIn posts and comments. Use when the user wants to write a... |
 | [`account-structure-review`](../../library/irinabuht12-oss-marketing-skills/skills/account-structure-review) | ⚪ Reserve | `irinabuht12-oss-marketing-skills` | Evaluates your campaign and ad set structure against your actual goals and budget. Flags over-s... |
 | [`adp-controller-extension`](../../library/sap-open-ux-tools/skills/adp-controller-extension) | ⚪ Reserve | `sap-open-ux-tools` | Use when the user wants to make UI changes to a SAP Fiori adaptation project via the adaptation... |
 | [`ads-budget`](../../library/agricidaniel-claude-ads/skills/ads-budget) | ⚪ Reserve | `agricidaniel-claude-ads` | Plan and review paid-media budgets, bidding, pacing, marginal return, targets, constraints, and... |
@@ -56,6 +57,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`bid-strategy-planner`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/bid-strategy-planner) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "pick a bid strategy", "set a tCPA/tROAS target", or "plan the learni... |
 | [`bigquery-observability`](../../library/google-skills/skills/bigquery-observability) | ⚪ Reserve | `google-skills` | Provides data-retrieval best practices, tool selection guidance, and performant SQL query synta... |
 | [`bluesky-dev-playbook`](../../library/samber-developer-relations-skills/skills/bluesky-dev-playbook) | ⚪ Reserve | `samber-developer-relations-skills` | Runs a devtool vendor's, developer advocate's or open-source maintainer's presence on Bluesky -... |
+| [`bmad-creative-agent-director`](../../library/bmad-code-org-bmad-method/skills/bmad-creative-agent-director) | ⚪ Reserve | `bmad-code-org-bmad-method` | Clio, the Creative Director. Use when the user asks for Clio or the creative director, or wants... |
 | [`breakout-trade-planner`](../../library/tradermonty-claude-trading-skills/skills/breakout-trade-planner) | ⚪ Reserve | `tradermonty-claude-trading-skills` | Generate Minervini-style breakout trade plans from VCP screener output with worst-case risk cal... |
 | [`bugs-are-annoying`](../../library/sickn33-agentic-awesome-skills/skills/bugs-are-annoying) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep c... |
 | [`build-live-game`](../../library/unity-technologies-skills/skills/build-live-game) | ⚪ Reserve | `unity-technologies-skills` | Builds and operates a live game's backend with Unity Gaming Services. Make sure to use this ski... |
@@ -87,6 +89,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`deobfuscating-javascript-malware`](../../library/mukul975-anthropic-cybersecurity-skills/skills/deobfuscating-javascript-malware) | ⚪ Reserve | `mukul975-anthropic-cybersecurity-skills` | Deobfuscates malicious JavaScript found in phishing pages, web skimmers, and dropper scripts by... |
 | [`developer-event-followup`](../../library/samber-developer-relations-skills/skills/developer-event-followup) | ⚪ Reserve | `samber-developer-relations-skills` | Plans what a company does after an in-person developer event it exhibited at, spoke at, sponsor... |
 | [`devrel-strategy`](../../library/samber-developer-relations-skills/skills/devrel-strategy) | ⚪ Reserve | `samber-developer-relations-skills` | Designs a company's developer relations program from the top - the business driver that funds i... |
+| [`disciplines-shader-programming`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines-shader-programming) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel r... |
 | [`doca-pcc`](../../library/nvidia-skills/skills/doca-pcc) | ⚪ Reserve | `nvidia-skills` | Use this skill when the user is doing hands-on host-side DOCA PCC work to load a CUSTOM Program... |
 | [`doca-sha`](../../library/nvidia-skills/skills/doca-sha) | ⚪ Reserve | `nvidia-skills` | Use this skill when the user needs SHA-1, SHA-256, or SHA-512 digest acceleration on BlueField-... |
 | [`doca-spcx-cc`](../../library/nvidia-skills/skills/doca-spcx-cc) | ⚪ Reserve | `nvidia-skills` | Use this skill when the user is invoking `doca_spcx_cc` (the host-side CLI under /opt/mellanox/... |
@@ -98,6 +101,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`ecommerce-email-marketing-builder`](../../library/nexscope-ai-ecommerce-skills/skills/ecommerce-email-marketing-builder) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | E-commerce email marketing system builder. Creates complete email automation flows with full co... |
 | [`email-best-practices`](../../library/resend-email-best-practices/skills/email-best-practices) | ⚪ Reserve | `resend-email-best-practices` | Use when building email features, emails going to spam, high bounce rates, setting up SPF/DKIM/... |
 | [`emerging-techniques-model-merging`](../../library/davila7-claude-code-templates/skills/emerging-techniques-model-merging) | ⚪ Reserve | `davila7-claude-code-templates` | Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use... |
+| [`engineering-prototype`](../../library/mattpocock-skills/skills/engineering-prototype) | ⚪ Reserve | `mattpocock-skills` | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-chec... |
 | [`etsy-pricing-strategy`](../../library/nexscope-ai-ecommerce-skills/skills/etsy-pricing-strategy) | ⚪ Reserve | `nexscope-ai-ecommerce-skills` | Etsy pricing — cost calculation, competitor pricing, perceived value, shipping cost integration... |
 | [`evaluating-startup-ideas`](../../library/refoundai-lenny-skills/skills/evaluating-startup-ideas) | ⚪ Reserve | `refoundai-lenny-skills` | Help users distinguish between deceptive tarpit ideas and high-potential opportunities by apply... |
 | [`evaluating-trade-offs`](../../library/refoundai-lenny-skills/skills/evaluating-trade-offs) | ⚪ Reserve | `refoundai-lenny-skills` | Help users navigate complex product decisions by weighing competing priorities and calculating ... |
@@ -207,7 +211,6 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`reddit-competitor-analysis-api-skill`](../../library/browser-act-skills/skills/reddit-competitor-analysis-api-skill) | ⚪ Reserve | `browser-act-skills` | This skill helps users extract structured data from Reddit posts and comments via BrowserAct AP... |
 | [`reimagine-work`](../../library/ericosiu-ai-marketing-skills/skills/reimagine-work) | ⚪ Reserve | `ericosiu-ai-marketing-skills` | Use when someone asks to find the "stupid human steps" in how work gets done, where a person is... |
 | [`report-performance-analyzer`](../../library/aaron-he-zhu-aaron-marketing-skills/skills/report-performance-analyzer) | ⚪ Reserve | `aaron-he-zhu-aaron-marketing-skills` | Use when the user asks to "analyze influencer campaign performance", "compare influencers", or ... |
-| [`resilience`](../../library/codewithmukesh-dotnet-claude-kit/skills/resilience) | ⚪ Reserve | `codewithmukesh-dotnet-claude-kit` | Resilience patterns for .NET 10 applications using Polly v8. Covers retry, circuit breaker, tim... |
 | [`retargeting-funnel`](../../library/mbfinotti-advertising-skills/skills/retargeting-funnel) | ⚪ Reserve | `mbfinotti-advertising-skills` | Design a multi-stage retargeting sequence from a site's own funnel data - recency windows and b... |
 | [`reviewing-oracle-to-postgres-migration`](../../library/github-awesome-copilot/skills/reviewing-oracle-to-postgres-migration) | ⚪ Reserve | `github-awesome-copilot` | Identifies Oracle-to-PostgreSQL migration risks by cross-referencing code against known behavio... |
 | [`risk-metrics-calculation`](../../library/antigravity-awesome-skills/skills/risk-metrics-calculation) | ⚪ Reserve | `antigravity-awesome-skills` | Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. U... |
@@ -222,16 +225,22 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`scenario-roblox-gameplay`](../../library/scenario-labs-skills/skills/scenario-roblox-gameplay) | ⚪ Reserve | `scenario-labs-skills` | Use when building Roblox gameplay systems: NPC or enemy AI that patrols, chases and attacks, st... |
 | [`scenario-roblox-luau`](../../library/scenario-labs-skills/skills/scenario-roblox-luau) | ⚪ Reserve | `scenario-labs-skills` | Use when writing, reviewing or debugging Luau in a Roblox experience: task.spawn vs task.defer ... |
 | [`secops-detection-engineering`](../../library/google-skills/skills/secops-detection-engineering) | ⚪ Reserve | `google-skills` | Author, validate, test, and deploy YARA-L 2.0 detection rules and evaluate end-to-end detection... |
+| [`seeker-genesis-token`](../../library/solana-mobile-solana-mobile-skills/skills/seeker-genesis-token) | ⚪ Reserve | `solana-mobile-solana-mobile-skills` | Verify Seeker device ownership by checking for the Seeker Genesis Token (SGT) with Sign-in-with... |
 | [`senior-ml-engineer`](../../library/alirezarezvani-claude-skills/skills/senior-ml-engineer) | ⚪ Reserve | `alirezarezvani-claude-skills` | ML engineering skill for productionizing models, building MLOps pipelines, and integrating LLMs... |
 | [`sergebulaev-linkedin-skills`](../../library/sergebulaev-linkedin-skills/skills/sergebulaev-linkedin-skills) | ⚪ Reserve | `sergebulaev-linkedin-skills` | Plan, draft, audit, and publish LinkedIn posts and comments. Use when the user wants to write a... |
 | [`shader-programming`](../../library/gamedev-skills-awesome-gamedev-agent-skills/skills/shader-programming) | ⚪ Reserve | `gamedev-skills-awesome-gamedev-agent-skills` | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel r... |
 | [`shopify-functions`](../../library/shopify-shopify-ai-toolkit/skills/shopify-functions) | ⚪ Reserve | `shopify-shopify-ai-toolkit` | Shopify Functions allow developers to customize the backend logic that powers parts of Shopify.... |
 | [`siege`](../../library/anthropics-claude-plugins-official/skills/siege) | ⚪ Reserve | `anthropics-claude-plugins-official` | Work on one hard mathematics problem in rounds: each round a judge writes a few self-contained ... |
+| [`skills-ads`](../../library/agricidaniel-claude-ads/skills/skills-ads) | ⚪ Reserve | `agricidaniel-claude-ads` | Source-grounded paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, App... |
+| [`skills-ads-budget`](../../library/agricidaniel-claude-ads/skills/skills-ads-budget) | ⚪ Reserve | `agricidaniel-claude-ads` | Plan and review paid-media budget allocation, bidding strategy, pacing, marginal return, and RO... |
+| [`skills-ads-math`](../../library/agricidaniel-claude-ads/skills/skills-ads-math) | ⚪ Reserve | `agricidaniel-claude-ads` | Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LT... |
+| [`skills-bluesky-dev-playbook`](../../library/samber-developer-relations-skills/skills/skills-bluesky-dev-playbook) | ⚪ Reserve | `samber-developer-relations-skills` | Runs a devtool vendor's, developer advocate's or open-source maintainer's presence on Bluesky -... |
 | [`skills-build-live-game`](../../library/unity-technologies-skills/skills/skills-build-live-game) | ⚪ Reserve | `unity-technologies-skills` | Builds and operates a live game's backend with Unity Gaming Services. Make sure to use this ski... |
 | [`skills-dart-add-unit-test`](../../library/dart-lang-skills/skills/skills-dart-add-unit-test) | ⚪ Reserve | `dart-lang-skills` | Write and organize unit tests for functions, methods, and classes using `package:test`. Use whe... |
 | [`skills-doca-pcc`](../../library/nvidia-skills/skills/skills-doca-pcc) | ⚪ Reserve | `nvidia-skills` | Use this skill when the user is doing hands-on host-side DOCA PCC work to load a CUSTOM Program... |
 | [`skills-doca-sha`](../../library/nvidia-skills/skills/skills-doca-sha) | ⚪ Reserve | `nvidia-skills` | Use this skill when the user needs SHA-1, SHA-256, or SHA-512 digest acceleration on BlueField-... |
 | [`skills-doca-spcx-cc`](../../library/nvidia-skills/skills/skills-doca-spcx-cc) | ⚪ Reserve | `nvidia-skills` | Use this skill when the user is invoking `doca_spcx_cc` (the host-side CLI under /opt/mellanox/... |
+| [`skills-doubt-driven-development`](../../library/addyosmani-agent-skills/skills/skills-doubt-driven-development) | ⚪ Reserve | `addyosmani-agent-skills` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use... |
 | [`skills-dyl-mode`](../../library/cursor-plugins/skills/skills-dyl-mode) | ⚪ Reserve | `cursor-plugins` | Dylan's agent style on top of pstack: concise verified delivery, root causes over symptom patch... |
 | [`skills-firebase-ai-logic-basics`](../../library/firebase-agent-skills/skills/skills-firebase-ai-logic-basics) | ⚪ Reserve | `firebase-agent-skills` | Integrates Firebase AI Logic (formerly Vertex AI for Firebase) into mobile and web apps (Androi... |
 | [`skills-firecrawl-research-index`](../../library/firecrawl-cli/skills/skills-firecrawl-research-index) | ⚪ Reserve | `firecrawl-cli` | Find the papers that answer a research query in Firecrawl's research paper index — a corpus of ... |

@@ -8,6 +8,22 @@
     "path": "category/backend-api-design/0g-compute"
   },
   {
+    "id": "1inch-debug",
+    "name": "1inch-debug",
+    "category": "backend-api-design",
+    "repository": "internet-court-internet-court-skill",
+    "description": "Look up organization-scoped 1inch API request logs by request-id or time window via the MCP `debug` tool. Use when troubleshooting failed or unexpected API responses for the authenticated org.",
+    "path": "category/backend-api-design/1inch-debug"
+  },
+  {
+    "id": "1inch-mcp-server",
+    "name": "1inch-mcp-server",
+    "category": "backend-api-design",
+    "repository": "internet-court-internet-court-skill",
+    "description": "Connect to the 1inch MCP server for documentation search, SDK examples, token swaps, limit orders, authenticated product API access, WalletConnect, Aqua analytics, and (when registered) org-scoped log lookup. Use when the user asks about 1inch integration, DeFi swaps, classic or Fusion or cross-chain flows, orderbook, portfolio, gas or spot price APIs, API keys, MCP or IDE setup, or blockchain development with 1inch.",
+    "path": "category/backend-api-design/1inch-mcp-server"
+  },
+  {
     "id": "2slides-ppt-generator",
     "name": "2slides-ppt-generator",
     "category": "backend-api-design",
@@ -110,6 +126,14 @@
     "repository": "google-skills",
     "description": "Guides developers through implementing event and conversion ingestion to Google products using the Data Manager API /v1/events/ingest endpoint and its associated client libraries. Use this skill when the user wants to upload offline conversions, enhanced conversions for leads, click conversions, Google Analytics web or app events, or any other event ingestion use case supported by the Data Manager API. Don't use for uploading audience members (use the data-manager-api-audience-ingestion skill).",
     "path": "category/backend-api-design/ads-data-manager-api-event-ingestion"
+  },
+  {
+    "id": "ads-data-manager-api-troubleshooting",
+    "name": "ads-data-manager-api-troubleshooting",
+    "category": "backend-api-design",
+    "repository": "google-skills",
+    "description": "Diagnoses and fixes errors, warnings, and missing data for Data Manager API event and audience ingestion requests. Use when an IngestEvents, IngestAudienceMembers, RemoveAudienceMembers, RemoveAllAudienceMembers, or RetrieveRequestStatus call fails (INVALID_ARGUMENT, REQUIRED_FIELD_MISSING, INVALID_HEX_ENCODING, PERMISSION_DENIED, UNAUTHENTICATED, RESOURCE_EXHAUSTED, INVALID_REQUEST_ID), when a response has fieldWarnings, when checking request status or diagnostics, when request status shows FAILED or PARTIAL_SUCCESS or processing errors, when finding which records failed, or when a request returned 200 but conversions or audience members are missing. Don't use for writing new ingestion code (use the data-manager-api-event-ingestion or data-manager-api-audience-ingestion skills) or first-time credential setup (use the data-manager-api-setup skill).",
+    "path": "category/backend-api-design/ads-data-manager-api-troubleshooting"
   },
   {
     "id": "ads-google-ads-api-account-diagnostics",
@@ -398,6 +422,14 @@
     "repository": "brycewang-stanford-auto-empirical-research-skills",
     "description": "Query AlphaFold protein structure predictions by UniProt accession",
     "path": "category/backend-api-design/alphafold-api"
+  },
+  {
+    "id": "alphagenome_single_variant_analysis",
+    "name": "alphagenome_single_variant_analysis",
+    "category": "backend-api-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Analyzes genetic variant effects on gene expression (RNA-seq), chromatin accessibility (DNASE), histone marks (ChIP), and transcription factors using the AlphaGenome API. Use when the user asks about non-coding variant effects, pathogenicity, clinical significance, disease associations, functional effects, gene expression changes, splicing disruption, or regulatory effects in promoters and enhancers. Also use for resolving biological terms to tissue/cell-type ontologies (UBERON/CL) or analyzing variants in chr:pos:ref>alt format.",
+    "path": "category/backend-api-design/alphagenome_single_variant_analysis"
   },
   {
     "id": "altllm-portal-api-keys",
@@ -942,6 +974,14 @@
     "repository": "google-skills",
     "description": "Diagnoses failing requests and deployment errors on Google Cloud API Gateway. Use when calls through a gateway return 4xx or 5xx errors, including 429 and other quota errors, time out, or fail a CORS preflight; when `api-configs create` fails with a service account, concurrency, or limit error, or `gateways create` or `gateways update` fails; when a custom domain, load balancer, or TLS finding involves a gateway; or when the user asks if Google is at fault. Don't use for Apigee, Cloud Endpoints, or GKE Gateway API. For OpenAPI errors from `api-configs create`, use api-gateway-openapi-spec-authoring; for setting up or changing API keys, JWTs, or quotas, use api-gateway-backend-security-and-rate-limiting; for MCP `/mcp` errors, use api-gateway-mcp-server.",
     "path": "category/backend-api-design/api-gateway-troubleshooting"
+  },
+  {
+    "id": "api-hardening",
+    "name": "api-hardening",
+    "category": "backend-api-design",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Production hardening for ASP.NET Core 10 APIs: HSTS, forwarded headers behind a proxy (KnownIPNetworks), strict CORS, body and upload limits, security headers, no detailed errors. Use for \"HSTS\", \"forwarded headers\", \"behind nginx\", \"CORS\", \"request size limit\", \"security headers\", \"harden for production\". Do NOT use for auth (use authentication) or throttling (use rate-limiting).",
+    "path": "category/backend-api-design/api-hardening"
   },
   {
     "id": "api-idempotency-retry",
@@ -1619,8 +1659,8 @@
     "id": "authentication",
     "name": "authentication",
     "category": "backend-api-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Authentication and authorization for ASP.NET Core. Covers JWT bearer tokens, OpenID Connect, ASP.NET Identity, authorization policies, role and claim-based authorization, and API key authentication. Load this skill when implementing login, protecting endpoints, designing authorization rules, or when the user mentions \"auth\", \"JWT\", \"bearer token\", \"OIDC\", \"OpenID Connect\", \"Identity\", \"claims\", \"roles\", \"authorize\", \"RequireAuthorization\", \"API key\", or \"cookie auth\".",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Authentication and authorization for ASP.NET Core: JWT bearer, OpenID Connect, ASP.NET Identity, policies, role and claim-based authorization, API keys, cookie auth. Use for \"JWT\", \"OIDC\", \"Identity\", \"claims\", \"roles\", \"RequireAuthorization\", \"API key\". Do NOT use for endpoint design (use minimal-api), security schemes in API docs (use openapi), secrets and options binding (use configuration), or which rows a user may see (use resource-authorization).",
     "path": "category/backend-api-design/authentication"
   },
   {
@@ -2480,6 +2520,14 @@
     "path": "category/backend-api-design/carrel-search"
   },
   {
+    "id": "case-management",
+    "name": "case-management",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Create, search, update, and manage SOC cases via the Kibana Cases API. Use when tracking incidents, linking alerts to cases, adding investigation notes, or managing triage output.",
+    "path": "category/backend-api-design/case-management"
+  },
+  {
     "id": "caselaw-access-api",
     "name": "caselaw-access-api",
     "category": "backend-api-design",
@@ -2736,6 +2784,14 @@
     "path": "category/backend-api-design/cliproxy-newapi-stack"
   },
   {
+    "id": "cloud-agent-platform-agent-registry",
+    "name": "cloud-agent-platform-agent-registry",
+    "category": "backend-api-design",
+    "repository": "google-skills",
+    "description": "Manages Google Cloud Agent Registry (agentregistry.googleapis.com) resources using gcloud CLI and Kubernetes manifests, including agents, MCP servers, endpoints, services, bindings, AI applications, skills and skill revisions, resource-level IAM policies, Cloud Run and GKE automatic workload registration, Cloud Resource Manager management boundaries, 5-endpoint Quick Add for Agent Gateway, and Python ADK integration. Use when registering, discovering, searching, filtering, or governing agents, MCP servers, endpoints, skills, AI applications, or management boundaries in Google Cloud Agent Registry. Don't use for the preview AI Platform Skill Registry Python scripts (use agent-platform-skill-registry), deploying raw Vertex AI Agent Engine code (use agent-platform-deploy), or runtime trace debugging (use agent-platform-troubleshooting).",
+    "path": "category/backend-api-design/cloud-agent-platform-agent-registry"
+  },
+  {
     "id": "cloud-agent-platform-deploy",
     "name": "cloud-agent-platform-deploy",
     "category": "backend-api-design",
@@ -2790,6 +2846,22 @@
     "repository": "google-skills",
     "description": "Configures Google Cloud API Gateway to act as a remote Model Context Protocol (MCP) server (Public Preview) that exposes REST APIs as agent tools over HTTP (POST /mcp). Use when migrating OpenAPI 2.0 specs to OpenAPI 3.x for MCP, annotating specs with x-google-api-management.mcp and x-google-mcp-tool, securing tools/list with JWTs or API keys, connecting Google ADK (McpToolset) or Apigee API hub and Agent Registry, or troubleshooting MCP JSON-RPC errors (-32601, -32602, -32000). Do not use for Apigee X proxy bundles, outbound LLM model routing, or GKE Gateway API.",
     "path": "category/backend-api-design/cloud-api-gateway-mcp-server"
+  },
+  {
+    "id": "cloud-api-gateway-openapi-spec-authoring",
+    "name": "cloud-api-gateway-openapi-spec-authoring",
+    "category": "backend-api-design",
+    "repository": "google-skills",
+    "description": "Writes, migrates, and fixes OpenAPI specs for Google Cloud API Gateway. Use when converting an OpenAPI 2.0 (Swagger) spec to OpenAPI 3.x, writing a new OpenAPI 3.x spec, or fixing a failed \"gcloud api-gateway api-configs create\", such as \"extension is only supported in OpenAPI 2.x\". Also use when quotas set with x-google-quota are never enforced, or when a backend receives path parameters as query parameters. Don't use for adding or debugging MCP tools (use api-gateway-mcp-server), adding or changing API key, JWT, or quota settings in a working spec, or backend lockdown (use api-gateway-backend-security-and-rate-limiting), failing requests or service account and concurrency errors (use api-gateway-troubleshooting), Cloud Endpoints, Apigee, or GKE Gateway API.",
+    "path": "category/backend-api-design/cloud-api-gateway-openapi-spec-authoring"
+  },
+  {
+    "id": "cloud-api-gateway-troubleshooting",
+    "name": "cloud-api-gateway-troubleshooting",
+    "category": "backend-api-design",
+    "repository": "google-skills",
+    "description": "Diagnoses failing requests and deployment errors on Google Cloud API Gateway. Use when calls through a gateway return 4xx or 5xx errors, including 429 and other quota errors, time out, or fail a CORS preflight; when `api-configs create` fails with a service account, concurrency, or limit error, or `gateways create` or `gateways update` fails; when a custom domain, load balancer, or TLS finding involves a gateway; or when the user asks if Google is at fault. Don't use for Apigee, Cloud Endpoints, or GKE Gateway API. For OpenAPI errors from `api-configs create`, use api-gateway-openapi-spec-authoring; for setting up or changing API keys, JWTs, or quotas, use api-gateway-backend-security-and-rate-limiting; for MCP `/mcp` errors, use api-gateway-mcp-server.",
+    "path": "category/backend-api-design/cloud-api-gateway-troubleshooting"
   },
   {
     "id": "cloud-api-integration",
@@ -2926,6 +2998,14 @@
     "repository": "google-skills",
     "description": "Guides the migration of existing AI workloads (Cloud Run, Gemini API, Gemini Enterprise Agent Platform) to self-hosted GKE inference using gcloud and kubectl. Use when the user has an existing AI inference workload (on Cloud Run, the Gemini API, Gemini Enterprise Agent Platform, or a custom VM) and wants to move it to self-hosted inference on GKE, or asks follow-up questions during such a migration (hardware sizing, model staging, manifest generation, validation, traffic cutover). DO NOT use for brand new GKE inference deployments with no existing workload to migrate (use gke-inference instead). DO NOT use if the user intends to automate the migration via the Gemini Cloud Assist MCP server.",
     "path": "category/backend-api-design/cloud-google-cloud-solution-guided-gke-ai-migration"
+  },
+  {
+    "id": "cloud-iap-agent-platform-troubleshooting",
+    "name": "cloud-iap-agent-platform-troubleshooting",
+    "category": "backend-api-design",
+    "repository": "google-skills",
+    "description": "Diagnoses Identity-Aware Proxy (IAP) denials of outbound requests from Gemini Enterprise Agent Platform agents that run on Agent Runtime and send traffic through Agent Gateway. Use when an agent request fails with \"Egress request is not authorized\", when Cloud Audit Logs show an IAP egressViaIAP decision with granted false, when IAP audit entries are missing while debugging agent egress, or when Access policies, IAP allow policies, policy bindings, or Agent Registry entries might block agent egress. Don't use for Gemini model IAM permission errors (such as aiplatform.endpoints.predict), Agent Platform API errors, or Agent Runtime deployment or 500 errors (use agent-platform-troubleshooting instead). Don't use for setting up, creating, or connecting an Agent Gateway, or for IAP web apps, IAP TCP forwarding, or SSH.",
+    "path": "category/backend-api-design/cloud-iap-agent-platform-troubleshooting"
   },
   {
     "id": "cloud-monitoring-chart-generation",
@@ -3248,6 +3328,14 @@
     "path": "category/backend-api-design/connector-slack"
   },
   {
+    "id": "console-cli",
+    "name": "console-cli",
+    "category": "backend-api-design",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Console apps and CLI tools on .NET 10: System.CommandLine 2.x, Generic Host and DI, exit codes, stdout/stderr, Ctrl+C cancellation, dotnet tool packaging, file-based apps. Use for \"console app\", \"CLI\", \"System.CommandLine\", \"dotnet tool\", \"exit code\", \"args parsing\". Do NOT use for web APIs (use minimal-api), desktop UI (use desktop-mvvm), or Native AOT publishing (use native-aot).",
+    "path": "category/backend-api-design/console-cli"
+  },
+  {
     "id": "consumer-goods-promotion-bo-api-deploy",
     "name": "consumer-goods-promotion-bo-api-deploy",
     "category": "backend-api-design",
@@ -3486,6 +3574,14 @@
     "repository": "aws-agent-toolkit-for-aws",
     "description": "Create managed Iceberg tables using Amazon S3 Tables (s3tables API namespace) with automatic compaction and snapshot management. Sets up table bucket, namespace, table, schema, Glue catalog registration, partitioning, IAM access control. Triggers on: create table, data lake table, analytics table, structured data storage, S3 Tables, Iceberg, Athena table, partitioning strategy, access permissions. Do NOT use  for: importing files (use ingesting-into-data-lake), vector storage (use storing-and-querying-vectors), querying existing tables (use querying-data-lake), or locating existing table (use finding-data-lake-assets).",
     "path": "category/backend-api-design/creating-data-lake-table"
+  },
+  {
+    "id": "credentials",
+    "name": "credentials",
+    "category": "backend-api-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Instructions for handling API keys and credentials safely, verifying their presence, and prompting the user to add them if missing using a safe protocol.",
+    "path": "category/backend-api-design/credentials"
   },
   {
     "id": "crm-analytics-wave-generate",
@@ -3944,6 +4040,22 @@
     "path": "category/backend-api-design/detecting-shadow-api-endpoints"
   },
   {
+    "id": "detection-rule-management",
+    "name": "detection-rule-management",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Create, tune, and manage Elastic Security detection rules (SIEM and Endpoint). Use for false positives, exceptions, new coverage, noisy rules, or rule management via Kibana API.",
+    "path": "category/backend-api-design/detection-rule-management"
+  },
+  {
+    "id": "devbridge-huawei-cloud-devbridge-tunnel",
+    "name": "devbridge-huawei-cloud-devbridge-tunnel",
+    "category": "backend-api-design",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Create and manage DevBridge development tunnels on Huawei Cloud to securely expose local development services to remote devices. Based on DevBridge CLI v0.2.x and API Key authentication. Use this skill when the user wants to: (1) install and configure the DevBridge CLI, (2) create/list/update/delete tunnels, (3) manage tunnel ports and protocols, (4) host local services through tunnels, (5) connect to remote tunnels from another device, (6) manage authentication and API Keys. Triggers include: user mentions \"DevBridge\", \"\u5f00\u53d1\u96a7\u9053\", \"\u5f00\u53d1\u8005\u96a7\u9053\", \"dev tunnel\", \"tunnel\", \"host local service\", \"expose local port\", \"connect tunnel\", \"\u6258\u7ba1\u672c\u5730\u670d\u52a1\", \"\u96a7\u9053\u7aef\u53e3\", \"devbridge\", \"DevSpace\", \"\u5f00\u53d1\u7a7a\u95f4\u96a7\u9053",
+    "path": "category/backend-api-design/devbridge-huawei-cloud-devbridge-tunnel"
+  },
+  {
     "id": "developer-ecosystem-strategy",
     "name": "developer-ecosystem-strategy",
     "category": "backend-api-design",
@@ -4070,6 +4182,14 @@
     "repository": "aklofas-kicad-happy",
     "description": "Search DigiKey for electronic components and download datasheets \u2014 primary source for prototype orders and the preferred API method for fetching datasheets. Find parts by keyword or MPN, check pricing/stock, download datasheets via API, analyze specifications. Sync and maintain a local datasheets directory \u2014 extract components from schematics, download missing datasheets, keep them up to date. Also supports batch MPN-list seeding (`--mpn-list`) for bulk workflows without a KiCad project. Use when the user asks about electronic components, part specs, datasheets, pricing, stock, footprints, or needs to download a datasheet \u2014 even without mentioning \"DigiKey\". Also for \"sync datasheets\", \"download datasheets for my board/project\", or mentions a datasheets directory. DigiKey is the default distributor for prototyping. For BOM workflows, see the bom skill.",
     "path": "category/backend-api-design/digikey"
+  },
+  {
+    "id": "disciplines-audio-design",
+    "name": "disciplines-audio-design",
+    "category": "backend-api-design",
+    "repository": "gamedev-skills-awesome-gamedev-agent-skills",
+    "description": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to combat, fixing repetitive footsteps or beat sync, or a mix that clips or pumps. Not for the Godot audio API (`godot-audio`).",
+    "path": "category/backend-api-design/disciplines-audio-design"
   },
   {
     "id": "django-celery-expert",
@@ -4576,6 +4696,30 @@
     "path": "category/backend-api-design/efcore-d2-db-diagram"
   },
   {
+    "id": "elasticsearch-anomaly-detection",
+    "name": "elasticsearch-anomaly-detection",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Create and manage Elastic ML anomaly detection jobs via the API. Use when setting up jobs on an index or data stream, configuring jobs and datafeeds, or opening, starting, or stopping them.",
+    "path": "category/backend-api-design/elasticsearch-anomaly-detection"
+  },
+  {
+    "id": "elasticsearch-ingest",
+    "name": "elasticsearch-ingest",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Load local CSV, JSON array, and NDJSON files into Elasticsearch indices with the bulk API through the `elastic` CLI, creating an explicit mapping first when field types matter. Use when batch-importing local files, loading a pre-formed bulk NDJSON body, or verifying document counts and mappings after a load \u2014 not for Logstash pipelines, Beats, Elastic Agent, continuous ingestion, or index-to-index reindex.",
+    "path": "category/backend-api-design/elasticsearch-ingest"
+  },
+  {
+    "id": "elasticsearch-reindex",
+    "name": "elasticsearch-reindex",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Guide Elasticsearch reindex for performance: local and remote, slicing, throttling, task API. Use when copying or migrating indices, changing mappings, or transforming during reindex.",
+    "path": "category/backend-api-design/elasticsearch-reindex"
+  },
+  {
     "id": "element14",
     "name": "element14",
     "category": "backend-api-design",
@@ -4614,6 +4758,14 @@
     "repository": "brycewang-stanford-auto-empirical-research-skills",
     "description": "Access nucleotide sequence data from the European Nucleotide Archive",
     "path": "category/backend-api-design/ena-sequence-api"
+  },
+  {
+    "id": "encode_ccres_database",
+    "name": "encode_ccres_database",
+    "category": "backend-api-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Query the ENCODE Registry of cis-Regulatory Elements (cCREs) via the SCREEN GraphQL API, or make custom queries to the ENCODE Portal REST API for experiments and files (ChIP-seq peaks, etc.). Use when you want to query regulatory annotations or raw experimental data across human cell types.",
+    "path": "category/backend-api-design/encode_ccres_database"
   },
   {
     "id": "endpoint-ops",
@@ -5232,6 +5384,14 @@
     "path": "category/backend-api-design/flutter-use-http-package"
   },
   {
+    "id": "foldseek_structural_search",
+    "name": "foldseek_structural_search",
+    "category": "backend-api-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API. Use ONLY when the user provides a physical 3D coordinate file (.cif, .mmcif, or .pdb) and wants to find structurally similar proteins. Do NOT use if the user only provides a protein sequence, gene name, or UniProt ID.",
+    "path": "category/backend-api-design/foldseek_structural_search"
+  },
+  {
     "id": "foundry-agent-sync",
     "name": "foundry-agent-sync",
     "category": "backend-api-design",
@@ -5598,6 +5758,14 @@
     "repository": "mindrally-skills",
     "description": "Go API development guidelines using the standard library (1.22+) with best practices for RESTful API design, error handling, and security",
     "path": "category/backend-api-design/go-api-development"
+  },
+  {
+    "id": "godot-godot-physics",
+    "name": "godot-godot-physics",
+    "category": "backend-api-design",
+    "repository": "gamedev-skills-awesome-gamedev-agent-skills",
+    "description": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6). Use when objects pass through each other, body_entered never fires or a raycast hits itself. Not for engine-neutral jitter and tunnelling (`physics-tuning`) or CharacterBody movement (`godot-2d-movement`).",
+    "path": "category/backend-api-design/godot-godot-physics"
   },
   {
     "id": "godot-physics",
@@ -6376,6 +6544,14 @@
     "path": "category/backend-api-design/huawei-cloud-migration-ecs-across-region"
   },
   {
+    "id": "huawei-cloud-modelarts-infer2-management",
+    "name": "huawei-cloud-modelarts-infer2-management",
+    "category": "backend-api-design",
+    "repository": "huaweicloud-huaweicloud-skills",
+    "description": "Manage Huawei Cloud ModelArts **infer 2.0 (\u65b0\u7248\u5728\u7ebf\u63a8\u7406\u670d\u52a1 / V2 Online Inference Service)** through full-lifecycle operations. Covers all **61 V2 inference APIs across 10 domains**: service (create/list/show/update/batch-delete/start/stop), deployment units (create/list/show/update/delete/start/stop/cancel/scale, versions & gray switch, instances & pods), HPA autoscaling, HRA high-availability, service events, flavors & clusters, tags, API keys, intranet connections, and checkpoint warm-up (ckpt-warm-up-task). Uses **raw REST over /v2/{project_id}/...** because hcloud CLI does NOT expose these V2 APIs; auth via **AK/SK signature** (DevSpace auto) or **IAM Token**; service runtime logs via **LTS** (hcloud LTS ListLogs). All write/chargeable operations require user confirmation before execution. Triggers include: \"ModelArts \u63a8\u7406\u670d\u52a1\u7ba1\u7406\", \"\u5728\u7ebf\u670d\u52a1 V2\", \"infer 2.0\", \"\u63a8\u7406 2.0\", \"CreateInferService\", \"infer service\", \"\u90e8\u7f72\u5355\u5143\", \"deployment\", \"\u6269\u7f29\u5bb9\", \"scale\", \"\u670d\u52a1\u542f\u505c\", \"\u7248\u672c\u7070\u5ea6\", \"switch version\", \"HPA\", \"HRA\", \"\u670d\u52a1\u4e8b\u4ef6\", \"\u6807\u7b7e\", \"API Key\", \"\u5185\u7f51\u63a5\u5165\", \"\u63a8\u7406\u65e5\u5fd7\", \"infer logs\", \"ModelArts inference service\", \"manage inference deployment\", \"scale inference service\", \"\u6a21\u578b\u9884\u70ed\", \"checkpoint warm-up\", \"ckpt warm-up\", \"warm-up task\", \"\u9884\u70ed\u4efb\u52a1\".",
+    "path": "category/backend-api-design/huawei-cloud-modelarts-infer2-management"
+  },
+  {
     "id": "huawei-cloud-modelarts-notebook-management",
     "name": "huawei-cloud-modelarts-notebook-management",
     "category": "backend-api-design",
@@ -7120,6 +7296,14 @@
     "path": "category/backend-api-design/integration-health-monitoring"
   },
   {
+    "id": "integration-privy",
+    "name": "integration-privy",
+    "category": "backend-api-design",
+    "repository": "solana-mobile-solana-mobile-skills",
+    "description": "Add Privy authentication to a Solana Expo Android app on top of Mobile Wallet Adapter, using Sign-In-With-Solana. Use when installing @privy-io/expo, mounting PrivyProvider, logging a user in with useLoginWithSiws, linking a wallet to an existing Privy account, reading the Privy access token from a backend, or debugging a Privy plus MWA setup.",
+    "path": "category/backend-api-design/integration-privy"
+  },
+  {
     "id": "intellexer-api",
     "name": "intellexer-api",
     "category": "backend-api-design",
@@ -7310,6 +7494,14 @@
     "repository": "brycewang-stanford-auto-empirical-research-skills",
     "description": "Build and debug deep learning models with Keras and TensorFlow backend",
     "path": "category/backend-api-design/keras-deep-learning"
+  },
+  {
+    "id": "kibana-anomaly-detection",
+    "name": "kibana-anomaly-detection",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Elastic ML anomaly detection \u2014 investigation/RCA, score explanation, job lifecycle troubleshooting, and job operations. Use when answering \"what broke?\"/\"which entity?\"/RCA, \"why is score high/low?\"/renormalization, \"datafeed stopped\"/\"memory limit\"/hard_limit, or configuring ML anomaly detection jobs. Reads results from `.ml-anomalies-*` and job state from ML REST APIs.",
+    "path": "category/backend-api-design/kibana-anomaly-detection"
   },
   {
     "id": "knot-api",
@@ -7550,6 +7742,14 @@
     "repository": "internet-court-internet-court-skill",
     "description": "LI.FI REST API for cross-chain and same-chain token swaps, bridging, DeFi deposits (Composer), yield discovery (Earn), and intent-based execution (Intents).",
     "path": "category/backend-api-design/lifi"
+  },
+  {
+    "id": "limrun-app-store-connect",
+    "name": "limrun-app-store-connect",
+    "category": "backend-api-design",
+    "repository": "limrun-inc-skills",
+    "description": "Manage Apple Developer and App Store Connect accounts with lim ios apple: check saved credentials, sign in, manage bundle IDs, capabilities, certificates, provisioning profiles, API keys and app records, and set up App Store uploads. Use for Apple store login, signing credentials or App Store Connect resources, not simulator account login or ordinary lim login.",
+    "path": "category/backend-api-design/limrun-app-store-connect"
   },
   {
     "id": "linkdigest-social-link-reader",
@@ -7912,6 +8112,14 @@
     "path": "category/backend-api-design/meteora-dlmm-pool-screening"
   },
   {
+    "id": "method-bmad-qa-generate-e2e-tests",
+    "name": "method-bmad-qa-generate-e2e-tests",
+    "category": "backend-api-design",
+    "repository": "bmad-code-org-bmad-method",
+    "description": "Add end-to-end and API tests for features that already work, following the project''s existing test harness. Use when the user asks for e2e tests, API tests, or automated coverage of an existing feature, or says \"create qa automated tests for [feature]\". Not for unit tests on work in flight, which the build writes.",
+    "path": "category/backend-api-design/method-bmad-qa-generate-e2e-tests"
+  },
+  {
     "id": "mfds-drug-safety",
     "name": "mfds-drug-safety",
     "category": "backend-api-design",
@@ -7963,8 +8171,8 @@
     "id": "minimal-api",
     "name": "minimal-api",
     "category": "backend-api-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": ".NET 10 minimal APIs \u2014 the default for building HTTP endpoints. Covers MapGroup, endpoint filters, TypedResults, OpenAPI metadata, parameter binding, and route conventions. Load this skill when creating API endpoints, configuring routing, setting up OpenAPI documentation, or when the user mentions \"endpoint\", \"MapGet\", \"MapPost\", \"MapGroup\", \"TypedResults\", \"route\", \"minimal API\", \"OpenAPI\", \"swagger\", \"rate limiting\", or \"output caching\".",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Minimal APIs on .NET 10, the default for HTTP endpoints: one IEndpoint per feature with MapModules/MapEndpoints discovery, TypedResults, endpoint filters, parameter binding, API versioning (Asp.Versioning). Use for \"endpoint\", \"MapGet\", \"MapGroup\", \"IEndpoint\", \"API versioning\". Do NOT use for OpenAPI documents or Scalar (use openapi), module and project layout (use modular-slices) or throttling (use rate-limiting).",
     "path": "category/backend-api-design/minimal-api"
   },
   {
@@ -8739,8 +8947,8 @@
     "id": "openapi",
     "name": "openapi",
     "category": "backend-api-design",
-    "repository": "codewithmukesh-dotnet-claude-kit",
-    "description": "Built-in OpenAPI support for .NET 10 applications. Covers document generation, transformers, TypedResults metadata, security schemes, XML comments, build-time generation, and multiple document support. No Swashbuckle needed. Load this skill when setting up API documentation, customizing OpenAPI output, adding security schemes to docs, or when the user mentions \"OpenAPI\", \"AddOpenApi\", \"MapOpenApi\", \"document transformer\", \"operation transformer\", \"schema transformer\", \"OpenAPI 3.1\", \"API documentation\", \"Swashbuckle replacement\", \"Produces\", \"WithSummary\", \"WithDescription\", \"ProblemDetails\", \"Kiota\", or \"client generation\".",
+    "repository": "codewithmukesh-dotnet-agent-kit",
+    "description": "Built-in OpenAPI and Scalar UI for .NET 10: document generation, transformers, TypedResults metadata, security schemes, XML comments, Kiota clients. No Swashbuckle. Use for \"OpenAPI\", \"AddOpenApi\", \"MapOpenApi\", \"document transformer\", \"Scalar\", \"Kiota\", \"Swagger UI replacement\". Do NOT use for endpoint design, routing or versioning (use minimal-api) or authentication setup (use authentication).",
     "path": "category/backend-api-design/openapi"
   },
   {
@@ -8798,6 +9006,14 @@
     "repository": "jackwener-opencli",
     "description": "Drive Chrome with OpenCLI to inspect pages, interact with logged-in sites, capture API evidence, and manage native tabs, groups and windows. For reusable adapters, see opencli-adapter-author.",
     "path": "category/backend-api-design/opencli-browser"
+  },
+  {
+    "id": "openfda_database",
+    "name": "openfda_database",
+    "category": "backend-api-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Query, search, and download data from the openFDA API for drugs, devices, foods, tobacco, cosmetics, animal and veterinary products, substances, and transparency data. Use for FDA adverse events, recalls, labeling, approvals, shortages, 510(k) clearances, NDC lookups, and any FDA safety or regulatory data query across all 28 API endpoints.",
+    "path": "category/backend-api-design/openfda_database"
   },
   {
     "id": "openrouter",
@@ -9568,6 +9784,14 @@
     "path": "category/backend-api-design/profit-margin-calculator-amazon"
   },
   {
+    "id": "profit-margin-calculator-profit-margin-calculator-shopify",
+    "name": "profit-margin-calculator-profit-margin-calculator-shopify",
+    "category": "backend-api-design",
+    "repository": "nexscope-ai-ecommerce-skills",
+    "description": "Shopify/DTC profit margin calculator for sellers. Calculate cost breakdowns including ad spend, CAC, payment processing fees, and 3PL costs. Includes LTV/CAC analysis and DTC-specific benchmarks. No API key required.",
+    "path": "category/backend-api-design/profit-margin-calculator-profit-margin-calculator-shopify"
+  },
+  {
     "id": "profit-margin-calculator-shopify",
     "name": "profit-margin-calculator-shopify",
     "category": "backend-api-design",
@@ -9776,6 +10000,14 @@
     "path": "category/backend-api-design/quickgo-api"
   },
   {
+    "id": "quickgo_database",
+    "name": "quickgo_database",
+    "category": "backend-api-design",
+    "repository": "google-deepmind-science-skills",
+    "description": "Query the QuickGO and Evidence & Conclusion Ontology (ECO) REST API. Use this when you need to map genes to biological processes, molecular functions, or cellular components, find genes associated with a specific pathway/GO term, or explore the Gene Ontology hierarchy. Do not use for querying drug targets (use OpenTargets) or mechanistic signaling pathway diagrams (use KEGG).",
+    "path": "category/backend-api-design/quickgo_database"
+  },
+  {
     "id": "quicknode-skill",
     "name": "quicknode-skill",
     "category": "backend-api-design",
@@ -9952,6 +10184,30 @@
     "path": "category/backend-api-design/redcircle-api"
   },
   {
+    "id": "redocly",
+    "name": "redocly",
+    "category": "backend-api-design",
+    "repository": "cursor-plugins",
+    "description": "Set up, write, preview, and publish documentation with Redocly, and work on existing Redocly projects. Use when the user wants to set up Redocly in a repository, create a docs site, document an API from an OpenAPI, AsyncAPI, or GraphQL description, preview docs locally, publish through the Redocly platform, clone a Redocly-hosted project, or run Redocly CLI. Also use when editing a project with redocly.yaml, sidebars.yaml, or a @theme folder, and when unsure which Redocly skill applies.",
+    "path": "category/backend-api-design/redocly"
+  },
+  {
+    "id": "redocly-api-docs",
+    "name": "redocly-api-docs",
+    "category": "backend-api-design",
+    "repository": "cursor-plugins",
+    "description": "Use when adding or changing API reference docs in a Redocly project: rendering an OpenAPI, AsyncAPI, GraphQL, or SOAP (WSDL) description, its URL and place in the sidebar or navbar, code samples, the Try it (Replay) console, the mock server, x- extensions such as x-tagGroups or x-codeSamples, or embedding one operation or schema in a Markdown page. Not for linting, bundling, or splitting API descriptions (use redocly-cli).",
+    "path": "category/backend-api-design/redocly-api-docs"
+  },
+  {
+    "id": "redocly-authoring",
+    "name": "redocly-authoring",
+    "category": "backend-api-design",
+    "repository": "cursor-plugins",
+    "description": "Use when writing or changing content in a Redocly project: adding, moving, or renaming pages, choosing file names and URLs, links and images, page titles and front matter, Markdoc tags such as admonitions, tabs, cards, code groups, and partials, the sidebar, navbar, and footer, or site settings in redocly.yaml. Not for API reference docs from OpenAPI, AsyncAPI, or GraphQL files (use redocly-api-docs).",
+    "path": "category/backend-api-design/redocly-authoring"
+  },
+  {
     "id": "redshift-guide",
     "name": "redshift-guide",
     "category": "backend-api-design",
@@ -10070,6 +10326,14 @@
     "repository": "anthropics-knowledge-work",
     "description": "Reference skill for Zoom Rivet SDK. Use after routing to a Rivet-based server workflow when implementing auth handling, webhook consumers, API wrappers, multi-module composition, or Lambda receiver patterns.",
     "path": "category/backend-api-design/rivet-sdk"
+  },
+  {
+    "id": "roblox-cloud",
+    "name": "roblox-cloud",
+    "category": "backend-api-design",
+    "repository": "tabooharmony-roblox-brain",
+    "description": "Use when building, fixing or auditing Roblox Open Cloud calls outside Studio: API keys, OAuth 2.0, webhooks, HttpService, secrets, place publishing.",
+    "path": "category/backend-api-design/roblox-cloud"
   },
   {
     "id": "rootdata-crypto-plugin",
@@ -10824,6 +11088,14 @@
     "path": "category/backend-api-design/service-omni-work-skill-routing-configure"
   },
   {
+    "id": "service-reliability",
+    "name": "service-reliability",
+    "category": "backend-api-design",
+    "repository": "elastic-agent-skills",
+    "description": "Design and operate service reliability targets in Elastic Observability: choose an SLI type and a defensible target, pick a time window and budgeting method, create and maintain SLOs through the Kibana API, attach burn-rate alert rules, and decide when an SLO is the wrong instrument and a threshold rule, anomaly job, or synthetics monitor is right. Use when defining or reviewing SLOs and error budgets, tuning burn-rate alerting, reducing alert noise, or setting up availability monitoring for a user-facing endpoint.",
+    "path": "category/backend-api-design/service-reliability"
+  },
+  {
     "id": "setting-up-cloudtrail-multi-region",
     "name": "setting-up-cloudtrail-multi-region",
     "category": "backend-api-design",
@@ -11080,12 +11352,12 @@
     "path": "category/backend-api-design/skill-data-derive-client"
   },
   {
-    "id": "skills-ads",
-    "name": "skills-ads",
+    "id": "skills-ads-server-side-tracking",
+    "name": "skills-ads-server-side-tracking",
     "category": "backend-api-design",
-    "repository": "coreyhaines31-marketingskills",
-    "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimating. For ad copy, see ad-creative. For pixels and CAPI, see conversion-tracking. For landing pages, see cro.",
-    "path": "category/backend-api-design/skills-ads"
+    "repository": "agricidaniel-claude-ads",
+    "description": "Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server deduplication, event_id, consent, and hashing. Read-only.",
+    "path": "category/backend-api-design/skills-ads-server-side-tracking"
   },
   {
     "id": "skills-agent-operated-software",
@@ -11280,6 +11552,14 @@
     "path": "category/backend-api-design/skills-bb-local-toolkit"
   },
   {
+    "id": "skills-blender-core",
+    "name": "skills-blender-core",
+    "category": "backend-api-design",
+    "repository": "el4cteo-blender-skills",
+    "description": "Foundation for any Blender 5.2+ task an agent drives - running bpy via MCP (live) or headless CLI, context overrides, locale-safe node lookup, enum discovery, 5.x API changes, verification. Use first for any Blender, bpy, .blend or 3D-asset request; routes to the specialized blender-* skills.",
+    "path": "category/backend-api-design/skills-blender-core"
+  },
+  {
     "id": "skills-boat",
     "name": "skills-boat",
     "category": "backend-api-design",
@@ -11430,6 +11710,22 @@
     "repository": "affaan-m-ecc",
     "description": "Convenciones de codificaci\u00f3n base entre proyectos para nomenclatura, legibilidad, inmutabilidad y revisi\u00f3n de calidad de c\u00f3digo. Usar skills de frontend o backend para patrones espec\u00edficos de frameworks.",
     "path": "category/backend-api-design/skills-coding-standards"
+  },
+  {
+    "id": "skills-console-cli",
+    "name": "skills-console-cli",
+    "category": "backend-api-design",
+    "repository": "codewithmukesh-dotnet-claude-kit",
+    "description": "Console apps and CLI tools on .NET 10: System.CommandLine 2.x, Generic Host and DI, exit codes, stdout/stderr, Ctrl+C cancellation, dotnet tool packaging, file-based apps. Use for \"console app\", \"CLI\", \"System.CommandLine\", \"dotnet tool\", \"exit code\", \"args parsing\". Do NOT use for web APIs (use minimal-api), desktop UI (use desktop-mvvm), or Native AOT publishing (use native-aot).",
+    "path": "category/backend-api-design/skills-console-cli"
+  },
+  {
+    "id": "skills-convex-agent",
+    "name": "skills-convex-agent",
+    "category": "backend-api-design",
+    "repository": "convex-agent-skills",
+    "description": "Add an AI agent / RAG backend (@convex-dev/agent) to the Convex app.",
+    "path": "category/backend-api-design/skills-convex-agent"
   },
   {
     "id": "skills-cuopt-numerical-optimization-api",
@@ -11752,6 +12048,14 @@
     "path": "category/backend-api-design/skills-general"
   },
   {
+    "id": "skills-gmgn-cooking",
+    "name": "skills-gmgn-cooking",
+    "category": "backend-api-design",
+    "repository": "gmgnai-gmgn-skills",
+    "description": "[FINANCIAL EXECUTION] Create and launch meme coins and crypto tokens on launchpads (Pump.fun, FourMeme, Bonk, BAGS, Flap, Klik, Clanker, etc.) via bonding curve fair launch, or query token creation stats by launchpad via GMGN API. Use when user asks to create a token, launch a meme coin, cook a coin, deploy on a launchpad, or check launchpad creation stats on Solana, BSC, or Base.",
+    "path": "category/backend-api-design/skills-gmgn-cooking"
+  },
+  {
     "id": "skills-gmgn-market",
     "name": "skills-gmgn-market",
     "category": "backend-api-design",
@@ -11846,6 +12150,14 @@
     "repository": "affaan-m-ecc",
     "description": "Patrones de arquitectura Laravel, routing/controladores, Eloquent ORM, capas de servicio, colas, eventos, cach\u00e9 y API resources para aplicaciones en producci\u00f3n.",
     "path": "category/backend-api-design/skills-laravel-patterns"
+  },
+  {
+    "id": "skills-linkedin-thread-monitor",
+    "name": "skills-linkedin-thread-monitor",
+    "category": "backend-api-design",
+    "repository": "sergebulaev-linkedin-skills",
+    "description": "Track which of your LinkedIn comments earned author replies. Flags the 6-24h warm-reply window where thread momentum peaks, classifies threads as hot/warm/cool/dormant, and routes warm ones to linkedin-reply-handler for follow-up drafts. Powered by Apify, no LinkedIn login. Triggers on \\\"what threads need follow-up\\\", \\\"author replied\\\", \\\"monitor my comments\\\". Not for analyzing likers on a post (use linkedin-engager-analytics).",
+    "path": "category/backend-api-design/skills-linkedin-thread-monitor"
   },
   {
     "id": "skills-managed-pentesting-with-strix",
@@ -12022,6 +12334,14 @@
     "repository": "parallel-web-parallel-agent-skills",
     "description": "Use for search evaluation, a POC or bake-off, Parallel vs Exa/Tavily comparisons, SimpleQA/DeepSearchQA benchmarks, or diagnosing search evaluation results. For product selection use choose-your-parallel-api; for integration migration use migrate-to-parallel.",
     "path": "category/backend-api-design/skills-parallel-search-evaluation"
+  },
+  {
+    "id": "skills-performance-optimization",
+    "name": "skills-performance-optimization",
+    "category": "backend-api-design",
+    "repository": "addyosmani-agent-skills",
+    "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
+    "path": "category/backend-api-design/skills-performance-optimization"
   },
   {
     "id": "skills-performance-profiler",
@@ -13054,6 +13374,14 @@
     "repository": "composio-community-awesome-codex-skills",
     "description": "Automate The Odds API tasks via Rube MCP (Composio). Always search tools first for current schemas.",
     "path": "category/backend-api-design/the-odds-api-automation"
+  },
+  {
+    "id": "threads-dev-playbook",
+    "name": "threads-dev-playbook",
+    "category": "backend-api-design",
+    "repository": "samber-developer-relations-skills",
+    "description": "Runs a devtool vendor's, developer advocate's or open-source maintainer's presence on Threads (Meta) - go-or-skip verdict for developer audiences, the Instagram link, brand versus people accounts, topic tags and Communities, what the For You feed rewards, fediverse sharing and its real reach into Mastodon, cross-posting with X, Bluesky and Mastodon. Use whenever a devtool company, developer advocate or OSS project asks whether to be on Threads, why their Threads posts get no reach, which topic tag to use, whether to turn on fediverse sharing, or how to mirror X posts to Threads - even if they only say 'should we be on Threads'. Not for Threads API code, Instagram marketing or investigating Threads accounts. Do NOT use for Bluesky itself - use samber/developer-relations-skills@bluesky-dev-playbook.",
+    "path": "category/backend-api-design/threads-dev-playbook"
   },
   {
     "id": "tiktok-ads",

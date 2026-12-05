@@ -1,7 +1,7 @@
 # 👁️ Visual Taste, Critique & Typography
 
 > **Category**: `frontend-visual-taste`  
-> **Total Curated Skills**: 204 skills  
+> **Total Curated Skills**: 205 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -145,6 +145,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`product-taste`](../../library/refoundai-lenny-skills/skills/product-taste) | ⚪ Reserve | `refoundai-lenny-skills` | Help users build a professional eye for quality, articulate the reasoning behind successful pro... |
 | [`professional`](../../library/bergside-awesome-design-skills/skills/professional) | ⚪ Reserve | `bergside-awesome-design-skills` | Polished, business-ready design with modern typography, structured layouts, and a trustworthy v... |
 | [`psx-horror-style`](../../library/arjun988-blender-skills/skills/psx-horror-style) | ⚪ Reserve | `arjun988-blender-skills` | PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, ... |
+| [`pymol`](../../library/google-deepmind-science-skills/skills/pymol) | ⚪ Reserve | `google-deepmind-science-skills` | Visualize, analyze, and render protein and molecular structures using PyMOL. Use when the user ... |
 | [`readable-measure`](../../library/owl-listener-designer-skills/skills/readable-measure) | ⚪ Reserve | `owl-listener-designer-skills` | Set line length and measure for comfortable reading across type sizes and breakpoints. Use when... |
 | [`redesign`](../../library/plugin87-ux-ui-agent-skills/skills/redesign) | ⚪ Reserve | `plugin87-ux-ui-agent-skills` | Upgrade an existing website or app to premium quality without breaking functionality. Audit the... |
 | [`refined`](../../library/bergside-awesome-design-skills/skills/refined) | ⚪ Reserve | `bergside-awesome-design-skills` | Carefully curated, modern minimal style with elegant serif typography and understated, sophisti... |

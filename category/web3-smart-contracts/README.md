@@ -1,7 +1,7 @@
 # 🪙 Web3, Solidity & DeFi Architecture
 
 > **Category**: `web3-smart-contracts`  
-> **Total Curated Skills**: 118 skills  
+> **Total Curated Skills**: 122 skills  
 > **Taxonomy Standard**: 38-Domain Granular AI Skills Vault
 
 ---
@@ -19,7 +19,10 @@ python .agents/library/activate_skill.py activate <skill-name>
 
 | Skill Name | Status | Origin Repository | Description |
 | :--- | :---: | :--- | :--- |
+| [`.temp_upstream_clones-internet-court-internet-court-skill`](../../library/internet-court-internet-court-skill/skills/.temp_upstream_clones-internet-court-internet-court-skill) | ⚪ Reserve | `internet-court-internet-court-skill` | Entry point for Internet Court — the trust layer for agent-to-agent commerce. Use whenever an a... |
 | [`1inch`](../../library/starchild-ai-agent-official-skills/skills/1inch) | ⚪ Reserve | `starchild-ai-agent-official-skills` | 1inch DEX aggregator: same-chain EVM swaps, SOL↔EVM cross-chain, limit orders. |
+| [`1inch-infrastructure`](../../library/internet-court-internet-court-skill/skills/1inch-infrastructure) | ⚪ Reserve | `internet-court-internet-court-skill` | Call Web3 JSON-RPC, broadcast transactions via the Transaction Gateway, and resolve ENS/domains... |
+| [`1inch-walletconnect`](../../library/internet-court-internet-court-skill/skills/1inch-walletconnect) | ⚪ Reserve | `internet-court-internet-court-skill` | Pair an EVM or Solana wallet via WalletConnect (non-custodial) using the 1inch MCP `walletconne... |
 | [`PANews`](../../library/starchild-ai-agent-official-skills/skills/PANews) | ⚪ Reserve | `starchild-ai-agent-official-skills` | PANews crypto news: headlines, articles, columns, events, smart money boards. |
 | [`across-bridge`](../../library/starchild-ai-agent-official-skills/skills/across-bridge) | ⚪ Reserve | `starchild-ai-agent-official-skills` | Bridge ETH and ERC-20 tokens across EVM chains via Across Protocol v3. One function for a quote... |
 | [`agent-contexts`](../../library/buzzbysolcex-buzz-bd-agent/skills/agent-contexts) | ⚪ Reserve | `buzzbysolcex-buzz-bd-agent` | Web3 / Crypto Business Development & ecosystem partnership intelligence |
@@ -50,6 +53,7 @@ python .agents/library/activate_skill.py activate <skill-name>
 | [`defi-yield-strategy-allocator`](../../library/sickn33-agentic-awesome-skills/skills/defi-yield-strategy-allocator) | ⚪ Reserve | `sickn33-agentic-awesome-skills` | Multi-vault automated yield strategy allocation register: APY benchmarks, impermanent loss risk... |
 | [`defillama`](../../library/starchild-ai-agent-official-skills/skills/defillama) | ⚪ Reserve | `starchild-ai-agent-official-skills` | DeFi analytics: protocol TVL, stablecoin yields, fees, DEX volume, bridges, treasuries. |
 | [`define-goal`](../../library/openai-skills/skills/define-goal) | ⚪ Reserve | `openai-skills` | Help the user define a concrete, measurable goal before starting work, especially when they ask... |
+| [`digital-credentials-credential-holder`](../../library/android-skills/skills/digital-credentials-credential-holder) | ⚪ Reserve | `android-skills` | Implement digital credential holder (wallet) registration, presentation, |
 | [`discord-reader`](../../library/himself65-finance-skills/skills/discord-reader) | ⚪ Reserve | `himself65-finance-skills` | Read Discord for financial research through opencli connected to the Discord desktop app: serve... |
 | [`dora-readiness`](../../library/alirezarezvani-claude-skills/skills/dora-readiness) | ⚪ Reserve | `alirezarezvani-claude-skills` | Use when a bank, payment or e-money institution, investment firm, insurer, crypto-asset service... |
 | [`elfa`](../../library/starchild-ai-agent-official-skills/skills/elfa) | ⚪ Reserve | `starchild-ai-agent-official-skills` | ELFA AI — real-time crypto social intelligence and automated condition-engine skills for AI age... |
